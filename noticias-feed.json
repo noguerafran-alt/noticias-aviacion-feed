@@ -1,8 +1,8 @@
 {
   "briefing": {
-    "title": "Briefing aviación 2026-11-27",
-    "summary": "Lo central de las últimas 24 horas: Aeropuertos Argentina presentó las ampliaciones de Posadas (con manga y USD 5 millones) y Paraná (USD 1 millón), y la ANAC flexibilizó la exigencia de Jefe de Aeródromo con la Resolución 909/2026. En rutas, GOL llegó a El Calafate con 93% de ocupación y JetSMART arranca en una semana Buenos Aires-Maceió, mientras lanza su Black SMART con descuentos de hasta 63%. Jet 54 sin cierre nuevo: sigue en 339,7 cpg al 24/11.",
-    "generatedAt": "2026-11-27T07:29:25-03:00",
+    "title": "Briefing aviación 2026-11-30",
+    "summary": "Lo central del fin de semana: El Al inauguró la primera ruta regular sin escalas entre Israel y Argentina, con el 787-9 que aterriza hoy a las 11:30 en Ezeiza. APLA denunció penalmente al titular de la ANAC por la programación de tripulaciones de JetSMART, y Aerolíneas salió con su Black Friday. En flota, JOY suma un A320 en ACMI, Aerolíneas recuperó el 737 LV-GKT y LATAM estrenó el E195-E2 en Brasil. Jet 54 sin cierre nuevo: sigue en 339,7 cpg al 24/11.",
+    "generatedAt": "2026-11-30T07:35:08-03:00",
     "source": "automation"
   },
   "indicadores": {
@@ -17,6 +17,110 @@
     }
   },
   "noticias": [
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/argentina/despego-desde-tel-aviv-el-primer-vuelo-de-el-al-a-buenos-aires_a6b0ca48dc34cf90c9c0b7562",
+      "publishedAt": "2026-11-29",
+      "airline": "El Al",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "alta",
+      "title": "Despegó el primer vuelo de El Al a Buenos Aires: hoy aterriza en Ezeiza",
+      "summary": "El Boeing 787-9 4X-EDB salió de Ben Gurion el domingo a las 19:15 (hora argentina) y tiene prevista la llegada a Ezeiza este lunes a las 11:30. Es la primera ruta regular sin escalas entre Argentina e Israel: unos 12.200 km, más de 16 horas, 271 asientos y dos frecuencias semanales (desde Buenos Aires lunes y miércoles). Es la ruta más larga en la historia de El Al."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/argentina/pilotos-llevan-a-la-justicia-penal-al-titular-de-la-anac-por-la-programacion-de-tripulaciones-de-jetsmart_a6b09d599c34cf90c9cf0d069",
+      "publishedAt": "2026-11-27",
+      "airline": "JetSMART",
+      "segment": "regulación",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "APLA denuncia penalmente al titular de la ANAC por las tripulaciones de JetSMART",
+      "summary": "El gremio de pilotos acusa a Oscar Villabona de no controlar que JetSMART programe tripulaciones por fuera de los límites del Decreto 877/21, que volvió a regir tras la suspensión judicial del Decreto 378/2025. También pide investigar si funcionarios de la ANAC le dijeron a la aerolínea que la cautelar no la alcanzaba."
+    },
+    {
+      "channel": "web",
+      "source": "Infobae",
+      "sourceHandle": "infobae",
+      "sourceUrl": "https://www.infobae.com/economia/2026/11/27/por-el-black-friday-aerolineas-argentinas-lanzo-descuentos-del-10-y-hasta-18-cuotas-sin-interes-en-sus-vuelos/",
+      "publishedAt": "2026-11-27",
+      "airline": "Aerolíneas Argentinas",
+      "segment": "comercial",
+      "fuelTag": "ninguno",
+      "relevance": "baja",
+      "title": "Black Friday: Aerolíneas Argentinas lanzó 10% de descuento y hasta 18 cuotas sin interés",
+      "summary": "Por el Black Friday, Aerolíneas Argentinas salió con un descuento del 10% en sus vuelos y hasta 18 cuotas sin interés, en plena pelea de promociones con JetSMART por el cabotaje."
+    },
+    {
+      "channel": "web",
+      "source": "Flightradar24",
+      "sourceHandle": "flightradar24",
+      "sourceUrl": "https://www.flightradar24.com/blog/aviation-news/latam-launches-first-embraer-flights/",
+      "publishedAt": "2026-11-29",
+      "airline": "LATAM",
+      "segment": "flota",
+      "fuelTag": "ninguno",
+      "relevance": "baja",
+      "title": "LATAM estrena sus primeros vuelos con Embraer E195-E2 en Brasil",
+      "summary": "LATAM Brasil empezó a operar el Embraer E195-E2, con las primeras rutas desde Vitória. Es la entrada del grupo al segmento regional con jets de Embraer."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2126831038039237098",
+      "publishedAt": "2026-11-28",
+      "airline": "JOY Airline",
+      "segment": "flota",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "JOY Airline suma un Airbus A320 en ACMI",
+      "summary": "El A320-214 PS-NVN de Avion Express Brasil empezará a operar en breve para la argentina JOY Airline bajo modalidad ACMI."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2126713868982329699",
+      "publishedAt": "2026-11-28",
+      "airline": "Aerolíneas Argentinas",
+      "segment": "flota",
+      "fuelTag": "ninguno",
+      "relevance": "baja",
+      "title": "Vuelve al servicio el 737-800 LV-GKT de Aerolíneas tras cuatro meses en tierra",
+      "summary": "Su primer vuelo fue el AR 1952 Buenos Aires-Ushuaia, un chárter para los cruceros."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2126674645361561984",
+      "publishedAt": "2026-11-28",
+      "airline": "Lufthansa",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "baja",
+      "title": "Volvió el 747-8 retro de Lufthansa a Buenos Aires con 99,72% de ocupación",
+      "summary": "Llegó desde Frankfurt con 363 pasajeros y un solo asiento libre, tras un mes y medio sin venir a Ezeiza."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2126435496867815821",
+      "publishedAt": "2026-11-27",
+      "airline": "Aerolíneas Argentinas",
+      "segment": "operaciones",
+      "fuelTag": "ninguno",
+      "relevance": "baja",
+      "title": "Se incendió un colectivo en Aeroparque",
+      "summary": "El viernes a la noche se incendió en Aeroparque un micro de Italbus que, según SpottersArg, Aerolíneas usa para el traslado de pasajeros."
+    },
     {
       "channel": "web",
       "source": "Aviacionline",
