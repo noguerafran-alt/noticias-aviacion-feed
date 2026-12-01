@@ -1,8 +1,8 @@
 {
   "briefing": {
-    "title": "Briefing aviación 2026-11-30",
-    "summary": "Lo central del fin de semana: El Al inauguró la primera ruta regular sin escalas entre Israel y Argentina, con el 787-9 que aterriza hoy a las 11:30 en Ezeiza. APLA denunció penalmente al titular de la ANAC por la programación de tripulaciones de JetSMART, y Aerolíneas salió con su Black Friday. En flota, JOY suma un A320 en ACMI, Aerolíneas recuperó el 737 LV-GKT y LATAM estrenó el E195-E2 en Brasil. Jet 54 sin cierre nuevo: sigue en 339,7 cpg al 24/11.",
-    "generatedAt": "2026-11-30T07:35:08-03:00",
+    "title": "Briefing aviación 2026-12-01",
+    "summary": "Lo central de las últimas 24 horas: El Al aterrizó en Ezeiza con 243 pasajeros (90%) y una garantía del gobierno israelí de hasta USD 10 millones para sostener la ruta, ya la más larga sin escalas desde Argentina. Hoy arranca en Salta el mes de medidas de fuerza de ATE-ANAC en los aeropuertos. China Eastern llegó al 98% de ocupación. Jet 54 sin cierre nuevo: sigue en 339,7 cpg al 24/11.",
+    "generatedAt": "2026-12-01T07:27:32-03:00",
     "source": "automation"
   },
   "indicadores": {
@@ -17,6 +17,71 @@
     }
   },
   "noticias": [
+    {
+      "channel": "web",
+      "source": "La Nación",
+      "sourceHandle": "lanacion",
+      "sourceUrl": "https://www.lanacion.com.ar/economia/llego-una-nueva-aerolinea-cuanto-cuesta-volar-directo-a-tel-aviv-y-como-israel-garantiza-la-nid30112026/",
+      "publishedAt": "2026-11-30",
+      "airline": "El Al",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "alta",
+      "title": "El Al llegó a Ezeiza con garantía del gobierno israelí de hasta USD 10 millones",
+      "summary": "El vuelo inaugural aterrizó el lunes con 243 pasajeros (90% de ocupación). Según La Nación, El Al acordó con el gobierno de Israel una garantía de hasta USD 10 millones para los primeros dos años por si la ruta no resulta viable. La tarifa directa más barata ronda USD 1.360 ida y vuelta con equipaje, contra no menos de USD 1.600 con escala, y el vuelo de 15 horas y media a 16 horas obliga a limitar pasajeros y carga por el consumo de combustible."
+    },
+    {
+      "channel": "web",
+      "source": "DataGremial",
+      "sourceHandle": "datagremial",
+      "sourceUrl": "https://www.datagremial.com/informacion-general/con-una-medida-de-fuerza-en-salta-arranca-el-mes-de-plan-de-lucha-de-ate-anac-en-aeropuertos-de-todo-el-pais-2026113014230",
+      "publishedAt": "2026-11-30",
+      "airline": "ANAC",
+      "segment": "regulación",
+      "fuelTag": "ninguno",
+      "relevance": "alta",
+      "title": "ATE-ANAC arranca hoy en Salta su mes de medidas de fuerza en los aeropuertos",
+      "summary": "El plan nacional de lucha de ATE-ANAC empieza este martes 1/12 a las 10 en el aeropuerto de Salta y seguirá durante diciembre en distintos aeropuertos del país. El gremio reclama por salarios congelados hace más de un año, tres años sin paritarias y desfinanciamiento operativo."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2127428464378863753",
+      "publishedAt": "2026-11-30",
+      "airline": "El Al",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "El inaugural de El Al trajo 243 pasajeros y ya despegó el primer EZE-TLV",
+      "summary": "El vuelo inaugural desde Tel Aviv llegó con 243 pasajeros y 90% de ocupación. A la tarde despegó de Buenos Aires el primer vuelo regular de El Al hacia Tel Aviv, de unas 15 horas."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2127448641480908928",
+      "publishedAt": "2026-11-30",
+      "airline": "El Al",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "baja",
+      "title": "Tel Aviv-Buenos Aires ya es la ruta sin escalas más larga desde Argentina",
+      "summary": "Con unos 13.600 km, supera por más de 2.000 km al Frankfurt-Buenos Aires de Lufthansa. Según SpottersArg, es además el primer vuelo sin escalas entre Buenos Aires y Asia."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2127553710867783866",
+      "publishedAt": "2026-11-30",
+      "airline": "China Eastern",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "baja",
+      "title": "China Eastern llegó al 98% de ocupación en su vuelo desde Shanghai vía Auckland",
+      "summary": "El lunes, China Eastern trajo 309 pasajeros (98% de ocupación), El Al 243 (90%) y otro vuelo desde Dubai 240 pasajeros, según el repaso de SpottersArg de las aerolíneas asiáticas que vuelan a Buenos Aires."
+    },
     {
       "channel": "web",
       "source": "Aviacionline",
