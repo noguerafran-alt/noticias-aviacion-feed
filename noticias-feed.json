@@ -1,8 +1,8 @@
 {
   "briefing": {
-    "title": "Briefing aviación 2026-12-01",
-    "summary": "Lo central de las últimas 24 horas: El Al aterrizó en Ezeiza con 243 pasajeros (90%) y una garantía del gobierno israelí de hasta USD 10 millones para sostener la ruta, ya la más larga sin escalas desde Argentina. Hoy arranca en Salta el mes de medidas de fuerza de ATE-ANAC en los aeropuertos. China Eastern llegó al 98% de ocupación. Jet 54 sin cierre nuevo: sigue en 339,7 cpg al 24/11.",
-    "generatedAt": "2026-12-01T07:27:32-03:00",
+    "title": "Briefing aviación 2026-12-02",
+    "summary": "Lo central de las últimas 24 horas: ATE-ANAC puso el 15 de diciembre como plazo antes de profundizar su paro en los aeropuertos. Arrancó la temporada de verano con JOY duplicando Jujuy, JetSMART Mendoza-Bariloche al 97%, LATAM a Florianópolis y SKY Santiago-Bariloche. En la región, Paraguay prohibió a Paranair vender pasajes. Jet 54 sin cierre nuevo: sigue en 339,7 cpg al 24/11.",
+    "generatedAt": "2026-12-02T07:27:28-03:00",
     "source": "automation"
   },
   "indicadores": {
@@ -17,6 +17,97 @@
     }
   },
   "noticias": [
+    {
+      "channel": "web",
+      "source": "Infobae",
+      "sourceHandle": "infobae",
+      "sourceUrl": "https://www.infobae.com/economia/2026/12/01/anunciaron-un-nuevo-paro-a-la-japonesa-en-los-aeropuertos-del-pais-y-podria-haber-demoras-en-los-vuelos/",
+      "publishedAt": "2026-12-01",
+      "airline": "ANAC",
+      "segment": "regulación",
+      "fuelTag": "ninguno",
+      "relevance": "alta",
+      "title": "ATE-ANAC fija el 15 de diciembre como plazo antes de profundizar el paro en aeropuertos",
+      "summary": "El plan de ATE en la ANAC corre del 1 al 31 de diciembre con paro a la japonesa, retención de tareas y posibles ceses completos de actividades, y arrancó en Salta. Si no hay respuesta oficial al 15 de diciembre, el gremio profundizará las medidas. Según Infobae, las acciones pueden demorar controles, inspecciones y procedimientos que inciden en la programación de los vuelos. El gremio sostiene que la ANAC recauda más de 230.000 millones de pesos al año pero recibe poco más del 30% para operar."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/paraguay/paraguay-ordena-a-paranair-dejar-de-vender-pasajes_a6b0e4c01c34cf90c9c248517",
+      "publishedAt": "2026-12-01",
+      "airline": "Paranair",
+      "segment": "regulación",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "Paraguay ordena a Paranair dejar de vender pasajes",
+      "summary": "La Dinac ordenó a Paranair el cese inmediato de la venta de pasajes de sus servicios regulares (nota P/DINAC 1789/2026). La aerolínea no vuela desde el 19 de octubre, tiene sus tres aviones en tierra y suma más de cien denuncias de pasajeros. En agosto ya le habían reducido frecuencias desde Asunción a Buenos Aires, Montevideo, Santa Cruz de la Sierra, Salta y Jujuy; ahora la restricción es total y avanza una auditoría técnica, jurídica y económico-financiera."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2127775774434640159",
+      "publishedAt": "2026-12-01",
+      "airline": "JOY Airline",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "JOY Airline duplica sus vuelos entre Jujuy y Buenos Aires",
+      "summary": "Desde el 1/12, JOY Airline pasa de 6 a 12 frecuencias semanales entre Jujuy y Buenos Aires."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2127837815107092904",
+      "publishedAt": "2026-12-01",
+      "airline": "JetSMART",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "JetSMART arrancó Mendoza-Bariloche con 97% de ocupación",
+      "summary": "JetSMART Argentina inició sus vuelos estacionales entre Mendoza y Bariloche: el tramo Mendoza-Bariloche llevó 180 pasajeros (97%) y el Bariloche-Mendoza 131 (70%)."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2127807683227205928",
+      "publishedAt": "2026-12-01",
+      "airline": "LATAM",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "LATAM inicia la temporada Buenos Aires-Florianópolis",
+      "summary": "LATAM arrancó sus vuelos estacionales Buenos Aires-Florianópolis con cinco frecuencias semanales, que pasarán a siete desde enero, con un mix de A320 y A321."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2127874337873006647",
+      "publishedAt": "2026-12-01",
+      "airline": "SKY Airline",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "baja",
+      "title": "SKY Airline vuelve a volar Santiago-Bariloche por la temporada",
+      "summary": "SKY Airline inició sus vuelos estacionales entre Santiago de Chile y Bariloche: cuatro frecuencias semanales hasta fines de marzo de 2027, con A320neo y A321neo."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2127756179711672703",
+      "publishedAt": "2026-12-01",
+      "airline": "Delta",
+      "segment": "flota",
+      "fuelTag": "ninguno",
+      "relevance": "baja",
+      "title": "Delta deja el A350 en Atlanta-Buenos Aires y vuelve al A330-200",
+      "summary": "Tras 20 días, Delta operó su último vuelo Atlanta-Buenos Aires con Airbus A350-900. El DL 279/278 vuelve a operarse con Airbus A330-200."
+    },
     {
       "channel": "web",
       "source": "La Nación",
