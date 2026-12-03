@@ -1,22 +1,126 @@
 {
   "briefing": {
-    "title": "Briefing aviación 2026-12-02",
-    "summary": "Lo central de las últimas 24 horas: ATE-ANAC puso el 15 de diciembre como plazo antes de profundizar su paro en los aeropuertos. Arrancó la temporada de verano con JOY duplicando Jujuy, JetSMART Mendoza-Bariloche al 97%, LATAM a Florianópolis y SKY Santiago-Bariloche. En la región, Paraguay prohibió a Paranair vender pasajes. Jet 54 sin cierre nuevo: sigue en 339,7 cpg al 24/11.",
-    "generatedAt": "2026-12-02T07:27:28-03:00",
+    "title": "Briefing aviación 2026-12-03",
+    "summary": "Lo central de las últimas 24 horas: la puntualidad de Aerolíneas Argentinas cayó a 60% en noviembre por las obras de Ezeiza y la mayor exigencia tras la salida de Flybondi, y el Gobierno llevó a la Corte Suprema de EE.UU. los juicios por las expropiaciones de Aerolíneas e YPF. Siguen los arranques de temporada: Aerolíneas volvió a Córdoba-Mar del Plata, LATAM inauguró Asunción-Montevideo, SKY llegó llena a Bariloche y Copa celebra diez años en Rosario. Jet 54 con cierre nuevo: 333,8 cpg al 1/12, 5,9 menos que el 24/11.",
+    "generatedAt": "2026-12-03T07:28:51-03:00",
     "source": "automation"
   },
   "indicadores": {
     "jet54": {
-      "fecha": "2026-11-24",
-      "precio_usd_gal": 3.397,
-      "cpg": 339.7,
-      "change_from_prev": 0.0,
+      "fecha": "2026-12-01",
+      "precio_usd_gal": 3.338,
+      "cpg": 333.8,
+      "change_from_prev": -5.9,
       "platts": null,
       "source": "FRED DJFUELUSGULF / EIA",
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-03"
     }
   },
   "noticias": [
+    {
+      "channel": "web",
+      "source": "La Nación",
+      "sourceHandle": "lanacion",
+      "sourceUrl": "https://www.lanacion.com.ar/economia/cuatro-de-cada-diez-vuelos-de-aerolineas-argentinas-sufrieron-demoras-en-noviembre-nid02122026/",
+      "publishedAt": "2026-12-02",
+      "airline": "Aerolíneas Argentinas",
+      "segment": "operaciones",
+      "fuelTag": "ninguno",
+      "relevance": "alta",
+      "title": "Cuatro de cada diez vuelos de Aerolíneas Argentinas se demoraron en noviembre",
+      "summary": "La puntualidad de Aerolíneas cayó a 60,25% en noviembre desde 83,33% en octubre, según un adelanto del informe de la consultora Adventus (ante la falta del ranking de la ANAC). La empresa lo atribuye a haber sostenido la operación durante las obras en la pista principal de Ezeiza (25/10 al 11/11, con 1.850 metros útiles) y a exigir más la flota para captar la cuota que tenía Flybondi. Las cancelaciones pasaron de 1,08% a 1,29%."
+    },
+    {
+      "channel": "web",
+      "source": "TN",
+      "sourceHandle": "tn",
+      "sourceUrl": "https://tn.com.ar/economia/2026/12/02/el-gobierno-se-presenta-ante-la-corte-de-eeuu-para-revertir-la-condena-de-us390-millones-por-la-expropiacion-de-aerolineas/",
+      "publishedAt": "2026-12-02",
+      "airline": "Aerolíneas Argentinas",
+      "segment": "regulación",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "El Gobierno va a la Corte Suprema de EE.UU. por la condena de US$390 millones por la expropiación de Aerolíneas",
+      "summary": "El Gobierno hizo el miércoles dos presentaciones ante la Corte Suprema de EE.UU.: una por el caso YPF y otra por la expropiación de Aerolíneas de 2008. En este último pide revisar el fallo de la justicia de Columbia que habilitó al fondo Titan Consortium a cobrar US$390 millones de un laudo del CIADI; en septiembre la jueza Jia Cobb ya lo había habilitado a pedir embargos sobre activos argentinos."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/argentina/copa-airlines-cumple-diez-anos-en-rosario-con-vuelos-por-encima-del-90-de-ocupacion_a6b107c6759d8ba7b5a38c3a6",
+      "publishedAt": "2026-12-02",
+      "airline": "Copa Airlines",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "Copa cumple diez años en Rosario con más del 90% de ocupación",
+      "summary": "Más de 380.000 pasajeros volaron con Copa entre Rosario y Panamá desde 2016, con ocupación actual superior al 90%. Para la temporada alta la aerolínea proyecta 14 vuelos semanales entre Rosario y su hub de Tocumen."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2128240671849091274",
+      "publishedAt": "2026-12-02",
+      "airline": "Aerolíneas Argentinas",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "Aerolíneas retomó Córdoba-Mar del Plata después de nueve meses",
+      "summary": "El regreso de la ruta llevó 139 pasajeros Córdoba-Mar del Plata (81,76% de ocupación) y 141 en la vuelta (82,94%)."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2128163041120293172",
+      "publishedAt": "2026-12-02",
+      "airline": "LATAM",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "LATAM inauguró Asunción-Montevideo",
+      "summary": "LATAM empezó a volar entre Asunción y Montevideo con cinco frecuencias semanales en A320. Por ahora es la única aerolínea en la ruta, ya que Paranair no opera desde octubre."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2128139780978262390",
+      "publishedAt": "2026-12-02",
+      "airline": "Aerolíneas Argentinas",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "baja",
+      "title": "Aerolíneas pasa a un horario de madrugada en Buenos Aires-Curitiba",
+      "summary": "Desde el 2/12, los miércoles y viernes el vuelo AR 1226 sale de Aeroparque a las 02:45."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2128118433284022346",
+      "publishedAt": "2026-12-02",
+      "airline": "JetSMART",
+      "segment": "flota",
+      "fuelTag": "ninguno",
+      "relevance": "baja",
+      "title": "JetSMART Argentina suma el A321neo CC-DIZ",
+      "summary": "El Airbus A321neo CC-DIZ operó el 2/12 su primer vuelo para JetSMART Argentina."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2128103703773065411",
+      "publishedAt": "2026-12-02",
+      "airline": "SKY Airline",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "baja",
+      "title": "SKY llegó a Bariloche con 100% de ocupación",
+      "summary": "El primer vuelo de la temporada de SKY desde Santiago de Chile aterrizó el 1/12 en Bariloche con 238 pasajeros, avión lleno."
+    },
     {
       "channel": "web",
       "source": "Infobae",
