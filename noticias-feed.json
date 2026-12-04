@@ -1,8 +1,8 @@
 {
   "briefing": {
-    "title": "Briefing aviación 2026-12-03",
-    "summary": "Lo central de las últimas 24 horas: la puntualidad de Aerolíneas Argentinas cayó a 60% en noviembre por las obras de Ezeiza y la mayor exigencia tras la salida de Flybondi, y el Gobierno llevó a la Corte Suprema de EE.UU. los juicios por las expropiaciones de Aerolíneas e YPF. Siguen los arranques de temporada: Aerolíneas volvió a Córdoba-Mar del Plata, LATAM inauguró Asunción-Montevideo, SKY llegó llena a Bariloche y Copa celebra diez años en Rosario. Jet 54 con cierre nuevo: 333,8 cpg al 1/12, 5,9 menos que el 24/11.",
-    "generatedAt": "2026-12-03T07:28:51-03:00",
+    "title": "Briefing aviación 2026-12-04",
+    "summary": "Lo central de las últimas 24 horas: arrancó fuerte la temporada internacional. JetSMART inauguró Buenos Aires-Maceió con 92% de ocupación, American sumó una cuarta frecuencia diaria Miami-Ezeiza y volvió a Montevideo, y China Eastern llegó a Ezeiza con 97% y planea sumar Santiago de Chile en 2027. Aerolíneas lanzó 20% de descuento por su 76° aniversario. Jet 54 sin cierre nuevo: sigue en 333,8 cpg al 1/12.",
+    "generatedAt": "2026-12-04T07:28:22-03:00",
     "source": "automation"
   },
   "indicadores": {
@@ -17,6 +17,110 @@
     }
   },
   "noticias": [
+    {
+      "channel": "web",
+      "source": "MDZ",
+      "sourceHandle": "mdzol",
+      "sourceUrl": "https://www.mdzol.com/sociedad/2026/12/3/aerolineas-argentinas-ofrece-un-20-de-descuento-en-vuelos-por-su-aniversario-1999716.html",
+      "publishedAt": "2026-12-03",
+      "airline": "Aerolíneas Argentinas",
+      "segment": "comercial",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "Aerolíneas lanza 20% de descuento por su 76° aniversario",
+      "summary": "Por su aniversario (cumple 76 años el 7/12), Aerolíneas ofrece 20% de descuento en todos sus destinos nacionales e internacionales, con hasta 12 cuotas sin interés en cabotaje con bancos seleccionados. Compras del 3 al 9 de diciembre, para viajar entre el 1 de marzo y el 30 de junio de 2027."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2128486328425718196",
+      "publishedAt": "2026-12-03",
+      "airline": "JetSMART",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "JetSMART inauguró Buenos Aires-Maceió con 92% de ocupación",
+      "summary": "El vuelo inaugural desde Ezeiza aterrizó el 3/12 a las 09:34 en Maceió con 171 pasajeros (92%). JetSMART opera cinco frecuencias semanales con A320neo de 186 asientos, que pasan a siete desde enero."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2128545288180703726",
+      "publishedAt": "2026-12-03",
+      "airline": "American Airlines",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "alta",
+      "title": "American suma una cuarta frecuencia diaria Miami-Buenos Aires",
+      "summary": "Desde el 3/12 American opera un cuarto vuelo diario Miami-Ezeiza en Boeing 787-8 durante el verano: el AA 983 sale de Miami a las 21:05 y el AA 982 de Buenos Aires a las 10:10. Vuelve el vuelo diurno, el único de una aerolínea estadounidense."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2128632229421035526",
+      "publishedAt": "2026-12-03",
+      "airline": "American Airlines",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "baja",
+      "title": "American volvió a Miami-Montevideo por la temporada",
+      "summary": "American inició el 3/12 sus vuelos estacionales Miami-Montevideo, con una frecuencia diaria en Boeing 787-8 durante el verano."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2128655287733420264",
+      "publishedAt": "2026-12-03",
+      "airline": "China Eastern",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "China Eastern llegó a Ezeiza con 97% de ocupación",
+      "summary": "El vuelo MU 745 desde Shanghai vía Auckland aterrizó el 3/12 en Buenos Aires con 306 pasajeros, 97% de ocupación."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2128634126375010380",
+      "publishedAt": "2026-12-03",
+      "airline": "China Eastern",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "China Eastern planea Shanghai-Auckland-Santiago desde mayo de 2027",
+      "summary": "Según medios de Nueva Zelanda, China Eastern lanzaría la ruta Shanghai-Auckland-Santiago de Chile desde el 28 de mayo de 2027, con dos frecuencias semanales."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2128603412854104310",
+      "publishedAt": "2026-12-03",
+      "airline": "JetSMART",
+      "segment": "flota",
+      "fuelTag": "ninguno",
+      "relevance": "baja",
+      "title": "JetSMART vuelve a usar el A321neo en Buenos Aires-Natal",
+      "summary": "Por primera vez en diez meses, JetSMART operó el 3/12 Buenos Aires-Natal con un A321neo de 240 asientos (CC-DIY); habrá más vuelos con A321 en el verano."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2128503893935952060",
+      "publishedAt": "2026-12-03",
+      "airline": "Boliviana de Aviación",
+      "segment": "flota",
+      "fuelTag": "ninguno",
+      "relevance": "baja",
+      "title": "ETF Airways vuelve a Ezeiza, ahora en ACMI para BoA",
+      "summary": "El Boeing 737-8 9A-ICF de la croata ETF Airways operó el 3/12 el vuelo OB 708 Santa Cruz de la Sierra-Buenos Aires para Boliviana de Aviación, en modalidad ACMI. Es el mismo esquema con el que voló para Flybondi el verano pasado."
+    },
     {
       "channel": "web",
       "source": "La Nación",
