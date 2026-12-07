@@ -1,8 +1,8 @@
 {
   "briefing": {
-    "title": "Briefing aviación 2026-12-04",
-    "summary": "Lo central de las últimas 24 horas: arrancó fuerte la temporada internacional. JetSMART inauguró Buenos Aires-Maceió con 92% de ocupación, American sumó una cuarta frecuencia diaria Miami-Ezeiza y volvió a Montevideo, y China Eastern llegó a Ezeiza con 97% y planea sumar Santiago de Chile en 2027. Aerolíneas lanzó 20% de descuento por su 76° aniversario. Jet 54 sin cierre nuevo: sigue en 333,8 cpg al 1/12.",
-    "generatedAt": "2026-12-04T07:28:22-03:00",
+    "title": "Briefing aviación 2026-12-07",
+    "summary": "Lo central del fin de semana largo: China Eastern duplicó a 4 vuelos semanales su ruta vía Auckland y Buenos Aires ya suma 13 vuelos semanales a Asia. Aerolíneas informó 188.407 reservas para el finde largo y JetSMART 190 vuelos al 90%. Según Aviacionline, el cabotaje de octubre ya iguala al de 2025 sin Flybondi (1,5 millones de pasajeros), pero cinco provincias perdieron tráfico. Air Europa llegó llena a Córdoba y Delta opera tres variantes del A330. Jet 54 sin cierre nuevo: sigue en 333,8 cpg al 1/12.",
+    "generatedAt": "2026-12-07T07:28:42-03:00",
     "source": "automation"
   },
   "indicadores": {
@@ -17,6 +17,136 @@
     }
   },
   "noticias": [
+    {
+      "channel": "web",
+      "source": "Infobae",
+      "sourceHandle": "infobae",
+      "sourceUrl": "https://www.infobae.com/economia/2026/12/06/argentinos-en-el-aire-los-datos-de-venta-vuelos-y-reservas-de-pasajes-aereos-del-ultimo-fin-de-semana-xxl-del-ano/",
+      "publishedAt": "2026-12-06",
+      "airline": "Aerolíneas Argentinas / JetSMART",
+      "segment": "demanda",
+      "fuelTag": "ninguno",
+      "relevance": "alta",
+      "title": "Fin de semana largo: Aerolíneas con 188.407 reservas y JetSMART con 190 vuelos al 90%",
+      "summary": "Para el último fin de semana largo del año (viernes 4 a martes 8), Aerolíneas informó 188.407 reservas, 152.282 en cabotaje, con 82% de ocupación prevista en la red y 89% en vuelos domésticos; Buenos Aires-Córdoba encabezó el ranking. JetSMART programó una operación especial de 190 vuelos el viernes 4 y el lunes 8, con 90% de ocupación promedio."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/el-cabotaje-ya-no-extrana-a-flybondi-pero-cinco-provincias-si_a6b14a23121b373160b6701f7",
+      "publishedAt": "2026-12-05",
+      "airline": "Flybondi",
+      "segment": "mercado",
+      "fuelTag": "ninguno",
+      "relevance": "alta",
+      "title": "El cabotaje ya no extraña a Flybondi, pero cinco provincias sí",
+      "summary": "Con datos de la ANAC, en octubre el cabotaje movió 1.505.350 pasajeros, 0,3% más que un año antes y con 600 vuelos menos, sin Flybondi en el mercado. El volumen se recuperó, pero cinco provincias perdieron tráfico: Corrientes cayó 47%."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2129201362428653689",
+      "publishedAt": "2026-12-05",
+      "airline": "China Eastern",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "alta",
+      "title": "China Eastern duplica Shanghai-Auckland-Buenos Aires a 4 vuelos semanales",
+      "summary": "Desde el 5/12 China Eastern pasa de 2 a 4 frecuencias semanales en la ruta, todas con Boeing 777-300ER de 316 asientos. El primer vuelo con la nueva frecuencia, el MU 745, llegó con 307 pasajeros (97%)."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2129720511340904681",
+      "publishedAt": "2026-12-06",
+      "airline": "Varias",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "Buenos Aires llega a 13 vuelos semanales a Asia",
+      "summary": "Con El Al (2 semanales Tel Aviv-Buenos Aires en 787-9), China Eastern (4 semanales vía Auckland en 777-300ER) y Emirates (7 semanales Dubái-Río de Janeiro-Buenos Aires en 777-300ER), Buenos Aires suma 13 vuelos semanales a Asia."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2129280964379779091",
+      "publishedAt": "2026-12-05",
+      "airline": "Air Europa",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "Air Europa llegó a Córdoba desde Madrid con 100% de ocupación",
+      "summary": "El vuelo UX 121 Madrid-Córdoba aterrizó el 5/12 con 333 pasajeros, lleno."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2129559373105987962",
+      "publishedAt": "2026-12-06",
+      "airline": "Lufthansa",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "baja",
+      "title": "Lufthansa trajo el 747-8 del centenario con 90% de ocupación",
+      "summary": "El vuelo LH 510 desde Frankfurt llegó el 6/12 a Buenos Aires con el Boeing 747-8 con librea del centenario y 328 pasajeros (90%)."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2129253802587123809",
+      "publishedAt": "2026-12-05",
+      "airline": "Delta",
+      "segment": "flota",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "Delta operará Buenos Aires con las tres variantes del A330 en verano",
+      "summary": "DL 279/278 a Atlanta con A330-200, DL 101/110 a Atlanta con A330-300 y DL 115/114 a Nueva York con A330-900neo. El DL 279/278 pasará pronto a diario, como los otros dos."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2128911010488799505",
+      "publishedAt": "2026-12-04",
+      "airline": "Aerolíneas Argentinas",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "baja",
+      "title": "Aerolíneas arrancó la temporada Aeroparque-Florianópolis",
+      "summary": "Desde el 4/12 Aerolíneas vuela entre Aeroparque y Florianópolis; en el verano también conecta la ciudad brasileña con Córdoba, Rosario, Salta y Tucumán."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2129211990581075997",
+      "publishedAt": "2026-12-05",
+      "airline": "Aerovías DAP",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "baja",
+      "title": "Récord de DAP: cuatro vuelos en un día Punta Arenas-Ushuaia-El Calafate",
+      "summary": "El viernes 4/12 DAP operó cuatro circuitos Punta Arenas-Ushuaia-El Calafate, con dos Dash 8, un Avro RJ100 y un Embraer 190 de la griega Marathon Airlines."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2128973992623047012",
+      "publishedAt": "2026-12-04",
+      "airline": "American Jet",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "baja",
+      "title": "American Jet en Neuquén: Chos Malal lleno, Chapelco al 26%",
+      "summary": "El 3/12 los vuelos provinciales de American Jet tuvieron 26% de ocupación en Neuquén-Chapelco (5 pasajeros por tramo), 79% en Neuquén-Chos Malal y 95% en la vuelta. Según SpottersArg, Chos Malal ya pide un tercer vuelo semanal."
+    },
     {
       "channel": "web",
       "source": "MDZ",
