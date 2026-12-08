@@ -1,8 +1,8 @@
 {
   "briefing": {
-    "title": "Briefing aviación 2026-12-07",
-    "summary": "Lo central del fin de semana largo: China Eastern duplicó a 4 vuelos semanales su ruta vía Auckland y Buenos Aires ya suma 13 vuelos semanales a Asia. Aerolíneas informó 188.407 reservas para el finde largo y JetSMART 190 vuelos al 90%. Según Aviacionline, el cabotaje de octubre ya iguala al de 2025 sin Flybondi (1,5 millones de pasajeros), pero cinco provincias perdieron tráfico. Air Europa llegó llena a Córdoba y Delta opera tres variantes del A330. Jet 54 sin cierre nuevo: sigue en 333,8 cpg al 1/12.",
-    "generatedAt": "2026-12-07T07:28:42-03:00",
+    "title": "Briefing aviación 2026-12-08",
+    "summary": "Lo central de las últimas 24 horas: IATA presentó su pronóstico 2027 y Latinoamérica sería, con África, la única región con pérdidas, unos USD 500 millones, en un año de combustible récord con jet fuel a USD 162 por barril. En el mercado local, JetSMART ya tiene un tercio del mercado argentino sin Flybondi y Aerolíneas cumplió 76 años. En Ezeiza, China Eastern llegó al 96% y El Al al 95%. Jet 54 sin cierre nuevo: sigue en 333,8 cpg al 1/12.",
+    "generatedAt": "2026-12-08T07:34:08-03:00",
     "source": "automation"
   },
   "indicadores": {
@@ -17,6 +17,110 @@
     }
   },
   "noticias": [
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/las-aerolineas-latinoamericanas-perderian-usd-500-millones-en-2027_a6b17c91221b373160b8f48d0",
+      "publishedAt": "2026-12-08",
+      "airline": "Latam (IATA)",
+      "segment": "mercado",
+      "fuelTag": "alta",
+      "relevance": "alta",
+      "title": "IATA: las aerolíneas latinoamericanas perderían USD 500 millones en 2027",
+      "summary": "Según el pronóstico que IATA presentó el martes 8 en Ginebra, América Latina pasaría de ganar USD 600 millones en 2026 a perder USD 500 millones en 2027 (margen -0,8%, USD 1,30 perdidos por pasajero), el peor resultado de todas las regiones. No es por demanda (RPK +3,2%, ASK +3,6%): pesan la deuda, la depreciación de las monedas, que encarece combustible, leasing y mantenimiento en dólares, y los impuestos en Brasil, México y Colombia."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/las-aerolineas-ganaran-apenas-usd-2-70-por-pasajero-en-2027_a6b17c21321b373160b8f0b95",
+      "publishedAt": "2026-12-08",
+      "airline": "IATA",
+      "segment": "combustible",
+      "fuelTag": "alta",
+      "relevance": "alta",
+      "title": "IATA prevé combustible récord en 2027: USD 438.000 millones y jet a USD 162 por barril",
+      "summary": "La industria global ganaría USD 13.900 millones en 2027 (USD 21.600 millones en 2026), apenas USD 2,70 por pasajero. El combustible subiría 18%, a USD 438.000 millones, y pasaría a 34,3% de los costos, con Brent promedio de USD 102 y jet fuel de USD 162 por barril; el crack spread sigue en niveles históricamente altos."
+    },
+    {
+      "channel": "web",
+      "source": "Reportur",
+      "sourceHandle": "reportur",
+      "sourceUrl": "https://www.reportur.com/aerolineas/2026/12/07/argentina-jetsmart-ya-es-un-tercio-del-mercado-tras-quebrar-flybondi/",
+      "publishedAt": "2026-12-07",
+      "airline": "JetSMART",
+      "segment": "mercado",
+      "fuelTag": "ninguno",
+      "relevance": "alta",
+      "title": "JetSMART ya tiene un tercio del mercado argentino sin Flybondi",
+      "summary": "Según su CEO, Estuardo Ortiz, JetSMART cierra 2026 con 34% del mercado argentino (doméstico más internacional). En cabotaje, Aerolíneas tiene 68% y JetSMART 30%. Para 2027, Aerolíneas anunció 13% más de asientos domésticos y JetSMART 40% más de capacidad, con diez A321 nuevos."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/peru/delta-reanuda-salt-lake-city-lima-el-unico-vuelo-entre-utah-y-sudamerica_a6b17447b21b373160b8b982a",
+      "publishedAt": "2026-12-07",
+      "airline": "Delta",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "baja",
+      "title": "Delta reanuda Salt Lake City-Lima",
+      "summary": "Delta retomó la ruta Salt Lake City-Lima, el único vuelo directo entre Utah y Sudamérica."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2130084374796231121",
+      "publishedAt": "2026-12-07",
+      "airline": "China Eastern",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "China Eastern llegó con 96% de ocupación desde Shanghai vía Auckland",
+      "summary": "El vuelo MU 745 aterrizó el 7/12 en Buenos Aires con 303 pasajeros (96%)."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2129959235551154331",
+      "publishedAt": "2026-12-07",
+      "airline": "El Al",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "Tercer vuelo de El Al Tel Aviv-Buenos Aires con 95% de ocupación",
+      "summary": "El tercer vuelo de El Al desde Tel Aviv llegó el 7/12 a Buenos Aires con 258 pasajeros (95%)."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2129926276278636818",
+      "publishedAt": "2026-12-07",
+      "airline": "American Airlines",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "baja",
+      "title": "American trajo el avión Flagship desde Nueva York, con 64% de ocupación",
+      "summary": "El vuelo AA 953 desde Nueva York llegó el 7/12 a Buenos Aires con 194 pasajeros (64%)."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2130022141760622699",
+      "publishedAt": "2026-12-07",
+      "airline": "Aerolíneas Argentinas",
+      "segment": "institucional",
+      "fuelTag": "ninguno",
+      "relevance": "baja",
+      "title": "Aerolíneas Argentinas cumplió 76 años",
+      "summary": "El 7/12 la línea de bandera celebró su 76° aniversario; sigue vigente hasta el 9/12 la promo de 20% de descuento para volar entre marzo y junio de 2027."
+    },
     {
       "channel": "web",
       "source": "Infobae",
