@@ -1,8 +1,8 @@
 {
   "briefing": {
-    "title": "Briefing aviación 2026-12-08",
-    "summary": "Lo central de las últimas 24 horas: IATA presentó su pronóstico 2027 y Latinoamérica sería, con África, la única región con pérdidas, unos USD 500 millones, en un año de combustible récord con jet fuel a USD 162 por barril. En el mercado local, JetSMART ya tiene un tercio del mercado argentino sin Flybondi y Aerolíneas cumplió 76 años. En Ezeiza, China Eastern llegó al 96% y El Al al 95%. Jet 54 sin cierre nuevo: sigue en 333,8 cpg al 1/12.",
-    "generatedAt": "2026-12-08T07:34:08-03:00",
+    "title": "Briefing aviación 2026-12-09",
+    "summary": "Lo central de las últimas 24 horas: desde hoy rige la tasa de cabotaje dolarizada en los aeropuertos del Grupo A, que pasa de unos USD 3,70 a USD 9 por pasajero. IATA estimó en unos USD 700 millones el combustible extra de los desvíos por la guerra en Medio Oriente y proyectó que el SAF recién llegará al 1% del consumo en 2027. En rutas, American pasa a seis vuelos diarios a Estados Unidos y JetSMART llega a Santiago del Estero. Jet 54 sin cierre nuevo: sigue en 333,8 cpg al 1/12.",
+    "generatedAt": "2026-12-09T07:33:25-03:00",
     "source": "automation"
   },
   "indicadores": {
@@ -17,6 +17,84 @@
     }
   },
   "noticias": [
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/infraestructura/aeropuertos-de-latinoamerica-y-el-caribe/aeropuertos-argentinos/comienza-a-regir-la-nueva-tasa-domestica-dolarizada-en-aeropuertos-argentinos_a6b19266e21b373160b9e6c76",
+      "publishedAt": "2026-12-09",
+      "airline": "Aeropuertos Argentina",
+      "segment": "regulación",
+      "fuelTag": "ninguno",
+      "relevance": "alta",
+      "title": "Rige la nueva tasa de cabotaje dolarizada en los aeropuertos argentinos",
+      "summary": "Desde las 00:00 del miércoles 9, la Tasa de Uso de Aeroestación de cabotaje pasa de un máximo de 5.685 pesos (unos USD 3,70) a USD 9 fijos en Ezeiza, Aeroparque, Córdoba, Bariloche, Mendoza, Iguazú, Salta y el resto del Grupo A. Lo fija la Resolución 87/2026 del ORSNA, que también define qué aviación general queda alcanzada; los pasajes emitidos antes pagan el valor vigente al emitirse."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/medio-oriente/estiman-en-unos-usd-700-millones-el-costo-extra-en-combustible-de-los-desvios-de-vuelos-por-la-guerra-en-medio-oriente_a6b182cd921b373160b959b05",
+      "publishedAt": "2026-12-08",
+      "airline": "IATA",
+      "segment": "combustible",
+      "fuelTag": "alta",
+      "relevance": "media",
+      "title": "IATA: los desvíos por la guerra en Medio Oriente costaron unos USD 700 millones extra en combustible",
+      "summary": "Entre marzo y octubre, los vuelos en rutas afectadas por cierres de espacio aéreo sumaron 68.605 horas y 73,3 millones de km de más (152 km y 8,9 minutos promedio por vuelo). El jet fuel llegó a USD 197 por barril a fines de marzo; IATA recortó a USD 23.000 millones la ganancia 2026 de la industria y registra unos 1.500 casos diarios de interferencia GNSS."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-sostenible/combustibles/iata-proyecta-3-2-millones-de-toneladas-de-saf-para-2027-apenas-el-1-del-combustible-de-aviacion-a-nivel-global_a6b18062921b373160b928cd3",
+      "publishedAt": "2026-12-08",
+      "airline": "IATA",
+      "segment": "combustible",
+      "fuelTag": "alta",
+      "relevance": "media",
+      "title": "IATA proyecta que el SAF llegará al 1% del combustible de aviación en 2027",
+      "summary": "La producción de combustible sostenible llegaría a 3,2 millones de toneladas en 2027, cerca del 1% de los 322 millones de toneladas de jet fuel, aunque la capacidad permitiría 11 millones: los incentivos favorecen al renewable diesel. Sumaría USD 5.800 millones a la factura de combustible, y los mandatos de la UE y el Reino Unido podrían costar hasta USD 19.000 millones en 2030."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-general/argentina/dia-de-la-mujer-aeronautica-amaa-reune-a-pilotos-controladoras-y-tecnicas-en-aeroparque_a6b18754021b373160b99a1ce",
+      "publishedAt": "2026-12-08",
+      "airline": "AMAA",
+      "segment": "institucional",
+      "fuelTag": "ninguno",
+      "relevance": "baja",
+      "title": "Día de la Mujer Aeronáutica: jornada de AMAA en Aeroparque",
+      "summary": "Hoy, miércoles 9, de 15 a 18, la Asociación Mujeres en Aviación Argentina hace su jornada en el Auditorio Aconcagua del edificio T4 de Aerolíneas en Aeroparque. En Argentina las mujeres son entre 1% y 2% de los pilotos de línea, por debajo del promedio mundial de cerca de 5%."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2130447993404874920",
+      "publishedAt": "2026-12-08",
+      "airline": "American Airlines",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "American Airlines pasa a seis vuelos diarios entre Argentina y Estados Unidos",
+      "summary": "Desde esta semana y para el verano 2026/2027, American opera cuatro diarios Buenos Aires-Miami (787-8, 777-200ER y 777-300ER), uno a Dallas (777-200ER) y uno a Nueva York (777-300ER)."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2130382897945456833",
+      "publishedAt": "2026-12-08",
+      "airline": "JetSMART",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "JetSMART llega a Santiago del Estero",
+      "summary": "Desde esta semana JetSMART suma vuelos entre Buenos Aires y Santiago del Estero, una nueva aerolínea para esa plaza."
+    },
     {
       "channel": "web",
       "source": "Aviacionline",
