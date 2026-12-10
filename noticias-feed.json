@@ -1,22 +1,100 @@
 {
   "briefing": {
-    "title": "Briefing aviación 2026-12-09",
-    "summary": "Lo central de las últimas 24 horas: desde hoy rige la tasa de cabotaje dolarizada en los aeropuertos del Grupo A, que pasa de unos USD 3,70 a USD 9 por pasajero. IATA estimó en unos USD 700 millones el combustible extra de los desvíos por la guerra en Medio Oriente y proyectó que el SAF recién llegará al 1% del consumo en 2027. En rutas, American pasa a seis vuelos diarios a Estados Unidos y JetSMART llega a Santiago del Estero. Jet 54 sin cierre nuevo: sigue en 333,8 cpg al 1/12.",
-    "generatedAt": "2026-12-09T07:33:25-03:00",
+    "title": "Briefing aviación 2026-12-10",
+    "summary": "Lo central de las últimas 24 horas: ATE-ANAC confirmó medidas de fuerza desde el 15 de diciembre y reclama financiamiento para las áreas operativas de la ANAC. Lufthansa ofrece 2.552 millones de euros por el 100% de TAP y Nueva Zelanda pidió reemplazar un interruptor de incendios presente en 13.651 Airbus. En rutas, China Eastern llegó con 97% de ocupación y El Al con 94%. Jet 54 con cierre nuevo: 295,8 cpg al 8/12 (-38,0 vs 1/12).",
+    "generatedAt": "2026-12-10T07:28:36-03:00",
     "source": "automation"
   },
   "indicadores": {
     "jet54": {
-      "fecha": "2026-12-01",
-      "precio_usd_gal": 3.338,
-      "cpg": 333.8,
-      "change_from_prev": -5.9,
+      "fecha": "2026-12-08",
+      "precio_usd_gal": 2.958,
+      "cpg": 295.8,
+      "change_from_prev": -38.0,
       "platts": null,
       "source": "FRED DJFUELUSGULF / EIA",
-      "updatedAt": "2026-12-03"
+      "updatedAt": "2026-12-10"
     }
   },
   "noticias": [
+    {
+      "channel": "web",
+      "source": "Aviación en Argentina",
+      "sourceHandle": "aviacionenargentina",
+      "sourceUrl": "http://aviacionenargentina.com.ar/anac-desfinanciada-medidas-de-fuerza-desde-el-15-12-ate-responsabiliza-al-gobierno-si-no-resuelve-el-conflicto-ni-establece-el-cronograma-de-esencialidad/",
+      "publishedAt": "2026-12-09",
+      "airline": "ANAC",
+      "segment": "regulación",
+      "fuelTag": "ninguno",
+      "relevance": "alta",
+      "title": "ATE-ANAC confirma medidas de fuerza desde el 15/12 y denuncia una ANAC desfinanciada",
+      "summary": "ATE-ANAC notificó formalmente a la ANAC y a la Secretaría de Trabajo el inicio de medidas de fuerza desde el 15 de diciembre. Reclaman abrir la paritaria (12 meses de salarios parcialmente congelados) y financiamiento para las áreas operativas: la ANAC genera unos 230.000 millones de pesos anuales pero recibiría apenas cerca del 40%, con autobombas fuera de servicio y escasez de espuma anti-incendio."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/europa/portugal-quiere-vender-el-100-de-tap-a-lufthansa-que-cambia-para-los-vuelos-entre-brasil-y-europa_a6b19e126e87555fbe9ac0ee1",
+      "publishedAt": "2026-12-10",
+      "airline": "Lufthansa / TAP",
+      "segment": "mercado",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "Portugal quiere vender el 100% de TAP a Lufthansa",
+      "summary": "Lufthansa ofrece 2.552 millones de euros por la totalidad de TAP, 488 millones de ellos en acciones. Con TAP, ITA y Swiss, el grupo ya lleva el 37,5% de los pasajeros entre Brasil y Europa."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/accidentes-e-incidentes/un-interruptor-apago-solo-un-motor-de-un-a320neo-nueva-zelanda-pide-cambiarlo-en-13-651-airbus_a6b1a1efbe87555fbe9aefb14",
+      "publishedAt": "2026-12-10",
+      "airline": "Airbus A320neo",
+      "segment": "seguridad operacional",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "Un interruptor apagó solo un motor de un A320neo: Nueva Zelanda pide cambiarlo en 13.651 Airbus",
+      "summary": "Una investigación neozelandesa concluyó que el motor se apagó porque su interruptor de incendios se liberó por sí solo. El diseño está presente en 13.651 aviones Airbus, entre ellos la familia A320 que vuelan las aerolíneas argentinas."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2130785985520672956",
+      "publishedAt": "2026-12-09",
+      "airline": "China Eastern",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "China Eastern llegó a Buenos Aires con 97% de ocupación",
+      "summary": "306 pasajeros arribaron en el vuelo MU 745 de China Eastern desde Shanghai vía Auckland, con 97% de ocupación."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2130690639482249661",
+      "publishedAt": "2026-12-09",
+      "airline": "El Al",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "El Al: cuarto vuelo desde Tel Aviv con 94% de ocupación",
+      "summary": "255 pasajeros arribaron a Buenos Aires en el cuarto vuelo de El Al Israel Airlines procedente de Tel Aviv, con 94% de ocupación."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2130745716922290481",
+      "publishedAt": "2026-12-09",
+      "airline": "Comlux Aruba",
+      "segment": "aviación ejecutiva",
+      "fuelTag": "ninguno",
+      "relevance": "baja",
+      "title": "Un Boeing 787-8 de Comlux Aruba aterrizó en Mendoza",
+      "summary": "El Boeing 787-8 Dreamliner P4-787 de Comlux Aruba aterrizó en El Plumerillo procedente de Buenos Aires con 30 pasajeros a bordo."
+    },
     {
       "channel": "web",
       "source": "Aviacionline",
