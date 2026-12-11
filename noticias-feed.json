@@ -1,8 +1,8 @@
 {
   "briefing": {
-    "title": "Briefing aviación 2026-12-10",
-    "summary": "Lo central de las últimas 24 horas: ATE-ANAC confirmó medidas de fuerza desde el 15 de diciembre y reclama financiamiento para las áreas operativas de la ANAC. Lufthansa ofrece 2.552 millones de euros por el 100% de TAP y Nueva Zelanda pidió reemplazar un interruptor de incendios presente en 13.651 Airbus. En rutas, China Eastern llegó con 97% de ocupación y El Al con 94%. Jet 54 con cierre nuevo: 295,8 cpg al 8/12 (-38,0 vs 1/12).",
-    "generatedAt": "2026-12-10T07:28:36-03:00",
+    "title": "Briefing aviación 2026-12-11",
+    "summary": "Lo central de las últimas 24 horas: JetSMART inauguró Buenos Aires-Santiago del Estero y llegó a 18 destinos en Argentina; Aeropuertos Argentina completó la nueva terminal de Formosa (USD 35 millones); Air Transat y GOL sumaron conexiones a Argentina, Paraguay y Uruguay, y GOL arranca Río-Salta el 17/12. Faevyt estima que la suspensión de Plus Ultra afecta a más de 25.000 argentinos. En rutas, China Eastern llegó con 99% de ocupación, su mejor número. Jet 54 sin cierre nuevo: 295,8 cpg al 8/12.",
+    "generatedAt": "2026-12-11T07:28:35-03:00",
     "source": "automation"
   },
   "indicadores": {
@@ -17,6 +17,97 @@
     }
   },
   "noticias": [
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/infraestructura/aeropuertos-de-latinoamerica-y-el-caribe/aeropuertos-argentinos/aeropuertos-argentina-completa-la-nueva-terminal-de-formosa-y-duplica-su-capacidad-operativa_a6b1afae1e87555fbe9be848c",
+      "publishedAt": "2026-12-10",
+      "airline": "Aeropuertos Argentina",
+      "segment": "infraestructura",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "Aeropuertos Argentina completa la nueva terminal de Formosa y duplica su capacidad operativa",
+      "summary": "Con una inversión de USD 35 millones, la terminal de Formosa pasó de 1.100 a 3.555 m² y suma siete mostradores, dos puertas de embarque y una manga. La obra se financió con el fideicomiso del Sistema Nacional de Aeropuertos. Entre enero y noviembre el aeropuerto movió 72.436 pasajeros, todos en vuelos de Aerolíneas Argentinas."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/brasil/air-transat-y-gol-expanden-su-acuerdo-a-destinos-en-argentina-paraguay-y-uruguay_a6b1aa71be87555fbe9b57258",
+      "publishedAt": "2026-12-10",
+      "airline": "GOL / Air Transat",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "Air Transat y GOL expanden su acuerdo a destinos en Argentina, Paraguay y Uruguay",
+      "summary": "Los pasajeros de Air Transat desde Toronto y Montreal ya pueden comprar un solo pasaje con conexión en Galeão hacia Buenos Aires, Córdoba, Rosario, Salta, Montevideo y Asunción, además de más de 20 ciudades brasileñas. Además, el jueves 17/12 GOL empieza a volar Río de Janeiro-Salta con dos frecuencias semanales en Boeing 737."
+    },
+    {
+      "channel": "web",
+      "source": "La Nación",
+      "sourceHandle": "lanacion",
+      "sourceUrl": "https://www.lanacion.com.ar/economia/por-la-crisis-de-plus-ultra-hay-mas-de-25000-argentinos-afectados-por-la-suspension-de-los-vuelos-nid10122026/",
+      "publishedAt": "2026-12-10",
+      "airline": "Plus Ultra",
+      "segment": "mercado",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "Plus Ultra: más de 25.000 argentinos afectados por la suspensión de los vuelos Buenos Aires-Madrid",
+      "summary": "Según Faevyt, la suspensión de la ruta de Plus Ultra, que dejó de operar en noviembre, afectaría a unos 25.000 pasajeros, incluidos viajes de fiestas y verano. La aerolínea está en preconcurso y podría quedar bajo control de la SEPI, su principal acreedor, si no aparece un inversor privado."
+    },
+    {
+      "channel": "web",
+      "source": "Aviación en Argentina",
+      "sourceHandle": "aviacionenargentina",
+      "sourceUrl": "http://aviacionenargentina.com.ar/jetsmart-sumo-a-su-red-santiago-del-estero-en-vuelos-directos-desde-buenos-aires-con-5-frecuencias-semanales/",
+      "publishedAt": "2026-12-10",
+      "airline": "JetSMART",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "JetSMART inauguró sus vuelos directos entre Buenos Aires y Santiago del Estero",
+      "summary": "JetSMART inauguró el 10/12 la ruta Aeroparque-Santiago del Estero con cinco frecuencias semanales (lunes, jueves, viernes, sábado y domingo) y tarifas desde $78.000 finales por tramo. Con el lanzamiento supera las 30 rutas en el país y la región."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2131131639627440202",
+      "publishedAt": "2026-12-10",
+      "airline": "China Eastern",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "China Eastern llegó a Buenos Aires con 99% de ocupación, su mejor número desde que opera",
+      "summary": "313 pasajeros arribaron el 10/12 a Buenos Aires en el vuelo MU 745 de China Eastern desde Shanghai vía Auckland, con 99% de ocupación, el mejor número desde que empezó a operar la ruta."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2131088923430637585",
+      "publishedAt": "2026-12-10",
+      "airline": "JetSMART",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "Con Santiago del Estero, JetSMART llega por primera vez a 18 destinos en Argentina",
+      "summary": "Con el inicio de Santiago del Estero, JetSMART alcanza por primera vez 18 destinos en Argentina, junto a Bariloche, Buenos Aires, Comodoro Rivadavia, Córdoba, El Calafate, Iguazú, Jujuy, Mendoza, Neuquén, Posadas, Resistencia, Salta, San Juan, San Martín de los Andes, Trelew, Tucumán y Ushuaia."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2131054067963011363",
+      "publishedAt": "2026-12-10",
+      "airline": "China Eastern",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "baja",
+      "title": "Dos Boeing 777-300ER de China Eastern operaron a la vez Auckland-Buenos Aires y Buenos Aires-Auckland",
+      "summary": "Por primera vez coincidieron al mismo tiempo un Boeing 777-300ER de China Eastern operando Auckland-Buenos Aires y otro operando Buenos Aires-Auckland."
+    },
     {
       "channel": "web",
       "source": "Aviación en Argentina",
