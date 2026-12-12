@@ -1,0 +1,70 @@
+{
+  "updatedAt": "2026-12-12",
+  "notes": [
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/infraestructura/aeropuertos-de-latinoamerica-y-el-caribe/aeropuertos-argentinos/anac-toma-siete-aviones-abandonados-en-san-fernando-entre-ellos-dos-learjet-y-un-sabreliner_a6b1c66c3ee1342d1adef56b9",
+      "publishedAt": "2026-12-11",
+      "airline": "ANAC",
+      "segment": "regulación",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "ANAC toma siete aviones abandonados en San Fernando, entre ellos dos Learjet y un Sabreliner",
+      "summary": "La ANAC declaró abandonadas cuatro aeronaves con matrícula argentina, dos estadounidenses y una brasileña en el aeropuerto de San Fernando, varias sin motores ni hélices. Es la segunda tanda que surge del relevamiento pedido por la jefatura del aeropuerto en 2023."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/infraestructura/aeropuertos-de-latinoamerica-y-el-caribe/aeropuertos-argentinos/amae-lounge-abre-una-nueva-sala-en-aeroparque-con-capacidad-para-187-pasajeros_a6b1bfb9eee1342d1ade4abd5",
+      "publishedAt": "2026-12-11",
+      "airline": "AMAE Lounge",
+      "segment": "aeropuertos",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "AMAE Lounge abre una nueva sala en Aeroparque con capacidad para 187 pasajeros",
+      "summary": "La sala \"Costanera\" tiene casi 800 m², vista al Río de la Plata y a la pista, y abre todos los días de 6:30 a 22:00. Es la segunda sala de la compañía en el sector de embarque nacional de Aeroparque."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/65-paises-abren-la-puerta-a-nuevas-rutas-aereas-con-294-acuerdos-firmados-en-el-ican-2026_a6b1c6373ee1342d1adef16cb",
+      "publishedAt": "2026-12-11",
+      "airline": "OACI",
+      "segment": "regulación",
+      "fuelTag": "ninguno",
+      "relevance": "baja",
+      "title": "65 países abren la puerta a nuevas rutas aéreas con 294 acuerdos firmados en el ICAN 2026",
+      "summary": "La 18.ª edición del ICAN reunió a unos 420 delegados negociadores en Malabo; la liberalización fue el tema central y se firmaron 294 acuerdos entre 65 países."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2131412575393030155",
+      "publishedAt": "2026-12-11",
+      "airline": "Lufthansa",
+      "segment": "ocupación",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "Lufthansa LH 510 llegó con 363 pasajeros y 99,72% de ocupación en el 747-8",
+      "summary": "El vuelo LH 510 Frankfurt-Buenos Aires, operado por el Boeing 747-8 D-ABYT con livery retro, arribó con 363 pasajeros: un solo asiento libre."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2131539105385415152",
+      "publishedAt": "2026-12-11",
+      "airline": "Dubai Royal Air Wing",
+      "segment": "operaciones",
+      "fuelTag": "ninguno",
+      "relevance": "baja",
+      "title": "Un Boeing 747-400 de Dubai Royal Air Wing aterrizó en Buenos Aires",
+      "summary": "El Boeing 747-422 A6-HRM de Dubai Royal Air Wing aterrizó en Buenos Aires proveniente de Dubai vía Kilimanjaro."
+    }
+  ]
+}
