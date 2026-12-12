@@ -21,6 +21,71 @@
       "channel": "web",
       "source": "Aviacionline",
       "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/infraestructura/aeropuertos-de-latinoamerica-y-el-caribe/aeropuertos-argentinos/anac-toma-siete-aviones-abandonados-en-san-fernando-entre-ellos-dos-learjet-y-un-sabreliner_a6b1c66c3ee1342d1adef56b9",
+      "publishedAt": "2026-12-11",
+      "airline": "ANAC",
+      "segment": "regulación",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "ANAC toma siete aviones abandonados en San Fernando, entre ellos dos Learjet y un Sabreliner",
+      "summary": "La ANAC declaró abandonadas cuatro aeronaves con matrícula argentina, dos estadounidenses y una brasileña en el aeropuerto de San Fernando, varias sin motores ni hélices. Es la segunda tanda que surge del relevamiento pedido por la jefatura del aeropuerto en 2023."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/infraestructura/aeropuertos-de-latinoamerica-y-el-caribe/aeropuertos-argentinos/amae-lounge-abre-una-nueva-sala-en-aeroparque-con-capacidad-para-187-pasajeros_a6b1bfb9eee1342d1ade4abd5",
+      "publishedAt": "2026-12-11",
+      "airline": "AMAE Lounge",
+      "segment": "aeropuertos",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "AMAE Lounge abre una nueva sala en Aeroparque con capacidad para 187 pasajeros",
+      "summary": "La sala \"Costanera\" tiene casi 800 m², vista al Río de la Plata y a la pista, y abre todos los días de 6:30 a 22:00. Es la segunda sala de la compañía en el sector de embarque nacional de Aeroparque."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/65-paises-abren-la-puerta-a-nuevas-rutas-aereas-con-294-acuerdos-firmados-en-el-ican-2026_a6b1c6373ee1342d1adef16cb",
+      "publishedAt": "2026-12-11",
+      "airline": "OACI",
+      "segment": "regulación",
+      "fuelTag": "ninguno",
+      "relevance": "baja",
+      "title": "65 países abren la puerta a nuevas rutas aéreas con 294 acuerdos firmados en el ICAN 2026",
+      "summary": "La 18.ª edición del ICAN reunió a unos 420 delegados negociadores en Malabo; la liberalización fue el tema central y se firmaron 294 acuerdos entre 65 países."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2131412575393030155",
+      "publishedAt": "2026-12-11",
+      "airline": "Lufthansa",
+      "segment": "ocupación",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "Lufthansa LH 510 llegó con 363 pasajeros y 99,72% de ocupación en el 747-8",
+      "summary": "El vuelo LH 510 Frankfurt-Buenos Aires, operado por el Boeing 747-8 D-ABYT con livery retro, arribó con 363 pasajeros: un solo asiento libre."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2131539105385415152",
+      "publishedAt": "2026-12-11",
+      "airline": "Dubai Royal Air Wing",
+      "segment": "operaciones",
+      "fuelTag": "ninguno",
+      "relevance": "baja",
+      "title": "Un Boeing 747-400 de Dubai Royal Air Wing aterrizó en Buenos Aires",
+      "summary": "El Boeing 747-422 A6-HRM de Dubai Royal Air Wing aterrizó en Buenos Aires proveniente de Dubai vía Kilimanjaro."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
       "sourceUrl": "https://www.aviacionline.com/espanol/infraestructura/aeropuertos-de-latinoamerica-y-el-caribe/aeropuertos-argentinos/aeropuertos-argentina-completa-la-nueva-terminal-de-formosa-y-duplica-su-capacidad-operativa_a6b1afae1e87555fbe9be848c",
       "publishedAt": "2026-12-10",
       "airline": "Aeropuertos Argentina",
@@ -110,19 +175,6 @@
     },
     {
       "channel": "web",
-      "source": "Aviación en Argentina",
-      "sourceHandle": "aviacionenargentina",
-      "sourceUrl": "http://aviacionenargentina.com.ar/anac-desfinanciada-medidas-de-fuerza-desde-el-15-12-ate-responsabiliza-al-gobierno-si-no-resuelve-el-conflicto-ni-establece-el-cronograma-de-esencialidad/",
-      "publishedAt": "2026-12-09",
-      "airline": "ANAC",
-      "segment": "regulación",
-      "fuelTag": "ninguno",
-      "relevance": "alta",
-      "title": "ATE-ANAC confirma medidas de fuerza desde el 15/12 y denuncia una ANAC desfinanciada",
-      "summary": "ATE-ANAC notificó formalmente a la ANAC y a la Secretaría de Trabajo el inicio de medidas de fuerza desde el 15 de diciembre. Reclaman abrir la paritaria (12 meses de salarios parcialmente congelados) y financiamiento para las áreas operativas: la ANAC genera unos 230.000 millones de pesos anuales pero recibiría apenas cerca del 40%, con autobombas fuera de servicio y escasez de espuma anti-incendio."
-    },
-    {
-      "channel": "web",
       "source": "Aviacionline",
       "sourceHandle": "aviacionline",
       "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/europa/portugal-quiere-vender-el-100-de-tap-a-lufthansa-que-cambia-para-los-vuelos-entre-brasil-y-europa_a6b19e126e87555fbe9ac0ee1",
@@ -146,6 +198,19 @@
       "relevance": "media",
       "title": "Un interruptor apagó solo un motor de un A320neo: Nueva Zelanda pide cambiarlo en 13.651 Airbus",
       "summary": "Una investigación neozelandesa concluyó que el motor se apagó porque su interruptor de incendios se liberó por sí solo. El diseño está presente en 13.651 aviones Airbus, entre ellos la familia A320 que vuelan las aerolíneas argentinas."
+    },
+    {
+      "channel": "web",
+      "source": "Aviación en Argentina",
+      "sourceHandle": "aviacionenargentina",
+      "sourceUrl": "http://aviacionenargentina.com.ar/anac-desfinanciada-medidas-de-fuerza-desde-el-15-12-ate-responsabiliza-al-gobierno-si-no-resuelve-el-conflicto-ni-establece-el-cronograma-de-esencialidad/",
+      "publishedAt": "2026-12-09",
+      "airline": "ANAC",
+      "segment": "regulación",
+      "fuelTag": "ninguno",
+      "relevance": "alta",
+      "title": "ATE-ANAC confirma medidas de fuerza desde el 15/12 y denuncia una ANAC desfinanciada",
+      "summary": "ATE-ANAC notificó formalmente a la ANAC y a la Secretaría de Trabajo el inicio de medidas de fuerza desde el 15 de diciembre. Reclaman abrir la paritaria (12 meses de salarios parcialmente congelados) y financiamiento para las áreas operativas: la ANAC genera unos 230.000 millones de pesos anuales pero recibiría apenas cerca del 40%, con autobombas fuera de servicio y escasez de espuma anti-incendio."
     },
     {
       "channel": "x",
@@ -382,6 +447,32 @@
       "summary": "Para el último fin de semana largo del año (viernes 4 a martes 8), Aerolíneas informó 188.407 reservas, 152.282 en cabotaje, con 82% de ocupación prevista en la red y 89% en vuelos domésticos; Buenos Aires-Córdoba encabezó el ranking. JetSMART programó una operación especial de 190 vuelos el viernes 4 y el lunes 8, con 90% de ocupación promedio."
     },
     {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2129720511340904681",
+      "publishedAt": "2026-12-06",
+      "airline": "Varias",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "Buenos Aires llega a 13 vuelos semanales a Asia",
+      "summary": "Con El Al (2 semanales Tel Aviv-Buenos Aires en 787-9), China Eastern (4 semanales vía Auckland en 777-300ER) y Emirates (7 semanales Dubái-Río de Janeiro-Buenos Aires en 777-300ER), Buenos Aires suma 13 vuelos semanales a Asia."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2129559373105987962",
+      "publishedAt": "2026-12-06",
+      "airline": "Lufthansa",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "baja",
+      "title": "Lufthansa trajo el 747-8 del centenario con 90% de ocupación",
+      "summary": "El vuelo LH 510 desde Frankfurt llegó el 6/12 a Buenos Aires con el Boeing 747-8 con librea del centenario y 328 pasajeros (90%)."
+    },
+    {
       "channel": "web",
       "source": "Aviacionline",
       "sourceHandle": "aviacionline",
@@ -411,19 +502,6 @@
       "channel": "x",
       "source": "SpottersArg",
       "sourceHandle": "SpottersArg",
-      "sourceUrl": "https://x.com/SpottersArg/status/2129720511340904681",
-      "publishedAt": "2026-12-06",
-      "airline": "Varias",
-      "segment": "rutas",
-      "fuelTag": "ninguno",
-      "relevance": "media",
-      "title": "Buenos Aires llega a 13 vuelos semanales a Asia",
-      "summary": "Con El Al (2 semanales Tel Aviv-Buenos Aires en 787-9), China Eastern (4 semanales vía Auckland en 777-300ER) y Emirates (7 semanales Dubái-Río de Janeiro-Buenos Aires en 777-300ER), Buenos Aires suma 13 vuelos semanales a Asia."
-    },
-    {
-      "channel": "x",
-      "source": "SpottersArg",
-      "sourceHandle": "SpottersArg",
       "sourceUrl": "https://x.com/SpottersArg/status/2129280964379779091",
       "publishedAt": "2026-12-05",
       "airline": "Air Europa",
@@ -432,19 +510,6 @@
       "relevance": "media",
       "title": "Air Europa llegó a Córdoba desde Madrid con 100% de ocupación",
       "summary": "El vuelo UX 121 Madrid-Córdoba aterrizó el 5/12 con 333 pasajeros, lleno."
-    },
-    {
-      "channel": "x",
-      "source": "SpottersArg",
-      "sourceHandle": "SpottersArg",
-      "sourceUrl": "https://x.com/SpottersArg/status/2129559373105987962",
-      "publishedAt": "2026-12-06",
-      "airline": "Lufthansa",
-      "segment": "rutas",
-      "fuelTag": "ninguno",
-      "relevance": "baja",
-      "title": "Lufthansa trajo el 747-8 del centenario con 90% de ocupación",
-      "summary": "El vuelo LH 510 desde Frankfurt llegó el 6/12 a Buenos Aires con el Boeing 747-8 con librea del centenario y 328 pasajeros (90%)."
     },
     {
       "channel": "x",
@@ -463,19 +528,6 @@
       "channel": "x",
       "source": "SpottersArg",
       "sourceHandle": "SpottersArg",
-      "sourceUrl": "https://x.com/SpottersArg/status/2128911010488799505",
-      "publishedAt": "2026-12-04",
-      "airline": "Aerolíneas Argentinas",
-      "segment": "rutas",
-      "fuelTag": "ninguno",
-      "relevance": "baja",
-      "title": "Aerolíneas arrancó la temporada Aeroparque-Florianópolis",
-      "summary": "Desde el 4/12 Aerolíneas vuela entre Aeroparque y Florianópolis; en el verano también conecta la ciudad brasileña con Córdoba, Rosario, Salta y Tucumán."
-    },
-    {
-      "channel": "x",
-      "source": "SpottersArg",
-      "sourceHandle": "SpottersArg",
       "sourceUrl": "https://x.com/SpottersArg/status/2129211990581075997",
       "publishedAt": "2026-12-05",
       "airline": "Aerovías DAP",
@@ -484,6 +536,19 @@
       "relevance": "baja",
       "title": "Récord de DAP: cuatro vuelos en un día Punta Arenas-Ushuaia-El Calafate",
       "summary": "El viernes 4/12 DAP operó cuatro circuitos Punta Arenas-Ushuaia-El Calafate, con dos Dash 8, un Avro RJ100 y un Embraer 190 de la griega Marathon Airlines."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2128911010488799505",
+      "publishedAt": "2026-12-04",
+      "airline": "Aerolíneas Argentinas",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "baja",
+      "title": "Aerolíneas arrancó la temporada Aeroparque-Florianópolis",
+      "summary": "Desde el 4/12 Aerolíneas vuela entre Aeroparque y Florianópolis; en el verano también conecta la ciudad brasileña con Córdoba, Rosario, Salta y Tucumán."
     },
     {
       "channel": "x",
@@ -877,32 +942,6 @@
     },
     {
       "channel": "web",
-      "source": "Aviacionline",
-      "sourceHandle": "aviacionline",
-      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/argentina/pilotos-llevan-a-la-justicia-penal-al-titular-de-la-anac-por-la-programacion-de-tripulaciones-de-jetsmart_a6b09d599c34cf90c9cf0d069",
-      "publishedAt": "2026-11-27",
-      "airline": "JetSMART",
-      "segment": "regulación",
-      "fuelTag": "ninguno",
-      "relevance": "media",
-      "title": "APLA denuncia penalmente al titular de la ANAC por las tripulaciones de JetSMART",
-      "summary": "El gremio de pilotos acusa a Oscar Villabona de no controlar que JetSMART programe tripulaciones por fuera de los límites del Decreto 877/21, que volvió a regir tras la suspensión judicial del Decreto 378/2025. También pide investigar si funcionarios de la ANAC le dijeron a la aerolínea que la cautelar no la alcanzaba."
-    },
-    {
-      "channel": "web",
-      "source": "Infobae",
-      "sourceHandle": "infobae",
-      "sourceUrl": "https://www.infobae.com/economia/2026/11/27/por-el-black-friday-aerolineas-argentinas-lanzo-descuentos-del-10-y-hasta-18-cuotas-sin-interes-en-sus-vuelos/",
-      "publishedAt": "2026-11-27",
-      "airline": "Aerolíneas Argentinas",
-      "segment": "comercial",
-      "fuelTag": "ninguno",
-      "relevance": "baja",
-      "title": "Black Friday: Aerolíneas Argentinas lanzó 10% de descuento y hasta 18 cuotas sin interés",
-      "summary": "Por el Black Friday, Aerolíneas Argentinas salió con un descuento del 10% en sus vuelos y hasta 18 cuotas sin interés, en plena pelea de promociones con JetSMART por el cabotaje."
-    },
-    {
-      "channel": "web",
       "source": "Flightradar24",
       "sourceHandle": "flightradar24",
       "sourceUrl": "https://www.flightradar24.com/blog/aviation-news/latam-launches-first-embraer-flights/",
@@ -952,6 +991,32 @@
       "relevance": "baja",
       "title": "Volvió el 747-8 retro de Lufthansa a Buenos Aires con 99,72% de ocupación",
       "summary": "Llegó desde Frankfurt con 363 pasajeros y un solo asiento libre, tras un mes y medio sin venir a Ezeiza."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/argentina/pilotos-llevan-a-la-justicia-penal-al-titular-de-la-anac-por-la-programacion-de-tripulaciones-de-jetsmart_a6b09d599c34cf90c9cf0d069",
+      "publishedAt": "2026-11-27",
+      "airline": "JetSMART",
+      "segment": "regulación",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "APLA denuncia penalmente al titular de la ANAC por las tripulaciones de JetSMART",
+      "summary": "El gremio de pilotos acusa a Oscar Villabona de no controlar que JetSMART programe tripulaciones por fuera de los límites del Decreto 877/21, que volvió a regir tras la suspensión judicial del Decreto 378/2025. También pide investigar si funcionarios de la ANAC le dijeron a la aerolínea que la cautelar no la alcanzaba."
+    },
+    {
+      "channel": "web",
+      "source": "Infobae",
+      "sourceHandle": "infobae",
+      "sourceUrl": "https://www.infobae.com/economia/2026/11/27/por-el-black-friday-aerolineas-argentinas-lanzo-descuentos-del-10-y-hasta-18-cuotas-sin-interes-en-sus-vuelos/",
+      "publishedAt": "2026-11-27",
+      "airline": "Aerolíneas Argentinas",
+      "segment": "comercial",
+      "fuelTag": "ninguno",
+      "relevance": "baja",
+      "title": "Black Friday: Aerolíneas Argentinas lanzó 10% de descuento y hasta 18 cuotas sin interés",
+      "summary": "Por el Black Friday, Aerolíneas Argentinas salió con un descuento del 10% en sus vuelos y hasta 18 cuotas sin interés, en plena pelea de promociones con JetSMART por el cabotaje."
     },
     {
       "channel": "x",
@@ -1137,6 +1202,19 @@
     },
     {
       "channel": "web",
+      "source": "La Prensa (Uruguay)",
+      "sourceHandle": "laprensa.com.uy",
+      "sourceUrl": "https://www.laprensa.com.uy/informaci%C3%B3n/nacionales/nueva-aerolinea-de-bandera-uruguaya-se-presento-en-carrasco",
+      "publishedAt": "2026-11-25",
+      "airline": "SUA",
+      "segment": "mercado",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "Se presentó en Carrasco la Sociedad Uruguaya de Aviación, nueva aerolínea de bandera",
+      "summary": "Proyecta volar desde Montevideo a Argentina, Brasil, Chile y Paraguay con Airbus A220-300, en alianza con airBaltic y con capital privado saudí. Espera permisos de la Dinacia; arrancaría con seis aviones y llegaría a diez en tres años."
+    },
+    {
+      "channel": "web",
       "source": "Aviacionline",
       "sourceHandle": "aviacionline",
       "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/argentina/argentina-deja-de-exigir-la-renovacion-cada-dos-anos-del-cesa-a-las-aerolineas_a6b057333cd25aee2888f8428",
@@ -1186,19 +1264,6 @@
       "relevance": "alta",
       "title": "El Al aterriza el domingo 30/11 en Ezeiza con el primer vuelo directo Israel-Argentina",
       "summary": "Dos frecuencias semanales con Boeing 787-9 de 271 asientos: salidas de Ezeiza lunes y miércoles, desde Tel Aviv domingos y martes, unas 15-16 horas de vuelo. Tarifas de lanzamiento desde USD 773 por tramo en turista."
-    },
-    {
-      "channel": "web",
-      "source": "La Prensa (Uruguay)",
-      "sourceHandle": "laprensa.com.uy",
-      "sourceUrl": "https://www.laprensa.com.uy/informaci%C3%B3n/nacionales/nueva-aerolinea-de-bandera-uruguaya-se-presento-en-carrasco",
-      "publishedAt": "2026-11-25",
-      "airline": "SUA",
-      "segment": "mercado",
-      "fuelTag": "ninguno",
-      "relevance": "media",
-      "title": "Se presentó en Carrasco la Sociedad Uruguaya de Aviación, nueva aerolínea de bandera",
-      "summary": "Proyecta volar desde Montevideo a Argentina, Brasil, Chile y Paraguay con Airbus A220-300, en alianza con airBaltic y con capital privado saudí. Espera permisos de la Dinacia; arrancaría con seis aviones y llegaría a diez en tres años."
     },
     {
       "channel": "x",
@@ -1295,6 +1360,19 @@
       "channel": "x",
       "source": "SpottersArg",
       "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2124992726085317043",
+      "publishedAt": "2026-11-23",
+      "airline": "China Eastern",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "baja",
+      "title": "China Eastern: 95,88% de ocupación en el vuelo Shanghai-Auckland-Buenos Aires del 23/11",
+      "summary": "303 pasajeros; la ruta no baja de 300 por vuelo."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
       "sourceUrl": "https://x.com/SpottersArg/status/2124550211783520296",
       "publishedAt": "2026-11-22",
       "airline": "Aerolíneas Argentinas",
@@ -1331,19 +1409,6 @@
       "summary": "Por ahora la usaron solo A320 y A321 de JetSMART."
     },
     {
-      "channel": "x",
-      "source": "SpottersArg",
-      "sourceHandle": "SpottersArg",
-      "sourceUrl": "https://x.com/SpottersArg/status/2124992726085317043",
-      "publishedAt": "2026-11-23",
-      "airline": "China Eastern",
-      "segment": "rutas",
-      "fuelTag": "ninguno",
-      "relevance": "baja",
-      "title": "China Eastern: 95,88% de ocupación en el vuelo Shanghai-Auckland-Buenos Aires del 23/11",
-      "summary": "303 pasajeros; la ruta no baja de 300 por vuelo."
-    },
-    {
       "channel": "web",
       "source": "REPORTUR",
       "sourceHandle": "reportur",
@@ -1355,6 +1420,19 @@
       "relevance": "alta",
       "title": "Plus Ultra: Despegar prioriza a pasajeros varados y ~200 damnificados crean una plataforma",
       "summary": "La suspensión de Buenos Aires-Madrid regiría en principio hasta el 15/12 mientras la aerolínea atraviesa un preconcurso de acreedores; los tickets posteriores siguen activos en sistemas y rechaza reembolsos."
+    },
+    {
+      "channel": "x",
+      "source": "X @SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2123567497047572499",
+      "publishedAt": "2026-11-20",
+      "airline": "China Eastern",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "China Eastern llena en noviembre Shanghai-Auckland-Buenos Aires",
+      "summary": "Vuelos del 12/11 (305 pax, 96,52%), 16/11 (302 pax, 95,57%) y 19/11 (306 pax) con ocupaciones cercanas al 96%."
     },
     {
       "channel": "web",
@@ -1381,19 +1459,6 @@
       "relevance": "media",
       "title": "Avion Express Brasil recibe un segundo A320 por su acuerdo ACMI con JOY Airline",
       "summary": "El contrato de un año arranca en diciembre y prevé un A320 de 180 asientos basado en Jujuy; JOY opera desde el 16/11 con CRJ200 (12 frecuencias semanales Jujuy-Aeroparque y 7 Jujuy-Córdoba)."
-    },
-    {
-      "channel": "x",
-      "source": "X @SpottersArg",
-      "sourceHandle": "SpottersArg",
-      "sourceUrl": "https://x.com/SpottersArg/status/2123567497047572499",
-      "publishedAt": "2026-11-20",
-      "airline": "China Eastern",
-      "segment": "rutas",
-      "fuelTag": "ninguno",
-      "relevance": "media",
-      "title": "China Eastern llena en noviembre Shanghai-Auckland-Buenos Aires",
-      "summary": "Vuelos del 12/11 (305 pax, 96,52%), 16/11 (302 pax, 95,57%) y 19/11 (306 pax) con ocupaciones cercanas al 96%."
     },
     {
       "channel": "x",
@@ -1451,6 +1516,19 @@
       "channel": "x",
       "source": "SpottersArg",
       "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2123245345672970350",
+      "publishedAt": "2026-11-19",
+      "airline": "varias",
+      "segment": "infraestructura",
+      "fuelTag": "ninguno",
+      "relevance": "baja",
+      "title": "Ezeiza: habilitada la calle Hotel hacia la pista 11-29 y Emirates ya la usa",
+      "summary": "Según el spotter, el Emirates está operando por esa calle de rodaje; la pista 11-29 recuperó sus 3.300 m el 11/11."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
       "sourceUrl": "https://x.com/SpottersArg/status/2123080410531819614",
       "publishedAt": "2026-11-18",
       "airline": "El Al",
@@ -1498,19 +1576,6 @@
       "relevance": "media",
       "title": "Aeropuertos Argentina presentó ampliaciones en Catamarca y Santiago del Estero: USD 4 millones en cada una",
       "summary": "JetSMART se suma a Aerolíneas en Santiago del Estero desde el 10/12 según Aviacionline."
-    },
-    {
-      "channel": "x",
-      "source": "SpottersArg",
-      "sourceHandle": "SpottersArg",
-      "sourceUrl": "https://x.com/SpottersArg/status/2123245345672970350",
-      "publishedAt": "2026-11-19",
-      "airline": "varias",
-      "segment": "infraestructura",
-      "fuelTag": "ninguno",
-      "relevance": "baja",
-      "title": "Ezeiza: habilitada la calle Hotel hacia la pista 11-29 y Emirates ya la usa",
-      "summary": "Según el spotter, el Emirates está operando por esa calle de rodaje; la pista 11-29 recuperó sus 3.300 m el 11/11."
     },
     {
       "channel": "web",
@@ -1565,6 +1630,19 @@
       "summary": "Por segundo día consecutivo el Frankfurt-Buenos Aires, operado por el Boeing 747-8 D-ABYU, llegó con todos los asientos ocupados."
     },
     {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2122513169314963780",
+      "publishedAt": "2026-11-17",
+      "airline": "Plus Ultra",
+      "segment": "rutas",
+      "fuelTag": "combustible",
+      "relevance": "alta",
+      "title": "Plus Ultra dejó de volar Madrid-Buenos Aires: el último vuelo fue el 14/11",
+      "summary": "Tras menos de seis meses de operación, la aerolínea confirmó el fin de la ruta; la suspensión formal rige desde el 17/11."
+    },
+    {
       "channel": "web",
       "source": "Aviacionline",
       "sourceHandle": "aviacionline",
@@ -1589,19 +1667,6 @@
       "relevance": "media",
       "title": "San Juan pide más frecuencias y rutas a Chile, Brasil y Europa",
       "summary": "Aerolíneas cerrará noviembre y diciembre con 20.000 asientos mensuales y 19 frecuencias semanales a San Juan; JetSMART arranca Aeroparque-San Juan el 19/11 con 5 frecuencias semanales y Plus Ultra propuso Madrid-San Juan. La minería empuja la demanda."
-    },
-    {
-      "channel": "x",
-      "source": "SpottersArg",
-      "sourceHandle": "SpottersArg",
-      "sourceUrl": "https://x.com/SpottersArg/status/2122513169314963780",
-      "publishedAt": "2026-11-17",
-      "airline": "Plus Ultra",
-      "segment": "rutas",
-      "fuelTag": "combustible",
-      "relevance": "alta",
-      "title": "Plus Ultra dejó de volar Madrid-Buenos Aires: el último vuelo fue el 14/11",
-      "summary": "Tras menos de seis meses de operación, la aerolínea confirmó el fin de la ruta; la suspensión formal rige desde el 17/11."
     },
     {
       "channel": "x",
@@ -1644,32 +1709,6 @@
     },
     {
       "channel": "web",
-      "source": "Informadora",
-      "sourceHandle": "informadora",
-      "sourceUrl": "https://informadora.com/argentina/economia/2026/11/14/paro-a-la-japonesa-ezeiza-aeroparque-que-es-demoras-vuelos/",
-      "publishedAt": "2026-11-14",
-      "airline": "varias",
-      "segment": "operaciones",
-      "fuelTag": "ninguno",
-      "relevance": "alta",
-      "title": "ATE-ANAC: el paro a la japonesa del viernes dejó demoras y viene una segunda etapa del 16 al 20/11",
-      "summary": "El viernes 13 hubo demoras de más de una hora en migraciones de Ezeiza y al menos ocho salidas de Aerolíneas demoradas en Aeroparque; Aeropuertos Argentina 2000 dice que operaban con normalidad. Sin cancelaciones informadas. El gremio anunció una nueva etapa desde hoy hasta el viernes 20."
-    },
-    {
-      "channel": "web",
-      "source": "Trama Nacional",
-      "sourceHandle": "tramanacional",
-      "sourceUrl": "https://tramanacional.com/2026/11/15/falla-comunicaciones-aerea-eeuu-impacto-ezeiza/",
-      "publishedAt": "2026-11-15",
-      "airline": "varias",
-      "segment": "operaciones",
-      "fuelTag": "ninguno",
-      "relevance": "alta",
-      "title": "Falla de comunicaciones en EE.UU. frenó cuatro horas los vuelos y generó demoras en Ezeiza",
-      "summary": "Se cancelaron unas 7.700 operaciones en EE.UU. según FlightAware. En Ezeiza el AR1302 a Miami despegó a las 04:14 en vez de las 22:45 del viernes, el AA900 se reprogramó casi 23 horas y un vuelo de LATAM fue desviado a Colombia. Las aerolíneas estadounidenses advierten reprogramaciones hasta hoy lunes."
-    },
-    {
-      "channel": "web",
       "source": "Aviation Club Center",
       "sourceHandle": "aviationclubcenter",
       "sourceUrl": "https://aviationclubcenter.com/es/2026/11/16/ita-airways-aumenta-sus-vuelos-entre-roma-y-buenos-aires/",
@@ -1708,6 +1747,19 @@
       "summary": "El A350 TC-LHI estuvo cerca de salir de la pista por una calle de rodaje clausurada por obras, según SpottersArg."
     },
     {
+      "channel": "web",
+      "source": "Trama Nacional",
+      "sourceHandle": "tramanacional",
+      "sourceUrl": "https://tramanacional.com/2026/11/15/falla-comunicaciones-aerea-eeuu-impacto-ezeiza/",
+      "publishedAt": "2026-11-15",
+      "airline": "varias",
+      "segment": "operaciones",
+      "fuelTag": "ninguno",
+      "relevance": "alta",
+      "title": "Falla de comunicaciones en EE.UU. frenó cuatro horas los vuelos y generó demoras en Ezeiza",
+      "summary": "Se cancelaron unas 7.700 operaciones en EE.UU. según FlightAware. En Ezeiza el AR1302 a Miami despegó a las 04:14 en vez de las 22:45 del viernes, el AA900 se reprogramó casi 23 horas y un vuelo de LATAM fue desviado a Colombia. Las aerolíneas estadounidenses advierten reprogramaciones hasta hoy lunes."
+    },
+    {
       "channel": "x",
       "source": "SpottersArg",
       "sourceHandle": "SpottersArg",
@@ -1732,6 +1784,19 @@
       "relevance": "media",
       "title": "Level vuela Barcelona-Buenos Aires con escala técnica en Gran Canaria del 16 al 26/11",
       "summary": "Por obras en el aeropuerto El Prat, según SpottersArg."
+    },
+    {
+      "channel": "web",
+      "source": "Informadora",
+      "sourceHandle": "informadora",
+      "sourceUrl": "https://informadora.com/argentina/economia/2026/11/14/paro-a-la-japonesa-ezeiza-aeroparque-que-es-demoras-vuelos/",
+      "publishedAt": "2026-11-14",
+      "airline": "varias",
+      "segment": "operaciones",
+      "fuelTag": "ninguno",
+      "relevance": "alta",
+      "title": "ATE-ANAC: el paro a la japonesa del viernes dejó demoras y viene una segunda etapa del 16 al 20/11",
+      "summary": "El viernes 13 hubo demoras de más de una hora en migraciones de Ezeiza y al menos ocho salidas de Aerolíneas demoradas en Aeroparque; Aeropuertos Argentina 2000 dice que operaban con normalidad. Sin cancelaciones informadas. El gremio anunció una nueva etapa desde hoy hasta el viernes 20."
     },
     {
       "channel": "web",
@@ -1851,19 +1916,6 @@
       "summary": "FB Líneas Aéreas pidió a la Cámara Comercial apartar al juez Pesaresi (Juzgado Comercial N°24), por requerimientos que podrían demorar el trámite. La deuda ronda los USD 120 M; todavía no hay fecha de reinicio de vuelos."
     },
     {
-      "channel": "web",
-      "source": "AeroMarket",
-      "sourceHandle": "aeromarket",
-      "sourceUrl": "https://aeromarket.com.ar/la-semana-aeronautica-296/",
-      "publishedAt": "2026-11-11",
-      "airline": "Aeropuertos",
-      "segment": "regulacion",
-      "fuelTag": "ninguno",
-      "relevance": "media",
-      "title": "Chapelco sube a Categoría I: la tasa internacional pasa de USD 37,97 a USD 51",
-      "summary": "El ORSNA lo dispuso por Resolución 78/2026 (11/11). Es un ascenso tarifario (+34,3%) que rige 30 días después de su publicación."
-    },
-    {
       "channel": "x",
       "source": "SpottersArg",
       "sourceHandle": "SpottersArg",
@@ -1880,19 +1932,6 @@
       "channel": "x",
       "source": "SpottersArg",
       "sourceHandle": "SpottersArg",
-      "sourceUrl": "https://x.com/SpottersArg/status/2120656795387498619",
-      "publishedAt": "2026-11-11",
-      "airline": "Iberia",
-      "segment": "operaciones",
-      "fuelTag": "ninguno",
-      "relevance": "media",
-      "title": "Vuelve un A350 a Buenos Aires: Iberia EC-NXC desde Madrid con 98% de ocupación",
-      "summary": "Primer Airbus A350 en aterrizar en 18 días: 344 pasajeros a bordo."
-    },
-    {
-      "channel": "x",
-      "source": "SpottersArg",
-      "sourceHandle": "SpottersArg",
       "sourceUrl": "https://x.com/SpottersArg/status/2120704047778808139",
       "publishedAt": "2026-11-12",
       "airline": "American / Delta / ITA / KLM / Lufthansa / United",
@@ -1901,6 +1940,32 @@
       "relevance": "alta",
       "title": "Vuelven American, Delta, ITA, KLM, Lufthansa y United tras 18 días sin operar",
       "summary": "Los primeros vuelos de estas aerolíneas ya van rumbo a Buenos Aires tras la reapertura completa de la pista de Ezeiza."
+    },
+    {
+      "channel": "web",
+      "source": "AeroMarket",
+      "sourceHandle": "aeromarket",
+      "sourceUrl": "https://aeromarket.com.ar/la-semana-aeronautica-296/",
+      "publishedAt": "2026-11-11",
+      "airline": "Aeropuertos",
+      "segment": "regulacion",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "Chapelco sube a Categoría I: la tasa internacional pasa de USD 37,97 a USD 51",
+      "summary": "El ORSNA lo dispuso por Resolución 78/2026 (11/11). Es un ascenso tarifario (+34,3%) que rige 30 días después de su publicación."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2120656795387498619",
+      "publishedAt": "2026-11-11",
+      "airline": "Iberia",
+      "segment": "operaciones",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "Vuelve un A350 a Buenos Aires: Iberia EC-NXC desde Madrid con 98% de ocupación",
+      "summary": "Primer Airbus A350 en aterrizar en 18 días: 344 pasajeros a bordo."
     },
     {
       "channel": "x",
@@ -1994,6 +2059,19 @@
       "summary": "Completó el tramo Córdoba-Aeroparque de la operación especial; hoy sigue el traslado a Lima."
     },
     {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2119954385945894936",
+      "publishedAt": "2026-11-10",
+      "airline": "varias",
+      "segment": "operaciones",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "Restricciones temporales hoy en Aeroparque y Córdoba por el viaje del papa",
+      "summary": "Aeroparque de 06:30 a 08:30 y de 17:10 a 19:10; Córdoba de 07:30 a 09:30 y de 15:55 a 17:55."
+    },
+    {
       "channel": "web",
       "source": "Aviacionline",
       "sourceHandle": "aviacionline",
@@ -2044,19 +2122,6 @@
       "relevance": "media",
       "title": "Terminan las obras del cruce de pistas de Ezeiza y vuelven los vuelos largos",
       "summary": "American retoma Miami con tres diarios desde el 11/12, Delta recupera Atlanta con dos diarios, United vuelve con Houston duplicado y Air France reanuda el 12/11; Iberia ya opera A330 en algunos diurnos."
-    },
-    {
-      "channel": "x",
-      "source": "SpottersArg",
-      "sourceHandle": "SpottersArg",
-      "sourceUrl": "https://x.com/SpottersArg/status/2119954385945894936",
-      "publishedAt": "2026-11-10",
-      "airline": "varias",
-      "segment": "operaciones",
-      "fuelTag": "ninguno",
-      "relevance": "media",
-      "title": "Restricciones temporales hoy en Aeroparque y Córdoba por el viaje del papa",
-      "summary": "Aeroparque de 06:30 a 08:30 y de 17:10 a 19:10; Córdoba de 07:30 a 09:30 y de 15:55 a 17:55."
     },
     {
       "channel": "x",
@@ -2216,19 +2281,6 @@
     },
     {
       "channel": "web",
-      "source": "Aviacionline",
-      "sourceHandle": "aviacionline",
-      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/argentina/ate-realizara-una-retencion-de-tareas-este-viernes-en-mas-de-27-aeropuertos-y-trabajara-a-reglamento-en-ezeiza-y-aeroparque_a6ae9d630bcf08930c4106f74",
-      "publishedAt": "2026-11-03",
-      "airline": "ANAC",
-      "segment": "regulacion",
-      "fuelTag": "ninguno",
-      "relevance": "alta",
-      "title": "ATE retiene tareas hoy en más de 27 aeropuertos y trabaja a reglamento en Ezeiza y Aeroparque",
-      "summary": "Los trabajadores de ANAC nucleados en ATE retienen tareas este viernes en más de 27 aeropuertos y aplican un paro a la japonesa en Ezeiza y Aeroparque, con controles totales que pueden demorar o cancelar vuelos. Solo garantizan sanitarios, humanitarios, de órganos y oficiales; reclaman autobombas, ambulancias y una negociación salarial."
-    },
-    {
-      "channel": "web",
       "source": "REPORTUR",
       "sourceHandle": "reportur",
       "sourceUrl": "https://www.reportur.com/argentina/2026/11/05/argentina-aerolineas-sufriran-cambios-en-202-vuelos-por-el-papa/",
@@ -2252,19 +2304,6 @@
       "relevance": "media",
       "title": "LATAM Colombia refuerza Miami, Orlando, Lima y usa A330 de Wamos en São Paulo",
       "summary": "Para el invierno boreal, Bogotá-Miami y Bogotá-Orlando suben a 14 frecuencias semanales en diciembre y enero. Bogotá-Lima llega a 28 en enero-febrero y Santiago y São Paulo quedan en 21. En la ruta brasileña operará A330-200 de Wamos Air con 286 asientos."
-    },
-    {
-      "channel": "web",
-      "source": "Aviacionline",
-      "sourceHandle": "aviacionline",
-      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/colombia/avianca-moviliza-insumos-a-galapagos-por-emergencia-climatica_a6aebba68ea97836037802a1d",
-      "publishedAt": "2026-11-04",
-      "airline": "Avianca",
-      "segment": "operaciones",
-      "fuelTag": "ninguno",
-      "relevance": "media",
-      "title": "Avianca llevó un A320neo chárter con ayuda a Galápagos por la emergencia climática",
-      "summary": "Avianca operó un vuelo especial con un A320neo para trasladar material de construcción y alimentos no perecederos a Galápagos, en coordinación con el gobierno ecuatoriano y la Cruz Roja. Ya suma 18 vuelos de itinerario en la zona y apoya la extensión horaria de Baltra."
     },
     {
       "channel": "x",
@@ -2304,6 +2343,19 @@
       "relevance": "media",
       "title": "El papa León XIV parte de Roma a Montevideo en un A330neo de ITA Airways",
       "summary": "SpottersArg anticipó que León XIV inicia su gira sudamericana partiendo de Roma a las 07:00 hora local rumbo a Montevideo a bordo de un Airbus A330neo de ITA Airways, antes de seguir hacia Argentina."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/colombia/avianca-moviliza-insumos-a-galapagos-por-emergencia-climatica_a6aebba68ea97836037802a1d",
+      "publishedAt": "2026-11-04",
+      "airline": "Avianca",
+      "segment": "operaciones",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "Avianca llevó un A320neo chárter con ayuda a Galápagos por la emergencia climática",
+      "summary": "Avianca operó un vuelo especial con un A320neo para trasladar material de construcción y alimentos no perecederos a Galápagos, en coordinación con el gobierno ecuatoriano y la Cruz Roja. Ya suma 18 vuelos de itinerario en la zona y apoya la extensión horaria de Baltra."
     },
     {
       "channel": "web",
@@ -2452,6 +2504,45 @@
       "channel": "web",
       "source": "Aviacionline",
       "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/peru/milan-lima-en-los-planes-de-ita-airways_a6aeaffe8bcf08930c425ab7f",
+      "publishedAt": "2026-11-04",
+      "airline": "ITA Airways",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "Milán-Lima, en los planes de ITA Airways",
+      "summary": "La aerolínea del grupo Lufthansa combinaría en una misma rotación los vuelos Roma-Lima y Milán-Lima, sin abrir base en Lombardía, mientras Emirates espera autorización para operar esa ruta con derechos de quinta libertad."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/brasil/air-canada-reactivo-sus-vuelos-estacionales-a-rio-de-janeiro-con-aviones-boeing-787-9_a6aeb0380bcf08930c425df9e",
+      "publishedAt": "2026-11-04",
+      "airline": "Air Canada",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "baja",
+      "title": "Air Canada reactivó sus vuelos estacionales a Río de Janeiro con 787-9",
+      "summary": "La segunda temporada de la ruta se extiende hasta el 27 de marzo; en la anterior transportó más de 13.000 pasajeros con una ocupación cercana al 90%."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/argentina/ate-realizara-una-retencion-de-tareas-este-viernes-en-mas-de-27-aeropuertos-y-trabajara-a-reglamento-en-ezeiza-y-aeroparque_a6ae9d630bcf08930c4106f74",
+      "publishedAt": "2026-11-03",
+      "airline": "ANAC",
+      "segment": "regulacion",
+      "fuelTag": "ninguno",
+      "relevance": "alta",
+      "title": "ATE retiene tareas hoy en más de 27 aeropuertos y trabaja a reglamento en Ezeiza y Aeroparque",
+      "summary": "Los trabajadores de ANAC nucleados en ATE retienen tareas este viernes en más de 27 aeropuertos y aplican un paro a la japonesa en Ezeiza y Aeroparque, con controles totales que pueden demorar o cancelar vuelos. Solo garantizan sanitarios, humanitarios, de órganos y oficiales; reclaman autobombas, ambulancias y una negociación salarial."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
       "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/argentina/jetsmart-volvio-a-posadas-con-un-vuelo-diario-desde-aeroparque_a6aea9429bcf08930c42289c7",
       "publishedAt": "2026-11-03",
       "airline": "JetSMART",
@@ -2491,19 +2582,6 @@
       "channel": "web",
       "source": "Aviacionline",
       "sourceHandle": "aviacionline",
-      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/peru/milan-lima-en-los-planes-de-ita-airways_a6aeaffe8bcf08930c425ab7f",
-      "publishedAt": "2026-11-04",
-      "airline": "ITA Airways",
-      "segment": "rutas",
-      "fuelTag": "ninguno",
-      "relevance": "media",
-      "title": "Milán-Lima, en los planes de ITA Airways",
-      "summary": "La aerolínea del grupo Lufthansa combinaría en una misma rotación los vuelos Roma-Lima y Milán-Lima, sin abrir base en Lombardía, mientras Emirates espera autorización para operar esa ruta con derechos de quinta libertad."
-    },
-    {
-      "channel": "web",
-      "source": "Aviacionline",
-      "sourceHandle": "aviacionline",
       "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/centroamerica-y-el-caribe/costa-rica/lufthansa-estrena-el-dreamliner-en-costa-rica-y-sube-a-cinco-vuelos-semanales_a6aea5b40bcf08930c41ed7d8",
       "publishedAt": "2026-11-03",
       "airline": "Lufthansa",
@@ -2512,19 +2590,6 @@
       "relevance": "media",
       "title": "Lufthansa estrena el 787 en Costa Rica y sube a cinco vuelos semanales",
       "summary": "Reemplazó el A340-300 por el Boeing 787-9 con cabinas Allegris en la ruta Fráncfort-San José, que pasa de tres a cinco frecuencias semanales."
-    },
-    {
-      "channel": "web",
-      "source": "Aviacionline",
-      "sourceHandle": "aviacionline",
-      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/brasil/air-canada-reactivo-sus-vuelos-estacionales-a-rio-de-janeiro-con-aviones-boeing-787-9_a6aeb0380bcf08930c425df9e",
-      "publishedAt": "2026-11-04",
-      "airline": "Air Canada",
-      "segment": "rutas",
-      "fuelTag": "ninguno",
-      "relevance": "baja",
-      "title": "Air Canada reactivó sus vuelos estacionales a Río de Janeiro con 787-9",
-      "summary": "La segunda temporada de la ruta se extiende hasta el 27 de marzo; en la anterior transportó más de 13.000 pasajeros con una ocupación cercana al 90%."
     },
     {
       "channel": "x",
@@ -2593,6 +2658,19 @@
     },
     {
       "channel": "web",
+      "source": "Reportur",
+      "sourceHandle": "reportur",
+      "sourceUrl": "https://www.reportur.com/argentina/2026/11/03/cybermonday-ar-sin-intereses-y-avianca-copa-y-gol-rebajan-50/",
+      "publishedAt": "2026-11-03",
+      "airline": "Varias",
+      "segment": "comercial",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "CyberMonday: las aerolíneas salen a vender verano y primer semestre 2027",
+      "summary": "Aerolíneas Argentinas aplica 10% de descuento en toda su red hasta el miércoles 4, sin restricción de fechas y con hasta 12 cuotas en cabotaje; Avianca, Copa y Arajet rebajan hasta 50% hacia el Caribe y Norteamérica, Gol apuesta a Brasil y JetSMART ofrece hasta 58% en su campaña Cyber SMART."
+    },
+    {
+      "channel": "web",
       "source": "El Cronista",
       "sourceHandle": "cronista",
       "sourceUrl": "https://www.cronista.com/negocios/ultimatum-a-flybondi-los-dias-contados-para-evitar-su-quiebra-y-la-deuda-que-arrastra/",
@@ -2616,19 +2694,6 @@
       "relevance": "media",
       "title": "JetSMART recibe dos Airbus A320neo nuevos desde Mobile",
       "summary": "Los CC-DOC y CC-DOD, A320-271neo con motores PW1100G y 186 asientos, llegaron a Santiago desde la planta de Airbus en Alabama para la flota chilena; la aerolínea destaca hasta 20% menos consumo de combustible por asiento que el A320ceo."
-    },
-    {
-      "channel": "web",
-      "source": "Reportur",
-      "sourceHandle": "reportur",
-      "sourceUrl": "https://www.reportur.com/argentina/2026/11/03/cybermonday-ar-sin-intereses-y-avianca-copa-y-gol-rebajan-50/",
-      "publishedAt": "2026-11-03",
-      "airline": "Varias",
-      "segment": "comercial",
-      "fuelTag": "ninguno",
-      "relevance": "media",
-      "title": "CyberMonday: las aerolíneas salen a vender verano y primer semestre 2027",
-      "summary": "Aerolíneas Argentinas aplica 10% de descuento en toda su red hasta el miércoles 4, sin restricción de fechas y con hasta 12 cuotas en cabotaje; Avianca, Copa y Arajet rebajan hasta 50% hacia el Caribe y Norteamérica, Gol apuesta a Brasil y JetSMART ofrece hasta 58% en su campaña Cyber SMART."
     },
     {
       "channel": "web",
@@ -2710,32 +2775,6 @@
     },
     {
       "channel": "web",
-      "source": "País Productivo",
-      "sourceHandle": "paisproductivo",
-      "sourceUrl": "https://paisproductivo.com.ar/breves-de-transporte-y-turismo-de-aca-y-de-alla-53/",
-      "publishedAt": "2026-10-31",
-      "airline": "Plus Ultra",
-      "segment": "rutas",
-      "fuelTag": "jet",
-      "relevance": "alta",
-      "title": "Plus Ultra baja de cinco a dos sus vuelos semanales a Buenos Aires",
-      "summary": "La aerolínea española atribuyó el recorte a los desvíos a Montevideo por las obras en Ezeiza y a la suba de costos, en especial el combustible por la guerra en Medio Oriente, a cuatro meses de su vuelo inaugural."
-    },
-    {
-      "channel": "web",
-      "source": "Reportur",
-      "sourceHandle": "reportur",
-      "sourceUrl": "https://www.reportur.com/argentina/2026/10/30/ezeiza-american-cancela-vuelos-y-otras-30-aerolineas-los-modifican/",
-      "publishedAt": "2026-10-30",
-      "airline": "American Airlines",
-      "segment": "operaciones",
-      "fuelTag": "jet",
-      "relevance": "alta",
-      "title": "American suspende todos sus vuelos en Ezeiza durante la restricción de pista",
-      "summary": "Con la pista 11-29 reducida a 1.850 m hasta el 11/11, American canceló sus servicios desde Buenos Aires; Delta, United, Air Canada y varias europeas derivan pasajeros vía codeshare, mientras Iberia, Air Europa y Plus Ultra hacen escala de combustible en Montevideo y Aerolíneas e ITA en Río."
-    },
-    {
-      "channel": "web",
       "source": "Aviacionline",
       "sourceHandle": "aviacionline",
       "sourceUrl": "https://www.aviacionline.com/espanol/fabricantes-mro/la-faa-ordena-inspecciones-de-tanques-en-boeing-787-y-747-rigen-desde-el-7-de-diciembre_a6ae7736e9b2d9a633cb25dc6",
@@ -2800,6 +2839,19 @@
       "summary": "El EC-MTI llegó desde Madrid con 297 pasajeros (89% de ocupación), primer vuelo con 787-9 desde que la pista 11-29 quedó limitada a 1.850 metros."
     },
     {
+      "channel": "web",
+      "source": "País Productivo",
+      "sourceHandle": "paisproductivo",
+      "sourceUrl": "https://paisproductivo.com.ar/breves-de-transporte-y-turismo-de-aca-y-de-alla-53/",
+      "publishedAt": "2026-10-31",
+      "airline": "Plus Ultra",
+      "segment": "rutas",
+      "fuelTag": "jet",
+      "relevance": "alta",
+      "title": "Plus Ultra baja de cinco a dos sus vuelos semanales a Buenos Aires",
+      "summary": "La aerolínea española atribuyó el recorte a los desvíos a Montevideo por las obras en Ezeiza y a la suba de costos, en especial el combustible por la guerra en Medio Oriente, a cuatro meses de su vuelo inaugural."
+    },
+    {
       "channel": "x",
       "source": "SpottersArg",
       "sourceHandle": "SpottersArg",
@@ -2826,6 +2878,19 @@
       "summary": "El sábado a la mañana, entre otros, los AR 1133 desde Madrid y AR 1141 desde Roma fueron a Montevideo y el CM 367 de Copa desde Panamá terminó en Aeroparque."
     },
     {
+      "channel": "web",
+      "source": "Reportur",
+      "sourceHandle": "reportur",
+      "sourceUrl": "https://www.reportur.com/argentina/2026/10/30/ezeiza-american-cancela-vuelos-y-otras-30-aerolineas-los-modifican/",
+      "publishedAt": "2026-10-30",
+      "airline": "American Airlines",
+      "segment": "operaciones",
+      "fuelTag": "jet",
+      "relevance": "alta",
+      "title": "American suspende todos sus vuelos en Ezeiza durante la restricción de pista",
+      "summary": "Con la pista 11-29 reducida a 1.850 m hasta el 11/11, American canceló sus servicios desde Buenos Aires; Delta, United, Air Canada y varias europeas derivan pasajeros vía codeshare, mientras Iberia, Air Europa y Plus Ultra hacen escala de combustible en Montevideo y Aerolíneas e ITA en Río."
+    },
+    {
       "channel": "x",
       "source": "SpottersArg",
       "sourceHandle": "SpottersArg",
@@ -2842,19 +2907,6 @@
       "channel": "web",
       "source": "Aviacionline",
       "sourceHandle": "aviacionline",
-      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/chile/el-presidente-ejecutivo-de-sky-airline-plantea-que-la-escasez-fisica-no-explica-el-alza-del-combustible_a6ae3be68052cad7d01876643",
-      "publishedAt": "2026-10-29",
-      "airline": "SKY Airline",
-      "segment": "combustible",
-      "fuelTag": "jet",
-      "relevance": "alta",
-      "title": "El CEO de SKY dice que la escasez física no explica el alza del combustible",
-      "summary": "Comparó datos de la AIE y de Kpler con la evolución del Brent desde el inicio de la guerra con Irán y se preguntó cuánto del precio es prima de riesgo, especulación y margen de refinación, con el jet fuel por encima de USD 190 por barril."
-    },
-    {
-      "channel": "web",
-      "source": "Aviacionline",
-      "sourceHandle": "aviacionline",
       "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/las-aerolineas-pagan-costos-de-pasajeros-inadmisibles-que-corresponden-a-los-gobiernos-advierte-iata_a6ae46754052cad7d018e151b",
       "publishedAt": "2026-10-30",
       "airline": "—",
@@ -2863,6 +2915,32 @@
       "relevance": "media",
       "title": "IATA: las aerolíneas pagan costos de pasajeros inadmisibles que corresponden a los gobiernos",
       "summary": "Una encuesta a 49 aerolíneas y 22 autoridades fronterizas indica que las compañías asumen en más del 90% de los casos gastos que las normas de la OACI asignan a los Estados; el costo promedio por pasajero rechazado llega a USD 14.000 en Europa."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/infraestructura/aeropuertos-de-latinoamerica-y-el-caribe/aeropuertos-de-mexico/el-aicm-activo-el-primer-sistema-antidrones-en-un-aeropuerto-mexicano_a6ae469b6052cad7d018e327f",
+      "publishedAt": "2026-10-30",
+      "airline": "—",
+      "segment": "infraestructura",
+      "fuelTag": "ninguno",
+      "relevance": "baja",
+      "title": "El aeropuerto de Ciudad de México activó el primer sistema antidrones del país",
+      "summary": "En modo pasivo desde mayo, el sistema detectó 11.941 drones en la periferia del AICM y tomó el control de siete que estaban por ingresar al espacio restringido."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/chile/el-presidente-ejecutivo-de-sky-airline-plantea-que-la-escasez-fisica-no-explica-el-alza-del-combustible_a6ae3be68052cad7d01876643",
+      "publishedAt": "2026-10-29",
+      "airline": "SKY Airline",
+      "segment": "combustible",
+      "fuelTag": "jet",
+      "relevance": "alta",
+      "title": "El CEO de SKY dice que la escasez física no explica el alza del combustible",
+      "summary": "Comparó datos de la AIE y de Kpler con la evolución del Brent desde el inicio de la guerra con Irán y se preguntó cuánto del precio es prima de riesgo, especulación y margen de refinación, con el jet fuel por encima de USD 190 por barril."
     },
     {
       "channel": "web",
@@ -2889,19 +2967,6 @@
       "relevance": "baja",
       "title": "SATENA MRO obtuvo la certificación de la FAA",
       "summary": "Con el aval de la FAA, el taller colombiano ofrecerá servicios a aviones ATR, Embraer y Twin Otter bajo estándares de la autoridad estadounidense y sale al mercado internacional."
-    },
-    {
-      "channel": "web",
-      "source": "Aviacionline",
-      "sourceHandle": "aviacionline",
-      "sourceUrl": "https://www.aviacionline.com/espanol/infraestructura/aeropuertos-de-latinoamerica-y-el-caribe/aeropuertos-de-mexico/el-aicm-activo-el-primer-sistema-antidrones-en-un-aeropuerto-mexicano_a6ae469b6052cad7d018e327f",
-      "publishedAt": "2026-10-30",
-      "airline": "—",
-      "segment": "infraestructura",
-      "fuelTag": "ninguno",
-      "relevance": "baja",
-      "title": "El aeropuerto de Ciudad de México activó el primer sistema antidrones del país",
-      "summary": "En modo pasivo desde mayo, el sistema detectó 11.941 drones en la periferia del AICM y tomó el control de siete que estaban por ingresar al espacio restringido."
     },
     {
       "channel": "x",
@@ -3063,32 +3128,6 @@
       "channel": "web",
       "source": "Aviacionline",
       "sourceHandle": "aviacionline",
-      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/colombia/latam-airlines-volara-entre-buenos-aires-y-barranquilla-para-la-final-de-la-copa-sudamericana_a6ae1150f3b8bc1d5d4ee4a63",
-      "publishedAt": "2026-10-27",
-      "airline": "LATAM",
-      "segment": "rutas",
-      "fuelTag": "ninguno",
-      "relevance": "alta",
-      "title": "LATAM volará Buenos Aires-Barranquilla para la final de la Copa Sudamericana",
-      "summary": "LATAM Colombia programó cuatro vuelos directos no regulares desde Buenos Aires a Barranquilla el 21 de noviembre para la final entre Boca Juniors y Atlético Mineiro; la vuelta sale al día siguiente."
-    },
-    {
-      "channel": "web",
-      "source": "Aviacionline",
-      "sourceHandle": "aviacionline",
-      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/colombia/latam-apunta-al-hub-de-delta-y-busca-conectar-medellin-con-atlanta_a6ae0e7691dad4c418591c296",
-      "publishedAt": "2026-10-27",
-      "airline": "LATAM",
-      "segment": "rutas",
-      "fuelTag": "ninguno",
-      "relevance": "media",
-      "title": "LATAM busca conectar Medellín con Atlanta, el hub de Delta",
-      "summary": "LATAM y el Gobierno colombiano iniciaron conversaciones preliminares para una ruta sin escalas Rionegro (MDE)-Atlanta (ATL), principal centro de conexiones de su socio Delta."
-    },
-    {
-      "channel": "web",
-      "source": "Aviacionline",
-      "sourceHandle": "aviacionline",
       "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/venezuela/tap-air-portugal-retoma-sus-vuelos-entre-lisboa-y-caracas_a6ae17c6d6fef2a846652f7d8",
       "publishedAt": "2026-10-28",
       "airline": "TAP Air Portugal",
@@ -3110,6 +3149,32 @@
       "relevance": "media",
       "title": "Arajet crece 50% en pasajeros en Canadá y suma vuelos",
       "summary": "La low cost dominicana registró un alza del 50% en pasajeros en Canadá y planea pasar de cuatro a seis frecuencias semanales a Toronto y Montreal, apuntando a conectar Norteamérica con Sudamérica vía Santo Domingo."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/colombia/latam-airlines-volara-entre-buenos-aires-y-barranquilla-para-la-final-de-la-copa-sudamericana_a6ae1150f3b8bc1d5d4ee4a63",
+      "publishedAt": "2026-10-27",
+      "airline": "LATAM",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "alta",
+      "title": "LATAM volará Buenos Aires-Barranquilla para la final de la Copa Sudamericana",
+      "summary": "LATAM Colombia programó cuatro vuelos directos no regulares desde Buenos Aires a Barranquilla el 21 de noviembre para la final entre Boca Juniors y Atlético Mineiro; la vuelta sale al día siguiente."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/colombia/latam-apunta-al-hub-de-delta-y-busca-conectar-medellin-con-atlanta_a6ae0e7691dad4c418591c296",
+      "publishedAt": "2026-10-27",
+      "airline": "LATAM",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "LATAM busca conectar Medellín con Atlanta, el hub de Delta",
+      "summary": "LATAM y el Gobierno colombiano iniciaron conversaciones preliminares para una ruta sin escalas Rionegro (MDE)-Atlanta (ATL), principal centro de conexiones de su socio Delta."
     },
     {
       "channel": "web",
@@ -3333,32 +3398,6 @@
       "summary": "Según la programación de Cirium Diio Mi al 23 de octubre, las principales ciudades de 13 países sudamericanos tienen 658 vuelos non-stop semanales a Europa, África, Medio Oriente, Asia y Oceanía para diciembre, con más de 208.000 asientos. São Paulo concentra 267 (41%), seguida por Bogotá con 98 y Buenos Aires con 88; Madrid es el gran destino con 246 vuelos."
     },
     {
-      "channel": "web",
-      "source": "Aviacionline",
-      "sourceHandle": null,
-      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-general/la-aviacion-argentina-empieza-a-salir-del-grupo-de-whatsapp_a6adcc35730605f2dd311cfcc",
-      "publishedAt": "2026-10-24",
-      "airline": null,
-      "segment": "aviacion-general",
-      "fuelTag": "ninguno",
-      "relevance": "baja",
-      "title": "Altuvia busca ordenar la aviación general argentina fuera de los grupos de WhatsApp",
-      "summary": "La plataforma Altuvia, lanzada el 24 de junio de 2026, reúne en un solo lugar reservas, controles previos al vuelo, servicios, cobros y compraventa de aeronaves para clubes, escuelas y propietarios, que hoy coordinan con grupos de mensajería, planillas y llamadas, incluso para saber dónde cargar combustible."
-    },
-    {
-      "channel": "web",
-      "source": "Reuters (vía Investing.com)",
-      "sourceHandle": null,
-      "sourceUrl": "https://www.investing.com/news/commodities-news/oil-little-changed-as-supply-concern-lingers-amid-houthi-attacks-on-saudi-arabia-4967907",
-      "publishedAt": "2026-10-23",
-      "airline": null,
-      "segment": "combustible",
-      "fuelTag": "jet",
-      "relevance": "alta",
-      "title": "El Brent cerró la semana en US$116,72, máximo desde el 29 de abril",
-      "summary": "El viernes 23 los futuros del Brent subieron US$3,55 (3,14%) y cerraron en US$116,72 por barril; el WTI subió 3,8% a US$103,27. Por los ataques hutíes en Arabia Saudita y un derrame de petróleo frente a Emiratos, el Brent ganó 6% en la semana. EE.UU. autorizó un intercambio de emergencia de hasta 400.000 barriles de la reserva estratégica por un problema en la refinería de Phillips 66 en Lake Charles."
-    },
-    {
       "channel": "x",
       "source": "SpottersArg",
       "sourceHandle": "@SpottersArg",
@@ -3412,6 +3451,58 @@
     },
     {
       "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": null,
+      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-general/la-aviacion-argentina-empieza-a-salir-del-grupo-de-whatsapp_a6adcc35730605f2dd311cfcc",
+      "publishedAt": "2026-10-24",
+      "airline": null,
+      "segment": "aviacion-general",
+      "fuelTag": "ninguno",
+      "relevance": "baja",
+      "title": "Altuvia busca ordenar la aviación general argentina fuera de los grupos de WhatsApp",
+      "summary": "La plataforma Altuvia, lanzada el 24 de junio de 2026, reúne en un solo lugar reservas, controles previos al vuelo, servicios, cobros y compraventa de aeronaves para clubes, escuelas y propietarios, que hoy coordinan con grupos de mensajería, planillas y llamadas, incluso para saber dónde cargar combustible."
+    },
+    {
+      "channel": "web",
+      "source": "Reuters (vía Investing.com)",
+      "sourceHandle": null,
+      "sourceUrl": "https://www.investing.com/news/commodities-news/oil-little-changed-as-supply-concern-lingers-amid-houthi-attacks-on-saudi-arabia-4967907",
+      "publishedAt": "2026-10-23",
+      "airline": null,
+      "segment": "combustible",
+      "fuelTag": "jet",
+      "relevance": "alta",
+      "title": "El Brent cerró la semana en US$116,72, máximo desde el 29 de abril",
+      "summary": "El viernes 23 los futuros del Brent subieron US$3,55 (3,14%) y cerraron en US$116,72 por barril; el WTI subió 3,8% a US$103,27. Por los ataques hutíes en Arabia Saudita y un derrame de petróleo frente a Emiratos, el Brent ganó 6% en la semana. EE.UU. autorizó un intercambio de emergencia de hasta 400.000 barriles de la reserva estratégica por un problema en la refinería de Phillips 66 en Lake Charles."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": null,
+      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/brasil/sao-paulo-tendra-un-cuarto-aeropuerto-con-vuelos-comerciales_a6adac78ab05b71125bdce031",
+      "publishedAt": "2026-10-23",
+      "airline": "Azul",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "São Paulo suma un cuarto aeropuerto comercial: Azul Conecta volará desde Campo de Marte",
+      "summary": "Campo de Marte, en la zona norte de São Paulo y hasta ahora dedicado a aviación ejecutiva y helicópteros, tendrá vuelos comerciales desde el 27 de diciembre. Azul Conecta abrió la venta para una operación estacional a Angra dos Reis y Jacarepaguá (Río de Janeiro) durante Año Nuevo y Carnaval. Es el aeropuerto más cercano al centro, a unos 4 km, con una pista de 1.600 metros."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": null,
+      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/colombia/avianca-convierte-la-ruta-cali-miami-en-permanente_a6adadcc9b05b71125be2462c",
+      "publishedAt": "2026-10-23",
+      "airline": "Avianca",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "baja",
+      "title": "Avianca hace permanente la ruta Cali-Miami",
+      "summary": "La ruta deja de ser estacional y vuelve el 17 de diciembre: vuelo diario hasta el 31 de enero de 2027 y luego cuatro frecuencias semanales (lunes, miércoles, viernes y domingo), con cabina Business Class Americas."
+    },
+    {
+      "channel": "web",
       "source": "Infobae",
       "sourceHandle": null,
       "sourceUrl": "https://www.infobae.com/economia/2026/10/22/la-suba-del-combustible-por-la-guerra-hizo-que-aerolineas-argentinas-vuelva-a-registrar-perdidas-sigue-sin-usar-fondos-del-estado/",
@@ -3448,32 +3539,6 @@
       "relevance": "media",
       "title": "Aeropuertos Argentina coloca USD 400 millones en deuda a 2036 para financiar su plan de obras",
       "summary": "El 22 de octubre Aeropuertos Argentina colocó obligaciones negociables Clase 12 por USD 400 millones, con vencimiento en 2036, tasa del 8% y cinco años de gracia para el capital. Las órdenes llegaron a USD 1.000 millones, pero la compañía se quedó con el monto base. Con la emisión refinancia deuda y suma liquidez para las obras comprometidas en la renegociación de la concesión."
-    },
-    {
-      "channel": "web",
-      "source": "Aviacionline",
-      "sourceHandle": null,
-      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/brasil/sao-paulo-tendra-un-cuarto-aeropuerto-con-vuelos-comerciales_a6adac78ab05b71125bdce031",
-      "publishedAt": "2026-10-23",
-      "airline": "Azul",
-      "segment": "rutas",
-      "fuelTag": "ninguno",
-      "relevance": "media",
-      "title": "São Paulo suma un cuarto aeropuerto comercial: Azul Conecta volará desde Campo de Marte",
-      "summary": "Campo de Marte, en la zona norte de São Paulo y hasta ahora dedicado a aviación ejecutiva y helicópteros, tendrá vuelos comerciales desde el 27 de diciembre. Azul Conecta abrió la venta para una operación estacional a Angra dos Reis y Jacarepaguá (Río de Janeiro) durante Año Nuevo y Carnaval. Es el aeropuerto más cercano al centro, a unos 4 km, con una pista de 1.600 metros."
-    },
-    {
-      "channel": "web",
-      "source": "Aviacionline",
-      "sourceHandle": null,
-      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/colombia/avianca-convierte-la-ruta-cali-miami-en-permanente_a6adadcc9b05b71125be2462c",
-      "publishedAt": "2026-10-23",
-      "airline": "Avianca",
-      "segment": "rutas",
-      "fuelTag": "ninguno",
-      "relevance": "baja",
-      "title": "Avianca hace permanente la ruta Cali-Miami",
-      "summary": "La ruta deja de ser estacional y vuelve el 17 de diciembre: vuelo diario hasta el 31 de enero de 2027 y luego cuatro frecuencias semanales (lunes, miércoles, viernes y domingo), con cabina Business Class Americas."
     },
     {
       "channel": "web",
@@ -3526,6 +3591,19 @@
       "relevance": "media",
       "title": "Se va otro avión de Flybondi: el 737 LV-KAY sale de Ezeiza como N713AC",
       "summary": "El Boeing 737 LV-KAY de Flybondi, rematriculado N713AC, despegaba de Ezeiza el 22/10 a las 22:30 rumbo a Ciudad de Panamá y luego a Estados Unidos, mientras la low cost sigue en concurso preventivo y sin volar."
+    },
+    {
+      "channel": "web",
+      "source": "Reuters",
+      "sourceHandle": null,
+      "sourceUrl": "https://live.euronext.com/en/financial-news/oil-jumps-escalating-middle-east-conflict",
+      "publishedAt": "2026-10-22",
+      "airline": null,
+      "segment": "combustible",
+      "fuelTag": "brent",
+      "relevance": "alta",
+      "title": "El Brent sube a US$112, máximo desde mayo, por ataques hutíes en Arabia Saudita",
+      "summary": "El jueves a las 08:18 GMT el Brent subía US$3,35 a US$112,17 (llegó a US$112,55) y el WTI US$99,83. Los hutíes atacaron el miércoles objetivos en Arabia Saudita, con un muerto en el aeropuerto civil de Dammam, y EE.UU. ordenó a parte de sus diplomáticos dejar el país. La EIA informó una baja de 3,06 millones de barriles en los inventarios de crudo de EE.UU., aunque los destilados subieron 1,68 millones."
     },
     {
       "channel": "web",
@@ -3593,19 +3671,6 @@
       "summary": "Aviacionline hizo su primer reporte de vuelo en vivo a bordo de un Boeing 737-800 de Copa con internet Starlink entre Panamá y Rosario. Copa fue la primera aerolínea de Latinoamérica en elegir Starlink: lo anunció en abril, debutó a principios de julio y avanza de a poco con la instalación en la flota."
     },
     {
-      "channel": "web",
-      "source": "Reuters",
-      "sourceHandle": null,
-      "sourceUrl": "https://live.euronext.com/en/financial-news/oil-jumps-escalating-middle-east-conflict",
-      "publishedAt": "2026-10-22",
-      "airline": null,
-      "segment": "combustible",
-      "fuelTag": "brent",
-      "relevance": "alta",
-      "title": "El Brent sube a US$112, máximo desde mayo, por ataques hutíes en Arabia Saudita",
-      "summary": "El jueves a las 08:18 GMT el Brent subía US$3,35 a US$112,17 (llegó a US$112,55) y el WTI US$99,83. Los hutíes atacaron el miércoles objetivos en Arabia Saudita, con un muerto en el aeropuerto civil de Dammam, y EE.UU. ordenó a parte de sus diplomáticos dejar el país. La EIA informó una baja de 3,06 millones de barriles en los inventarios de crudo de EE.UU., aunque los destilados subieron 1,68 millones."
-    },
-    {
       "channel": "x",
       "source": "SpottersArg",
       "sourceHandle": "SpottersArg",
@@ -3643,6 +3708,19 @@
       "relevance": "media",
       "title": "El AR 1141 Roma-Buenos Aires salió programado vía Río; Ezeiza opera normal hasta el 24/10",
       "summary": "Según SpottersArg, el AR 1141 de Aerolíneas (A330 LV-KHU) figuraba desviado a Río de Janeiro apenas despegó de Roma; un usuario lo atribuyó a trabajos en la pista de Ezeiza. La cuenta aclaró que Ezeiza opera con la pista normal hasta el 24 de octubre y que del 25 de octubre al 11 de noviembre esos vuelos sí operarán vía Río."
+    },
+    {
+      "channel": "web",
+      "source": "Reuters",
+      "sourceHandle": null,
+      "sourceUrl": "https://live.euronext.com/en/financial-news/brent-oil-prices-near-5-month-high-middle-east-supply-fears-us-inventory-drawdowns",
+      "publishedAt": "2026-10-21",
+      "airline": null,
+      "segment": "combustible",
+      "fuelTag": "brent",
+      "relevance": "alta",
+      "title": "Brent vuelve a US$110 por los ataques a buques en el Golfo y la baja de inventarios en EE.UU.",
+      "summary": "El martes el Brent tocó US$111,99, máximo en cinco meses, y cerró en US$108,79. El miércoles subía US$1,32 a US$110,11 a las 07:47 GMT, con el WTI en US$99. Kpler contó al menos 18 ataques a buques en dos semanas e Irán ya ataca más allá de Ormuz, en el Golfo de Omán. Según datos del API, los inventarios de crudo de EE.UU. bajaron 4,9 millones de barriles, con baja también en naftas y destilados."
     },
     {
       "channel": "web",
@@ -3710,19 +3788,6 @@
       "summary": "El CEO Daniel Ketchibachian dijo que un servicio ferroviario sin paradas de 1,5 km entre la estación Ezeiza y el aeropuerto es la alternativa más viable para mejorar el acceso, aunque no hay proyecto ni cronograma y el caso de negocio no es claro. Le da más urgencia a la obra vial en el trébol del predio de la AFA, porque Aeroparque se va a limitar y Ezeiza concentrará el crecimiento del AMBA."
     },
     {
-      "channel": "web",
-      "source": "Reuters",
-      "sourceHandle": null,
-      "sourceUrl": "https://live.euronext.com/en/financial-news/brent-oil-prices-near-5-month-high-middle-east-supply-fears-us-inventory-drawdowns",
-      "publishedAt": "2026-10-21",
-      "airline": null,
-      "segment": "combustible",
-      "fuelTag": "brent",
-      "relevance": "alta",
-      "title": "Brent vuelve a US$110 por los ataques a buques en el Golfo y la baja de inventarios en EE.UU.",
-      "summary": "El martes el Brent tocó US$111,99, máximo en cinco meses, y cerró en US$108,79. El miércoles subía US$1,32 a US$110,11 a las 07:47 GMT, con el WTI en US$99. Kpler contó al menos 18 ataques a buques en dos semanas e Irán ya ataca más allá de Ormuz, en el Golfo de Omán. Según datos del API, los inventarios de crudo de EE.UU. bajaron 4,9 millones de barriles, con baja también en naftas y destilados."
-    },
-    {
       "channel": "x",
       "source": "SpottersArg",
       "sourceHandle": "SpottersArg",
@@ -3778,19 +3843,6 @@
       "channel": "web",
       "source": "Aviacionline",
       "sourceHandle": null,
-      "sourceUrl": "https://www.aviacionline.com/espanol/infraestructura/aeropuertos-de-latinoamerica-y-el-caribe/aeropuertos-argentinos/rutas-tasas-obras-financiamiento-y-vertipuertos-lo-que-viene-para-aeropuertos-argentina-segun-su-ceo_a6ad6a031e22ee8014a862ec2",
-      "publishedAt": "2026-10-19",
-      "airline": null,
-      "segment": "mercado",
-      "fuelTag": "ninguno",
-      "relevance": "alta",
-      "title": "Aeropuertos Argentina espera inaugurar la nueva terminal de arribos de Ezeiza en 2030 y conversa con TAP, Qatar y Azul",
-      "summary": "Desde el foro de ALTA en México, el CEO Daniel Ketchibachian dijo que el financiamiento de la terminal de arribos internacionales de Ezeiza podría cerrarse esta semana y que la obra estaría lista en 2030, un año antes del plazo. Es parte de los USD 600 millones de fondos propios comprometidos al extender la concesión hasta 2049, dentro de un plan de USD 1.500 millones para 2027-2031. Además, contó que habla con TAP, Qatar Airways y Azul y que varias aerolíneas evalúan rutas con la nueva tasa regional."
-    },
-    {
-      "channel": "web",
-      "source": "Aviacionline",
-      "sourceHandle": null,
       "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/america-latina-crece-5-en-capacidad-pero-cirium-detecta-un-freno-en-la-programacion-de-vuelos-para-la-temporada-alta_a6ad6fa13e22ee8014aa19cad",
       "publishedAt": "2026-10-20",
       "airline": null,
@@ -3799,6 +3851,32 @@
       "relevance": "alta",
       "title": "Cirium: América Latina crece 5% en capacidad, pero la programación para la temporada alta ya retrocede",
       "summary": "En el ALTA AGM, el CEO de Cirium, Jeremy Bowen, mostró que la región crece 5% en asientos-kilómetro contra 1,3% global, pero la capacidad programada para noviembre-enero ya baja y más de 300 aviones dejaron de volar. Antes de la guerra con Irán la región crecía 7-8%; Bowen estima que el tráfico mundial de 2026 crecerá entre 0% y 1,5%, por debajo del 2,1% que proyecta IATA."
+    },
+    {
+      "channel": "web",
+      "source": "Reuters",
+      "sourceHandle": null,
+      "sourceUrl": "https://www.business-standard.com/markets/commodities/oil-prices-ease-as-russia-sanctions-relief-offsets-gulf-supply-risks-126102000063_1.html",
+      "publishedAt": "2026-10-20",
+      "airline": null,
+      "segment": "brent",
+      "fuelTag": "brent",
+      "relevance": "alta",
+      "title": "Brent toca US$111 el martes, máximo desde mayo, por ataques hutíes a Arabia Saudita",
+      "summary": "Tras cerrar el lunes en US$109,55, el Brent subió a US$111,05 por barril el martes, su nivel más alto desde mayo, y operaba cerca de US$110,80. Los hutíes dijeron haber atacado instalaciones de Aramco, el campo de Shaybah y los aeropuertos de Riad y Abha, y Kpler contó al menos 18 buques atacados en dos semanas en el Golfo. La exención de sanciones a Rusia anunciada por Trump sigue sin decisión final."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": null,
+      "sourceUrl": "https://www.aviacionline.com/espanol/infraestructura/aeropuertos-de-latinoamerica-y-el-caribe/aeropuertos-argentinos/rutas-tasas-obras-financiamiento-y-vertipuertos-lo-que-viene-para-aeropuertos-argentina-segun-su-ceo_a6ad6a031e22ee8014a862ec2",
+      "publishedAt": "2026-10-19",
+      "airline": null,
+      "segment": "mercado",
+      "fuelTag": "ninguno",
+      "relevance": "alta",
+      "title": "Aeropuertos Argentina espera inaugurar la nueva terminal de arribos de Ezeiza en 2030 y conversa con TAP, Qatar y Azul",
+      "summary": "Desde el foro de ALTA en México, el CEO Daniel Ketchibachian dijo que el financiamiento de la terminal de arribos internacionales de Ezeiza podría cerrarse esta semana y que la obra estaría lista en 2030, un año antes del plazo. Es parte de los USD 600 millones de fondos propios comprometidos al extender la concesión hasta 2049, dentro de un plan de USD 1.500 millones para 2027-2031. Además, contó que habla con TAP, Qatar Airways y Azul y que varias aerolíneas evalúan rutas con la nueva tasa regional."
     },
     {
       "channel": "web",
@@ -3825,19 +3903,6 @@
       "relevance": "media",
       "title": "Catamarca quedó con un solo vuelo diario de Aerolíneas y negocia recuperar la segunda frecuencia",
       "summary": "La ministra de Turismo provincial, Daiana Roldán, dijo que Aerolíneas Argentinas quitó en octubre el segundo vuelo diario a Buenos Aires sin preaviso, con el argumento de usar un avión más grande (de 90 a 127 plazas). La provincia busca un convenio para recuperarlo en el verano y conversa con JetSMART para sumar una opción low cost, con posible apoyo económico."
-    },
-    {
-      "channel": "web",
-      "source": "Reuters",
-      "sourceHandle": null,
-      "sourceUrl": "https://www.business-standard.com/markets/commodities/oil-prices-ease-as-russia-sanctions-relief-offsets-gulf-supply-risks-126102000063_1.html",
-      "publishedAt": "2026-10-20",
-      "airline": null,
-      "segment": "brent",
-      "fuelTag": "brent",
-      "relevance": "alta",
-      "title": "Brent toca US$111 el martes, máximo desde mayo, por ataques hutíes a Arabia Saudita",
-      "summary": "Tras cerrar el lunes en US$109,55, el Brent subió a US$111,05 por barril el martes, su nivel más alto desde mayo, y operaba cerca de US$110,80. Los hutíes dijeron haber atacado instalaciones de Aramco, el campo de Shaybah y los aeropuertos de Riad y Abha, y Kpler contó al menos 18 buques atacados en dos semanas en el Golfo. La exención de sanciones a Rusia anunciada por Trump sigue sin decisión final."
     },
     {
       "channel": "x",
@@ -3877,6 +3942,32 @@
       "relevance": "media",
       "title": "Copa salió de Salta a Panamá con 98% de ocupación",
       "summary": "Según SpottersArg, 162 pasajeros partieron el lunes de Salta a Ciudad de Panamá; las tres frecuencias semanales de Copa en Salta parecen quedar cortas."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": null,
+      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/europa/el-a340-600-volo-por-ultima-vez-para-lufthansa_a6ad5482559b6c25c222a2311",
+      "publishedAt": "2026-10-19",
+      "airline": "Lufthansa",
+      "segment": "flota",
+      "fuelTag": "jet",
+      "relevance": "media",
+      "title": "Lufthansa retiró el A340-600, con la salida adelantada por el precio del combustible",
+      "summary": "El domingo 18 Lufthansa operó el último vuelo comercial del A340-600 (Frankfurt-Washington). El retiro del cuatrimotor, que llegó a tener 24 unidades y voló a Buenos Aires, se adelantó por la suba del combustible dentro del recambio por A350 y 787."
+    },
+    {
+      "channel": "web",
+      "source": "Reuters",
+      "sourceHandle": null,
+      "sourceUrl": "https://www.arabnews.com/energy/oil-slips-from-5-month-high-as-trumps-russia-sanctions-waiver-may-bring-more-supplies-3007111",
+      "publishedAt": "2026-10-19",
+      "airline": null,
+      "segment": "brent",
+      "fuelTag": "brent",
+      "relevance": "alta",
+      "title": "Brent baja a ~US$108 desde máximos de cinco meses por la postergación de sanciones a Rusia",
+      "summary": "Tras cerrar el viernes en US$109,86, su nivel más alto desde mayo, el Brent cae cerca de 2% el lunes a la zona de US$107-108 porque EE.UU. postergó nuevas sanciones y aranceles contra Rusia, lo que puede liberar más oferta, y la OPEP recortó su previsión de demanda. El riesgo en Hormuz sigue sosteniendo el barril arriba de US$100."
     },
     {
       "channel": "web",
@@ -3929,32 +4020,6 @@
       "relevance": "media",
       "title": "LATAM Brasil recibió su primer A321neo ensamblado en Mobile, Alabama",
       "summary": "El PS-LBT, de 224 asientos, es el A321neo número 25 de LATAM Brasil y entra en servicio en noviembre; quedan otros 14 por recibir hasta 2027. El grupo prevé sumar 28 aviones más este año y cerrar 2026 con 410 aeronaves."
-    },
-    {
-      "channel": "web",
-      "source": "Aviacionline",
-      "sourceHandle": null,
-      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/europa/el-a340-600-volo-por-ultima-vez-para-lufthansa_a6ad5482559b6c25c222a2311",
-      "publishedAt": "2026-10-19",
-      "airline": "Lufthansa",
-      "segment": "flota",
-      "fuelTag": "jet",
-      "relevance": "media",
-      "title": "Lufthansa retiró el A340-600, con la salida adelantada por el precio del combustible",
-      "summary": "El domingo 18 Lufthansa operó el último vuelo comercial del A340-600 (Frankfurt-Washington). El retiro del cuatrimotor, que llegó a tener 24 unidades y voló a Buenos Aires, se adelantó por la suba del combustible dentro del recambio por A350 y 787."
-    },
-    {
-      "channel": "web",
-      "source": "Reuters",
-      "sourceHandle": null,
-      "sourceUrl": "https://www.arabnews.com/energy/oil-slips-from-5-month-high-as-trumps-russia-sanctions-waiver-may-bring-more-supplies-3007111",
-      "publishedAt": "2026-10-19",
-      "airline": null,
-      "segment": "brent",
-      "fuelTag": "brent",
-      "relevance": "alta",
-      "title": "Brent baja a ~US$108 desde máximos de cinco meses por la postergación de sanciones a Rusia",
-      "summary": "Tras cerrar el viernes en US$109,86, su nivel más alto desde mayo, el Brent cae cerca de 2% el lunes a la zona de US$107-108 porque EE.UU. postergó nuevas sanciones y aranceles contra Rusia, lo que puede liberar más oferta, y la OPEP recortó su previsión de demanda. El riesgo en Hormuz sigue sosteniendo el barril arriba de US$100."
     },
     {
       "channel": "x",
