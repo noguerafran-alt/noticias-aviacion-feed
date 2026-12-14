@@ -1,8 +1,8 @@
 {
   "briefing": {
     "title": "Briefing aviación 2026-12-14",
-    "summary": "Lo central desde el viernes: ATE anunció medidas de fuerza en 24 aeropuertos del 15 al 31/12, con al menos 75% de los vuelos garantizados por franja, y Aerolíneas sigue con demoras: en noviembre su puntualidad cayó a 60,25% contra 82,89% de JetSMART, según Adventus. JetSMART tuvo el domingo fallas en su sistema que impidieron el check-in online y canceló el vuelo a Iguazú. En Aeroparque, AMAE abrió una sala para 187 pasajeros y la ANAC tomó siete aviones abandonados en San Fernando. En rutas, Delta arrancó la temporada con tres vuelos diarios a Buenos Aires, China Eastern cumplió una semana con cuatro frecuencias, Air France llegó a Panamá y LATAM definió la matrícula de su primer A321XLR (CC-BOA, marzo 2027). Jet 54 sin cierre nuevo: 295,8 cpg al 8/12.",
-    "generatedAt": "2026-12-14T07:10:13-03:00",
+    "summary": "Lo central desde el viernes: ATE anunció medidas de fuerza en 24 aeropuertos del 15 al 31/12, con al menos 75% de los vuelos garantizados por franja, y Aerolíneas sigue con demoras: en noviembre su puntualidad cayó a 60,25% contra 82,89% de JetSMART, según Adventus. JetSMART tuvo el domingo fallas en su sistema que impidieron el check-in online y canceló el vuelo a Iguazú. El lunes LATAM anticipó en su Investor Day una utilidad neta de unos USD 1.500 millones en 2026 pese al jet fuel más caro, y anunció un optimizador de perfil de vuelo para ahorrar hasta USD 30 millones al año en combustible; además cuadruplicó sus vuelos Buenos Aires-Recife y JetSMART subió de 7 a 12 los semanales Buenos Aires-Lima. El sindicato de Flybondi denunció un presunto vaciamiento y la PSA publicó un nuevo protocolo para pasajeros con discapacidad. En Aeroparque, AMAE abrió una sala para 187 pasajeros y la ANAC tomó siete aviones abandonados en San Fernando. En rutas internacionales, Delta arrancó la temporada con tres vuelos diarios a Buenos Aires, China Eastern cumplió una semana con cuatro frecuencias y Air France llegó a Panamá. Jet 54 sin cierre nuevo: 295,8 cpg al 8/12.",
+    "generatedAt": "2026-12-14T20:19:03-03:00",
     "source": "automation"
   },
   "indicadores": {
@@ -17,6 +17,97 @@
     }
   },
   "noticias": [
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2132588852388774108",
+      "publishedAt": "2026-12-14T18:29:38-03:00",
+      "airline": "Andes / JetSMART / LATAM / SKY",
+      "segment": "chárter",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "Bariloche recibió más de 20 vuelos chárter desde ciudades chilenas en los últimos días",
+      "summary": "Según SpottersArg, en los últimos días Bariloche tuvo más de 20 vuelos chárter desde varias ciudades chilenas, como Antofagasta, Concepción, La Serena y Santiago de Chile, operados por Andes, JetSMART, LATAM y SKY."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2132552812823216317",
+      "publishedAt": "2026-12-14T16:06:26-03:00",
+      "airline": "LATAM",
+      "segment": "internacional",
+      "fuelTag": "ninguno",
+      "relevance": "alta",
+      "title": "LATAM cuadruplica sus vuelos entre Buenos Aires y Recife: cuatro frecuencias semanales",
+      "summary": "A partir del 14/12, LATAM cuadruplica sus vuelos entre Buenos Aires y Recife. Tendrá cuatro frecuencias semanales con Airbus A320 y A321 durante la temporada de verano."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2132458852012462412",
+      "publishedAt": "2026-12-14T09:53:04-03:00",
+      "airline": "JetSMART",
+      "segment": "internacional",
+      "fuelTag": "ninguno",
+      "relevance": "alta",
+      "title": "JetSMART aumenta de 7 a 12 los vuelos semanales entre Buenos Aires y Lima",
+      "summary": "A partir del 14/12, JetSMART aumenta de 7 a 12 los vuelos semanales entre Buenos Aires y Lima. La nueva frecuencia será operada por JetSMART Argentina; la otra sigue siendo de JetSMART Perú."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/chile/latam-anticipa-una-utilidad-neta-de-usd-1-500-millones-en-2026-pese-al-encarecimiento-del-jet-fuel_a6b201f401d4d3b009376cfdd",
+      "publishedAt": "2026-12-14T13:59:00-03:00",
+      "airline": "LATAM",
+      "segment": "resultados",
+      "fuelTag": "jet fuel",
+      "relevance": "alta",
+      "title": "LATAM anticipa una utilidad neta de USD 1.500 millones en 2026 pese al encarecimiento del jet fuel",
+      "summary": "En su Investor Day en la Bolsa de Nueva York, LATAM anticipó para 2026 ingresos por cerca de USD 17.600 millones, EBITDA ajustado de unos USD 4.050 millones y utilidad neta de alrededor de USD 1.500 millones, con margen operacional ajustado de ~11,5% (16,2% en 2025). Solo en el tercer trimestre el combustible promedio fue 52,1% más caro que un año antes, con un impacto cercano a USD 520 millones, y el margen de ese período bajó de 18,1% a 12,5%."
+    },
+    {
+      "channel": "web",
+      "source": "Gestión Sindical",
+      "sourceHandle": "gestionsindical",
+      "sourceUrl": "https://gestionsindical.com/sindicato-trabajadores-flybondi-ahora-se-despega-empresa-presento-denuncia-vaciamiento/",
+      "publishedAt": "2026-12-14",
+      "airline": "Flybondi",
+      "segment": "aerolíneas",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "El sindicato de Flybondi (ASTRA) denuncia un presunto vaciamiento y pide rechazar el concurso preventivo",
+      "summary": "La ASTRA (ex ATAF) denunció ante el Juzgado Nacional en lo Comercial N° 24 un presunto vaciamiento patrimonial de Flybondi, paralizada hace más de cuatro meses, y pidió rechazar el concurso preventivo solicitado el 2/10. Cuestiona el traspaso de la rampa a OC Support, dos giros de USD 300.000 a la controlante COC Global Enterprise y una línea de crédito de OCP Tech por hasta $20.000 millones."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/chile/latam-airlines-apuesta-por-un-optimizador-de-perfil-de-vuelo-para-ahorrar-hasta-usd-30-millones-al-ano-en-combustible_a6b1fe4a71d4d3b00936f38fb",
+      "publishedAt": "2026-12-14T09:52:00-03:00",
+      "airline": "LATAM",
+      "segment": "combustible",
+      "fuelTag": "jet fuel",
+      "relevance": "alta",
+      "title": "LATAM apuesta por un optimizador de perfil de vuelo para ahorrar hasta USD 30 millones al año en combustible",
+      "summary": "LATAM firmó con la polaca StorkJet para desplegar FlyGuide FPO en su flota de más de 390 aviones, una herramienta que recalcula en vuelo el perfil más económico. Proyecta ahorrar más de 21.000 toneladas de combustible al año (hasta 7 millones de galones, entre USD 18 y 30 millones). En la prueba con A320 de Chile y Paraguay el ahorro promedio fue de 22 kg por vuelo."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/infraestructura/aeropuertos-de-latinoamerica-y-el-caribe/aeropuertos-argentinos/la-psa-actualiza-como-inspecciona-a-pasajeros-con-discapacidad-visible-e-invisible-en-los-aeropuertos_a6b1fca0c1d4d3b00936c8793",
+      "publishedAt": "2026-12-14T07:55:00-03:00",
+      "airline": "PSA",
+      "segment": "regulación",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "La PSA actualiza cómo inspecciona a pasajeros con discapacidad visible e invisible en los aeropuertos",
+      "summary": "La PSA reemplazó el protocolo vigente desde 2012 por el \"Protocolo General de Actuación ante Personas con Discapacidad - PGA N° 1\" (Disposición 1406/2026, publicada el 14/12 en el Boletín Oficial). Es obligatorio para todo el personal policial de la fuerza y pide preguntar al pasajero, no a su acompañante, qué apoyo necesita."
+    },
     {
       "channel": "web",
       "source": "Reportur",
