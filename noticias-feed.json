@@ -1,8 +1,8 @@
 {
   "briefing": {
-    "title": "Briefing aviación 2026-12-11",
-    "summary": "Lo central de las últimas 24 horas: JetSMART inauguró Buenos Aires-Santiago del Estero y llegó a 18 destinos en Argentina; Aeropuertos Argentina completó la nueva terminal de Formosa (USD 35 millones); Air Transat y GOL sumaron conexiones a Argentina, Paraguay y Uruguay, y GOL arranca Río-Salta el 17/12. Faevyt estima que la suspensión de Plus Ultra afecta a más de 25.000 argentinos. En rutas, China Eastern llegó con 99% de ocupación, su mejor número. Jet 54 sin cierre nuevo: 295,8 cpg al 8/12.",
-    "generatedAt": "2026-12-11T07:28:35-03:00",
+    "title": "Briefing aviación 2026-12-14",
+    "summary": "Lo central desde el viernes: ATE anunció medidas de fuerza en 24 aeropuertos del 15 al 31/12, con al menos 75% de los vuelos garantizados por franja, y Aerolíneas sigue con demoras: en noviembre su puntualidad cayó a 60,25% contra 82,89% de JetSMART, según Adventus. JetSMART tuvo el domingo fallas en su sistema que impidieron el check-in online y canceló el vuelo a Iguazú. En Aeroparque, AMAE abrió una sala para 187 pasajeros y la ANAC tomó siete aviones abandonados en San Fernando. En rutas, Delta arrancó la temporada con tres vuelos diarios a Buenos Aires, China Eastern cumplió una semana con cuatro frecuencias, Air France llegó a Panamá y LATAM definió la matrícula de su primer A321XLR (CC-BOA, marzo 2027). Jet 54 sin cierre nuevo: 295,8 cpg al 8/12.",
+    "generatedAt": "2026-12-14T07:10:13-03:00",
     "source": "automation"
   },
   "indicadores": {
@@ -17,6 +17,71 @@
     }
   },
   "noticias": [
+    {
+      "channel": "web",
+      "source": "Reportur",
+      "sourceHandle": "reportur",
+      "sourceUrl": "https://www.reportur.com/aerolineas/2026/12/14/argentina-jetsmart-cancela-menos-vuelos-y-es-mas-puntual-que-ar/",
+      "publishedAt": "2026-12-14",
+      "airline": "Aerolíneas Argentinas / JetSMART",
+      "segment": "operaciones",
+      "fuelTag": "ninguno",
+      "relevance": "alta",
+      "title": "JetSMART cancela menos y es más puntual que Aerolíneas; ATE amenaza medidas en 24 aeropuertos del 15 al 31/12",
+      "summary": "Según Adventus, en noviembre la puntualidad de JetSMART pasó de 82,64% a 82,89%, mientras la de Aerolíneas Argentinas cayó de 83,33% a 60,25%. Las cancelaciones de Aerolíneas subieron de 1,08% a 1,29% y las de JetSMART bajaron de 1,64% a 1,36%. Además, ATE anunció medidas de fuerza en 24 aeropuertos del 15 al 31 de diciembre, con interrupciones parciales, y dice que garantizará al menos el 75% de los vuelos por franja horaria."
+    },
+    {
+      "channel": "web",
+      "source": "El Intransigente",
+      "sourceHandle": "elintransigente",
+      "sourceUrl": "https://elintransigente.com/2026/12/13/jetsmart-fallas-sistema-informatico-cancelaciones-demoras-vuelos/",
+      "publishedAt": "2026-12-13T21:27:00-03:00",
+      "airline": "JetSMART",
+      "segment": "operaciones",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "JetSMART: fallas en su sistema informático, cancelaciones y demoras en Aeroparque",
+      "summary": "El domingo 13/12 JetSMART tuvo intermitencias en su web que impidieron hacer el check-in y descargar tarjetas de embarque; derivó a los pasajeros a los mostradores de Aeroparque. Se canceló el vuelo JA3150 a Puerto Iguazú y otros servicios tuvieron demoras. La aerolínea no explicó las causas."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/chile/ya-esta-definida-la-matricula-del-primer-a321xlr-de-latam-airlines_a6b1eb5a51d4d3b00936376f4",
+      "publishedAt": "2026-12-13T12:16:00-03:00",
+      "airline": "LATAM",
+      "segment": "flota",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "Ya está definida la matrícula del primer A321XLR de LATAM Airlines",
+      "summary": "El primer A321XLR de LATAM (MSN 13336) llevará la matrícula chilena CC-BOA y llegará en marzo de 2027, con 174 asientos y 12 suites Premium Business. Su destino inicial sería Lima, para vuelos sin escala a Atlanta, Miami, Los Ángeles y Nueva York; en una segunda etapa iría a LATAM Brasil con base en Fortaleza."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2132267373201682909",
+      "publishedAt": "2026-12-13T21:12:12-03:00",
+      "airline": "ARG-01",
+      "segment": "otros",
+      "fuelTag": "ninguno",
+      "relevance": "baja",
+      "title": "El Boeing 757 ARG-01 aterrizó en Miami tras 10 horas de vuelo desde Buenos Aires",
+      "summary": "El avión presidencial Boeing 757 ARG-01 llegó a Miami desde Buenos Aires tras 10 horas de vuelo y luego siguió a Fort Lauderdale, donde aterrizó minutos después."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2132211032588194065",
+      "publishedAt": "2026-12-13T17:28:19-03:00",
+      "airline": "Dubai Royal Air Wing",
+      "segment": "otros",
+      "fuelTag": "ninguno",
+      "relevance": "baja",
+      "title": "Terminó la visita del 747 de Dubai Royal Air Wing a Buenos Aires",
+      "summary": "Partió de Buenos Aires el Boeing 747-422 A6-HRM de Dubai Royal Air Wing rumbo a Dubai vía Kilimanjaro. Según SpottersArg, la próxima visita sería recién en septiembre del año que viene."
+    },
     {
       "channel": "x",
       "source": "SpottersArg",
