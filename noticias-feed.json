@@ -1,8 +1,8 @@
 {
   "briefing": {
-    "title": "Briefing aviación 2026-12-14",
-    "summary": "Lo central desde el viernes: ATE anunció medidas de fuerza en 24 aeropuertos del 15 al 31/12, con al menos 75% de los vuelos garantizados por franja, y Aerolíneas sigue con demoras: en noviembre su puntualidad cayó a 60,25% contra 82,89% de JetSMART, según Adventus. JetSMART tuvo el domingo fallas en su sistema que impidieron el check-in online y canceló el vuelo a Iguazú. El lunes LATAM anticipó en su Investor Day una utilidad neta de unos USD 1.500 millones en 2026 pese al jet fuel más caro, y anunció un optimizador de perfil de vuelo para ahorrar hasta USD 30 millones al año en combustible; además cuadruplicó sus vuelos Buenos Aires-Recife y JetSMART subió de 7 a 12 los semanales Buenos Aires-Lima. El sindicato de Flybondi denunció un presunto vaciamiento y la PSA publicó un nuevo protocolo para pasajeros con discapacidad. En Aeroparque, AMAE abrió una sala para 187 pasajeros y la ANAC tomó siete aviones abandonados en San Fernando. En rutas internacionales, Delta arrancó la temporada con tres vuelos diarios a Buenos Aires, China Eastern cumplió una semana con cuatro frecuencias y Air France llegó a Panamá. Jet 54 sin cierre nuevo: 295,8 cpg al 8/12.",
-    "generatedAt": "2026-12-14T20:19:03-03:00",
+    "title": "Briefing aviación 2026-12-15",
+    "summary": "Lo central desde el último briefing: la ANAC rechazó el preaviso de ATE por no garantizar los servicios mínimos y el gremio postergó 48 horas el paro en 24 aeropuertos, que ahora arrancaría el jueves 17/12, con ATE definiendo por su cuenta el 25% de vuelos afectados. En la región, Avianca empezó a vender pasajes a Pekín con Air China vía Madrid, Barcelona y Londres, Frontier inauguró Orlando-Bogotá y Colombia propuso a Panamá cuatro medidas para coordinar el espacio aéreo de San Andrés. En Ezeiza, los vuelos largos del lunes llegaron casi llenos: Level 100% desde Barcelona y Lufthansa, Iberia y Air Europa arriba del 97%. Jet 54 sin cierre nuevo: 295,8 cpg al 8/12.",
+    "generatedAt": "2026-12-15T07:03:32-03:00",
     "source": "automation"
   },
   "indicadores": {
@@ -17,6 +17,71 @@
     }
   },
   "noticias": [
+    {
+      "channel": "web",
+      "source": "Infobae",
+      "sourceHandle": "infobae",
+      "sourceUrl": "https://www.infobae.com/economia/2026/12/15/el-gobierno-intimo-a-ate-por-el-paro-de-aeropuertos-que-pasara-con-la-medida-de-fuerza/",
+      "publishedAt": "2026-12-14T23:46:00-03:00",
+      "airline": "ANAC / ATE",
+      "segment": "regulación",
+      "fuelTag": "ninguno",
+      "relevance": "alta",
+      "title": "La ANAC rechazó el preaviso de ATE y el paro en 24 aeropuertos se posterga 48 horas, al jueves 17",
+      "summary": "La ANAC rechazó formalmente el preaviso de ATE para las medidas de fuerza en 24 aeropuertos (15 al 31/12) por considerar que no garantiza los servicios mínimos: el anexo no consigna las franjas horarias, no individualiza al personal afectado y no explica cómo inciden la fiscalización y las asambleas en el porcentaje comprometido. ATE ratificó el paro, lo postergó 48 horas (arrancaría el jueves 17/12) y dijo que definirá por su cuenta el 25% de vuelos afectados sobre el cronograma de Aeropuertos Argentina 2000."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/colombia/avianca-empieza-a-vender-pasajes-a-pekin-con-air-china-via-madrid-barcelona-y-londres_a6b20718b431223b0c6a2afbc",
+      "publishedAt": "2026-12-14T21:59:00-03:00",
+      "airline": "Avianca / Air China",
+      "segment": "internacional",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "Avianca empieza a vender pasajes a Pekín con Air China vía Madrid, Barcelona y Londres",
+      "summary": "Avianca amplió su código compartido con Air China y por primera vez vende vuelos a China con billete único: opera con 787 los tramos Colombia-Madrid, Barcelona y Londres, y Air China cubre el tramo final a Pekín con cerca de 60 frecuencias semanales. Ambas, de Star Alliance, habilitaron acumulación y canje de millas entre LifeMiles y PhoenixMiles."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/colombia/frontier-inauguro-sus-vuelos-orlando-bogota_a6b20c281431223b0c6a639bf",
+      "publishedAt": "2026-12-15T01:30:00-03:00",
+      "airline": "Frontier",
+      "segment": "internacional",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "Frontier inauguró sus vuelos Orlando-Bogotá",
+      "summary": "La low cost Frontier debutó en Bogotá con seis frecuencias semanales a Orlando, que pasarán a un vuelo diario desde el 6/3/2027. Completa su desembarco en Colombia, que empezó el 10/12 con vuelos diarios desde Medellín y suma el 19/12 una frecuencia semanal Cartagena-Orlando."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/colombia/colombia-propone-a-panama-cuatro-medidas-para-coordinar-el-espacio-aereo-de-san-andres_a6b208e6e431223b0c6a49b39",
+      "publishedAt": "2026-12-15T01:22:00-03:00",
+      "airline": "Aerocivil",
+      "segment": "regulación",
+      "fuelTag": "ninguno",
+      "relevance": "baja",
+      "title": "Colombia propone a Panamá cuatro medidas para coordinar el espacio aéreo de San Andrés",
+      "summary": "La Aerocivil presentó ante el secretario general de la OACI una propuesta a Panamá: mesa técnica binacional, unificación temporal de las AIP en el TMA de San Andrés, actualización de la variación magnética y coordinación con las FIR vecinas para el envío de planes de vuelo. Colombia también revisará los derechos de tráfico del Cielo Único Andino antes de aplicarlo."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2132646867225772180",
+      "publishedAt": "2026-12-14T22:20:10-03:00",
+      "airline": "Varias",
+      "segment": "internacional",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "Arribos del lunes a Buenos Aires: Level llegó llena y la mayoría de los vuelos largos superó el 95%",
+      "summary": "Según SpottersArg, el LL 2601 de Level desde Barcelona llegó con 311 pasajeros (100%), el LH 510 de Lufthansa con 98,35%, Iberia IB 103 con 98,27% y Air Europa UX 041 con 97,9%. Aerolíneas trajo 96,6% desde Madrid y 95,08% desde Miami; China Eastern MU 745 llegó con 94,62% y El Al LY 41 con 94,83%."
+    },
     {
       "channel": "x",
       "source": "SpottersArg",
