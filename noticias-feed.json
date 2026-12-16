@@ -1,8 +1,8 @@
 {
   "briefing": {
     "title": "Briefing aviación 2026-12-16",
-    "summary": "Lo central desde el último briefing: JetSMART Chile anunció un vuelo diario Santiago-Aeroparque-San Pablo desde el 22 de abril de 2027, que recupera la oferta low cost entre Buenos Aires y San Pablo, y además pasó de 7 a 12 vuelos semanales a Recife, con la segunda frecuencia al 98%. LATAM inauguró Buenos Aires-Maceió y tuvo caídas en su web y app sin afectar los vuelos. Para el verano habrá 14 vuelos diarios entre Argentina y Estados Unidos. Regional Air suspendió su proyecto San Fernando-Punta del Este a 48 horas de anunciado. El paro de ATE en 24 aeropuertos sigue previsto para el jueves 17. Jet 54 sin cierre nuevo: 295,8 cpg al 8/12.",
-    "generatedAt": "2026-12-16T07:10:07-03:00",
+    "summary": "Lo central desde el último briefing: JetSMART Chile anunció un vuelo diario Santiago-Aeroparque-San Pablo desde el 22 de abril de 2027, que recupera la oferta low cost entre Buenos Aires y San Pablo, y además pasó de 7 a 12 vuelos semanales a Recife, con la segunda frecuencia al 98%. LATAM inauguró Buenos Aires-Maceió y tuvo caídas en su web y app sin afectar los vuelos. Para el verano habrá 14 vuelos diarios entre Argentina y Estados Unidos. Regional Air suspendió su proyecto San Fernando-Punta del Este a 48 horas de anunciado. El ORSNA aprobó la revisión trienal de la concesión aeroportuaria y ratificó que la TUA de cabotaje subirá a USD 12 en 2028 y a USD 15 en 2029. El paro de ATE en 24 aeropuertos sigue previsto para el jueves 17. Jet 54 sin cierre nuevo: 295,8 cpg al 8/12.",
+    "generatedAt": "2026-12-16T08:49:17-03:00",
     "source": "automation"
   },
   "indicadores": {
@@ -17,6 +17,19 @@
     }
   },
   "noticias": [
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/infraestructura/aeropuertos-de-latinoamerica-y-el-caribe/aeropuertos-argentinos/la-tua-de-cabotaje-en-argentina-llegara-a-usd-15-en-2029-y-se-indexara-por-inflacion-de-ee-uu-desde-2030_a6b226e28d642ae6fefcde674",
+      "publishedAt": "2026-12-16T08:10:55-03:00",
+      "airline": "Aeropuertos Argentina",
+      "segment": "regulación",
+      "fuelTag": "ninguno",
+      "relevance": "alta",
+      "title": "La TUA de cabotaje en Argentina llegará a USD 15 en 2029 y se indexará por inflación de EE.UU. desde 2030",
+      "summary": "El ORSNA publicó en el Boletín Oficial la Resolución 90/2026, que reemplaza desde el jueves 17 la revisión anual de la ecuación económica de Aeropuertos Argentina, vigente desde 2008, por una revisión trienal, en el marco del Acta Acuerdo que extiende la concesión del Grupo A (35 aeropuertos) hasta 2056. Ratifica el sendero de la TUA de cabotaje, dolarizada este mes en USD 9: pasará a USD 12 en 2028 y a USD 15 en 2029, y desde 2030 se ajustará por el CPI de EE.UU. Las TUA internacional y regional se indexarán desde 2029. Fija una TIR de equilibrio de 14,30% y deja sin efecto los regímenes de inversión atados a tarifas, incluidos los de cargas y aviación general."
+    },
     {
       "channel": "web",
       "source": "Aviacionline",
