@@ -1,8 +1,8 @@
 {
   "briefing": {
-    "title": "Briefing aviación 2026-12-17",
-    "summary": "Lo central desde el último briefing: ATE ratificó el paro en 24 aeropuertos, incluidos Aeroparque y Ezeiza, desde hoy jueves 17 hasta el 31 de diciembre, con un 75% de vuelos garantizados y paro general de ATE el lunes 21. JetSMART inauguró Córdoba-Florianópolis con 98,75% de ocupación y JOY Airline sumó su segundo avión, un CRJ-200. DHL abrió en Ezeiza una bodega de importaciones de USD 3,7 millones con el courier en récord. En Ezeiza aterrizó un Antonov An-124 con dos Black Hawk para el Ejército y varios arribos internacionales llegaron al 100%. Jet 54 con cierre nuevo: 271,2 cpg al 15/12, 24,6 menos que el 8/12.",
-    "generatedAt": "2026-12-17T07:20:00-03:00",
+    "title": "Briefing aviación 2026-12-18",
+    "summary": "Lo central desde el último briefing: el paro de ATE-ANAC se corrió otra vez y la afectación del 25% de los servicios arrancaría el martes 22, después de la intimación del Gobierno; antes, el lunes 21, no habrá vuelos de 10 a 14 por el paro de la CGT y ATE marchará a Aeroparque. Corporación América Airports se quedó con el 100% del aeropuerto de Brasilia y GOL aseguró un préstamo estatal de hasta USD 465 millones para cubrir el costo del combustible. En rutas, LATAM inauguró Buenos Aires-Natal (siete destinos en Brasil), GOL estrenó Aeroparque-Punta del Este, American volvió a Dallas con 787-9 nuevos y JetSMART hizo un chárter Neuquén-Iguazú. Jet 54 sin cierre nuevo: 271,2 cpg al 15/12.",
+    "generatedAt": "2026-12-18T07:20:00-03:00",
     "source": "automation"
   },
   "indicadores": {
@@ -17,6 +17,110 @@
     }
   },
   "noticias": [
+    {
+      "channel": "web",
+      "source": "Económicas Bariloche",
+      "sourceHandle": "economicasbariloche",
+      "sourceUrl": "https://www.economicasbariloche.com.ar/noticias/2026/12/17/31939-el-gobierno-intimo-a-ate-y-las-afectaciones-en-aeropuertos-pasan-al-martes-22",
+      "publishedAt": "2026-12-17",
+      "airline": "Varias",
+      "segment": "operaciones",
+      "fuelTag": "ninguno",
+      "relevance": "alta",
+      "title": "El Gobierno intimó a ATE y las afectaciones en aeropuertos pasan al martes 22",
+      "summary": "La ANAC rechazó el preaviso porque no detallaba medidas, horarios ni cómo garantizar el 75% de un servicio esencial. ATE, que ya había corrido el inicio al jueves 17, informó ahora que afectará el 25% de los servicios desde el martes 22 y que definirá por su cuenta los vuelos alcanzados según el cronograma de Aeropuertos Argentina 2000. El conflicto abarca al menos 24 terminales, entre ellas Ezeiza, Aeroparque, Córdoba, Salta, Rosario y Comodoro Rivadavia."
+    },
+    {
+      "channel": "web",
+      "source": "ADNSUR",
+      "sourceHandle": "adnsur",
+      "sourceUrl": "https://www.adnsur.com.ar/sociedad/paro-del-lunes--sin-vuelos-de-10-a-14--bancos-con-atencion-reducida-y-marcha-de-ate-a-aeroparque_a6b23d584542144267a3d67f1",
+      "publishedAt": "2026-12-17T10:45:00-03:00",
+      "airline": "Varias",
+      "segment": "operaciones",
+      "fuelTag": "ninguno",
+      "relevance": "alta",
+      "title": "Lunes 21: sin vuelos de 10 a 14 por el paro de la CGT y marcha de ATE a Aeroparque",
+      "summary": "El lunes 21 coinciden el paro parcial de cuatro horas de la CGT y la huelga nacional de 24 horas de ATE, con impacto directo en el transporte aerocomercial y la conectividad con la Patagonia. ATE se concentrará a las 11 en Costanera y Salguero, frente a Aeroparque, y Rodolfo Aguiar no descartó protestas o bloqueos en aeropuertos internacionales."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/infraestructura/aeropuertos-de-latinoamerica-y-el-caribe/aeropuertos-de-brasil/la-argentina-corporacion-america-airports-se-queda-con-el-100-del-aeropuerto-de-brasilia_a6b246ce71aa56c5981df824b",
+      "publishedAt": "2026-12-17T20:22:16-03:00",
+      "airline": "Corporación América Airports",
+      "segment": "aeropuertos",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "Corporación América Airports se queda con el 100% del aeropuerto de Brasilia",
+      "summary": "CAAP le compró a Infraero el 49% de Inframerica por 309 millones de reales (unos USD 59 millones). El nuevo contrato, hasta 2037, reemplaza el canon fijo por una contribución del 30,07% de los ingresos brutos, suma diez aeropuertos regionales en cinco estados y prevé inversiones por unos USD 365 millones. El grupo pasa de 52 a 62 aeropuertos en seis países."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/brasil/gol-linhas-aereas-asegura-el-aval-para-recibir-un-prestamo-estatal-de-hasta-usd-465-millones_a6b2472751aa56c5981e02a98",
+      "publishedAt": "2026-12-17T20:41:06-03:00",
+      "airline": "GOL",
+      "segment": "finanzas",
+      "fuelTag": "combustible",
+      "relevance": "media",
+      "title": "GOL asegura el aval para un préstamo estatal de hasta USD 465 millones para aliviar el costo del combustible",
+      "summary": "GOL obtuvo la garantía bancaria para acceder a un préstamo del BNDES de hasta 2.660 millones de reales, de la línea con la que Brasil busca amortiguar el encarecimiento del queroseno, que explica más del 45% de los costos de las aerolíneas brasileñas. Azul y LATAM ya la usaron. GOL gastó USD 421 millones en combustible entre julio y septiembre."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2133591606133657729",
+      "publishedAt": "2026-12-17T12:54:13-03:00",
+      "airline": "LATAM",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "LATAM inauguró Buenos Aires-Natal y llega a siete destinos en Brasil desde la capital",
+      "summary": "Con el inicio de la ruta Buenos Aires-Natal en la madrugada del 17/12, LATAM alcanza siete destinos en Brasil desde Buenos Aires, un número que nunca había tenido."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2133616739329945640",
+      "publishedAt": "2026-12-17T14:34:05-03:00",
+      "airline": "GOL",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "GOL despegó su primer vuelo Aeroparque-Punta del Este",
+      "summary": "Partió de Aeroparque el primer vuelo de GOL a Punta del Este; la aerolínea brasileña operará tres frecuencias semanales hasta mediados de febrero de 2027."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2133646573707972829",
+      "publishedAt": "2026-12-17T16:32:39-03:00",
+      "airline": "JetSMART",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "baja",
+      "title": "JetSMART Argentina operó un chárter Neuquén-Iguazú, posiblemente el primero",
+      "summary": "JetSMART Argentina operó un vuelo chárter entre Neuquén e Iguazú, posiblemente por primera vez; ambas ciudades nunca tuvieron vuelos regulares entre sí."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2133671497902309458",
+      "publishedAt": "2026-12-17T18:11:41-03:00",
+      "airline": "American Airlines",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "American empezó a volar Dallas-Buenos Aires con 787-9 de interiores nuevos",
+      "summary": "American Airlines inició sus vuelos Dallas-Buenos Aires con Boeing 787-9 Dreamliner con interiores nuevos: 51 Flagship Suites, 32 asientos Premium Economy y 161 en Economy."
+    },
     {
       "channel": "web",
       "source": "ADNSUR",
