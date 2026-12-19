@@ -19,42 +19,120 @@
   "noticias": [
     {
       "channel": "web",
-      "source": "Económicas Bariloche",
-      "sourceHandle": "economicasbariloche",
-      "sourceUrl": "https://www.economicasbariloche.com.ar/noticias/2026/12/17/31939-el-gobierno-intimo-a-ate-y-las-afectaciones-en-aeropuertos-pasan-al-martes-22",
-      "publishedAt": "2026-12-17",
-      "airline": "Varias",
-      "segment": "operaciones",
+      "source": "Aviacionline",
+      "sourceHandle": null,
+      "sourceUrl": "https://www.aviacionline.com/espanol/infraestructura/aeropuertos-de-latinoamerica-y-el-caribe/aeropuertos-argentinos/corporacion-america-airports-mueve-7-03-millones-de-pasajeros-en-noviembre-un-1-6-menos-que-en-2025_a6b25f7901aa56c5981fc0807",
+      "publishedAt": "2026-12-19T01:06:00-03:00",
+      "airline": null,
+      "segment": "aeropuertos",
       "fuelTag": "ninguno",
       "relevance": "alta",
-      "title": "El Gobierno intimó a ATE y las afectaciones en aeropuertos pasan al martes 22",
-      "summary": "La ANAC rechazó el preaviso porque no detallaba medidas, horarios ni cómo garantizar el 75% de un servicio esencial. ATE, que ya había corrido el inicio al jueves 17, informó ahora que afectará el 25% de los servicios desde el martes 22 y que definirá por su cuenta los vuelos alcanzados según el cronograma de Aeropuertos Argentina 2000. El conflicto abarca al menos 24 terminales, entre ellas Ezeiza, Aeroparque, Córdoba, Salta, Rosario y Comodoro Rivadavia."
-    },
-    {
-      "channel": "web",
-      "source": "ADNSUR",
-      "sourceHandle": "adnsur",
-      "sourceUrl": "https://www.adnsur.com.ar/sociedad/paro-del-lunes--sin-vuelos-de-10-a-14--bancos-con-atencion-reducida-y-marcha-de-ate-a-aeroparque_a6b23d584542144267a3d67f1",
-      "publishedAt": "2026-12-17T10:45:00-03:00",
-      "airline": "Varias",
-      "segment": "operaciones",
-      "fuelTag": "ninguno",
-      "relevance": "alta",
-      "title": "Lunes 21: sin vuelos de 10 a 14 por el paro de la CGT y marcha de ATE a Aeroparque",
-      "summary": "El lunes 21 coinciden el paro parcial de cuatro horas de la CGT y la huelga nacional de 24 horas de ATE, con impacto directo en el transporte aerocomercial y la conectividad con la Patagonia. ATE se concentrará a las 11 en Costanera y Salguero, frente a Aeroparque, y Rodolfo Aguiar no descartó protestas o bloqueos en aeropuertos internacionales."
+      "title": "CAAP movió 7,03 millones de pasajeros en noviembre (-1,6%), arrastrada por Argentina",
+      "summary": "Corporación América Airports cayó 1,6% interanual en noviembre en sus seis países. En Argentina, el tráfico internacional bajó 7,5% y el doméstico 6,5%. Brasil, Uruguay y Armenia crecieron."
     },
     {
       "channel": "web",
       "source": "Aviacionline",
-      "sourceHandle": "aviacionline",
-      "sourceUrl": "https://www.aviacionline.com/espanol/infraestructura/aeropuertos-de-latinoamerica-y-el-caribe/aeropuertos-de-brasil/la-argentina-corporacion-america-airports-se-queda-con-el-100-del-aeropuerto-de-brasilia_a6b246ce71aa56c5981df824b",
-      "publishedAt": "2026-12-17T20:22:16-03:00",
-      "airline": "Corporación América Airports",
-      "segment": "aeropuertos",
+      "sourceHandle": null,
+      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/chile/latam-airlines-alcanza-una-flota-de-400-aviones-y-se-posiciona-entre-las-20-mas-grandes-del-mundo_a6b258eb21aa56c5981f56862",
+      "publishedAt": "2026-12-19T00:03:00-03:00",
+      "airline": "LATAM",
+      "segment": "flota",
       "fuelTag": "ninguno",
-      "relevance": "media",
-      "title": "Corporación América Airports se queda con el 100% del aeropuerto de Brasilia",
-      "summary": "CAAP le compró a Infraero el 49% de Inframerica por 309 millones de reales (unos USD 59 millones). El nuevo contrato, hasta 2037, reemplaza el canon fijo por una contribución del 30,07% de los ingresos brutos, suma diez aeropuertos regionales en cinco estados y prevé inversiones por unos USD 365 millones. El grupo pasa de 52 a 62 aeropuertos en seis países."
+      "relevance": "alta",
+      "title": "LATAM llegó a 400 aviones con un E195-E2 para LATAM Brasil",
+      "summary": "El avión número 400 (PS-LTI), un Embraer E195-E2, entra en servicio en enero de 2027. El grupo sumó más de 35 aviones este año y proyecta recibir más de 100 adicionales hacia 2030."
+    },
+    {
+      "channel": "x",
+      "source": "X @aviacionnews",
+      "sourceHandle": "aviacionnews",
+      "sourceUrl": "https://x.com/aviacionnews/status/2134038875693854798",
+      "publishedAt": "2026-12-18T18:31:31-03:00",
+      "airline": null,
+      "segment": "mercado",
+      "fuelTag": "ninguno",
+      "relevance": "alta",
+      "title": "Noviembre: Aerolíneas y JetSMART se reparten el cabotaje; LATAM se consolida en internacional",
+      "summary": "Aviación News publicó su análisis de cuotas de mercado de noviembre: en cabotaje el mercado quedó repartido entre Aerolíneas Argentinas y JetSMART, mientras LATAM se consolida en el internacional."
+    },
+    {
+      "channel": "web",
+      "source": "Perfil",
+      "sourceHandle": null,
+      "sourceUrl": "https://www.perfil.com/politica/paro-aeronautico-en-las-fiestas-el-gobierno-convoco-a-ate-y-a-la-anac-ante-la-amenaza-de-afectar-mas-de-100-vuelos-aiEom3w8HDo1",
+      "publishedAt": "2026-12-18T17:37:00-03:00",
+      "airline": null,
+      "segment": "regulacion",
+      "fuelTag": "ninguno",
+      "relevance": "alta",
+      "title": "Capital Humano convocó a ATE y ANAC a una audiencia el lunes 21; el paro del 22 al 31 sigue en pie",
+      "summary": "Pettovello citó al gremio y a la ANAC el lunes 21 de diciembre a las 12 para definir servicios mínimos. Aguiar confirmó que irá, pero dijo que las medidas arrancan igual el martes 22. Podrían verse afectados 101 vuelos, en su mayoría de Aerolíneas Argentinas."
+    },
+    {
+      "channel": "x",
+      "source": "X @UltimaLlamada_",
+      "sourceHandle": "UltimaLlamada_",
+      "sourceUrl": "https://x.com/UltimaLlamada_/status/2134022950642913700",
+      "publishedAt": "2026-12-18T17:28:14-03:00",
+      "airline": null,
+      "segment": "operaciones",
+      "fuelTag": "ninguno",
+      "relevance": "alta",
+      "title": "Paro ATE: 85 vuelos de Aerolíneas, 13 de JetSMART y 3 de American Jet en la lista",
+      "summary": "Según la lista de ATE, de los 101 vuelos que podrían verse afectados entre el 22 y el 31 de diciembre, 85 son de Aerolíneas Argentinas, 13 de JetSMART y 3 de American Jet. Además, el lunes 21 hay paro."
+    },
+    {
+      "channel": "web",
+      "source": "La Nación",
+      "sourceHandle": null,
+      "sourceUrl": "https://www.lanacion.com.ar/sociedad/paro-de-ate-uno-por-uno-los-101-vuelos-afectados-para-las-fiestas-por-la-medida-de-fuerza-nid18122026/",
+      "publishedAt": "2026-12-18T15:47:00-03:00",
+      "airline": null,
+      "segment": "operaciones",
+      "fuelTag": "ninguno",
+      "relevance": "alta",
+      "title": "ATE difundió uno por uno los 101 vuelos que afectaría el paro de las Fiestas",
+      "summary": "ATE-ANAC publicó su propio cronograma de vuelos a afectar entre el 22 y el 31 de diciembre, por el reclamo salarial de los trabajadores de la ANAC. El conflicto alcanza 24 aeropuertos, entre ellos Ezeiza, Aeroparque, Córdoba y Rosario."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": null,
+      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/argentina/gol-linhas-aereas-inauguro-sus-vuelos-a-salta-su-septimo-destino-en-argentina_a6b2579461aa56c5981f3af10",
+      "publishedAt": "2026-12-18T15:24:00-03:00",
+      "airline": "GOL",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "alta",
+      "title": "GOL inauguró Río de Janeiro-Salta, su séptimo destino en Argentina",
+      "summary": "El G37598 despegó de Galeão el jueves 17 a las 21:45 y llegó a Salta a la 1:30 del viernes. La ruta tendrá jueves y domingos hasta fines de marzo y una frecuencia semanal desde abril."
+    },
+    {
+      "channel": "web",
+      "source": "G1",
+      "sourceHandle": null,
+      "sourceUrl": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/18/latam-cancela-11-voos-em-congonhas-e-passageiros-enfrentam-filas-para-embarcar-em-outros-avioes.ghtml",
+      "publishedAt": "2026-12-18T10:34:00-03:00",
+      "airline": "LATAM",
+      "segment": "operaciones",
+      "fuelTag": "ninguno",
+      "relevance": "alta",
+      "title": "LATAM canceló al menos 11 vuelos en Congonhas y hubo filas en San Pablo",
+      "summary": "El viernes 18 LATAM canceló ocho salidas y tres llegadas en Congonhas. A las 16, el panel de Aena marcaba 16 salidas canceladas en el día: 12 de LATAM y 4 de GOL. LATAM descartó que tenga relación con la falla de sistemas de días atrás y dijo que está investigando la causa."
+    },
+    {
+      "channel": "x",
+      "source": "X @Aerolineas_AR",
+      "sourceHandle": "Aerolineas_AR",
+      "sourceUrl": "https://x.com/Aerolineas_AR/status/2133918181437690302",
+      "publishedAt": "2026-12-18T10:31:55-03:00",
+      "airline": "Aerolíneas Argentinas",
+      "segment": "mantenimiento",
+      "fuelTag": "ninguno",
+      "relevance": "alta",
+      "title": "Aerolíneas recibió en sus hangares de Ezeiza los nuevos Black Hawk del Ejército",
+      "summary": "La línea de bandera mostró en sus hangares de Ezeiza los nuevos helicópteros Black Hawk del Ejército Argentino, a los que les da soporte técnico."
     },
     {
       "channel": "web",
@@ -70,30 +148,30 @@
       "summary": "GOL obtuvo la garantía bancaria para acceder a un préstamo del BNDES de hasta 2.660 millones de reales, de la línea con la que Brasil busca amortiguar el encarecimiento del queroseno, que explica más del 45% de los costos de las aerolíneas brasileñas. Azul y LATAM ya la usaron. GOL gastó USD 421 millones en combustible entre julio y septiembre."
     },
     {
-      "channel": "x",
-      "source": "SpottersArg",
-      "sourceHandle": "SpottersArg",
-      "sourceUrl": "https://x.com/SpottersArg/status/2133591606133657729",
-      "publishedAt": "2026-12-17T12:54:13-03:00",
-      "airline": "LATAM",
-      "segment": "rutas",
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/infraestructura/aeropuertos-de-latinoamerica-y-el-caribe/aeropuertos-de-brasil/la-argentina-corporacion-america-airports-se-queda-con-el-100-del-aeropuerto-de-brasilia_a6b246ce71aa56c5981df824b",
+      "publishedAt": "2026-12-17T20:22:16-03:00",
+      "airline": "Corporación América Airports",
+      "segment": "aeropuertos",
       "fuelTag": "ninguno",
       "relevance": "media",
-      "title": "LATAM inauguró Buenos Aires-Natal y llega a siete destinos en Brasil desde la capital",
-      "summary": "Con el inicio de la ruta Buenos Aires-Natal en la madrugada del 17/12, LATAM alcanza siete destinos en Brasil desde Buenos Aires, un número que nunca había tenido."
+      "title": "Corporación América Airports se queda con el 100% del aeropuerto de Brasilia",
+      "summary": "CAAP le compró a Infraero el 49% de Inframerica por 309 millones de reales (unos USD 59 millones). El nuevo contrato, hasta 2037, reemplaza el canon fijo por una contribución del 30,07% de los ingresos brutos, suma diez aeropuertos regionales en cinco estados y prevé inversiones por unos USD 365 millones. El grupo pasa de 52 a 62 aeropuertos en seis países."
     },
     {
       "channel": "x",
       "source": "SpottersArg",
       "sourceHandle": "SpottersArg",
-      "sourceUrl": "https://x.com/SpottersArg/status/2133616739329945640",
-      "publishedAt": "2026-12-17T14:34:05-03:00",
-      "airline": "GOL",
+      "sourceUrl": "https://x.com/SpottersArg/status/2133671497902309458",
+      "publishedAt": "2026-12-17T18:11:41-03:00",
+      "airline": "American Airlines",
       "segment": "rutas",
       "fuelTag": "ninguno",
       "relevance": "media",
-      "title": "GOL despegó su primer vuelo Aeroparque-Punta del Este",
-      "summary": "Partió de Aeroparque el primer vuelo de GOL a Punta del Este; la aerolínea brasileña operará tres frecuencias semanales hasta mediados de febrero de 2027."
+      "title": "American empezó a volar Dallas-Buenos Aires con 787-9 de interiores nuevos",
+      "summary": "American Airlines inició sus vuelos Dallas-Buenos Aires con Boeing 787-9 Dreamliner con interiores nuevos: 51 Flagship Suites, 32 asientos Premium Economy y 161 en Economy."
     },
     {
       "channel": "x",
@@ -112,40 +190,40 @@
       "channel": "x",
       "source": "SpottersArg",
       "sourceHandle": "SpottersArg",
-      "sourceUrl": "https://x.com/SpottersArg/status/2133671497902309458",
-      "publishedAt": "2026-12-17T18:11:41-03:00",
-      "airline": "American Airlines",
+      "sourceUrl": "https://x.com/SpottersArg/status/2133616739329945640",
+      "publishedAt": "2026-12-17T14:34:05-03:00",
+      "airline": "GOL",
       "segment": "rutas",
       "fuelTag": "ninguno",
       "relevance": "media",
-      "title": "American empezó a volar Dallas-Buenos Aires con 787-9 de interiores nuevos",
-      "summary": "American Airlines inició sus vuelos Dallas-Buenos Aires con Boeing 787-9 Dreamliner con interiores nuevos: 51 Flagship Suites, 32 asientos Premium Economy y 161 en Economy."
+      "title": "GOL despegó su primer vuelo Aeroparque-Punta del Este",
+      "summary": "Partió de Aeroparque el primer vuelo de GOL a Punta del Este; la aerolínea brasileña operará tres frecuencias semanales hasta mediados de febrero de 2027."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2133591606133657729",
+      "publishedAt": "2026-12-17T12:54:13-03:00",
+      "airline": "LATAM",
+      "segment": "rutas",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "LATAM inauguró Buenos Aires-Natal y llega a siete destinos en Brasil desde la capital",
+      "summary": "Con el inicio de la ruta Buenos Aires-Natal en la madrugada del 17/12, LATAM alcanza siete destinos en Brasil desde Buenos Aires, un número que nunca había tenido."
     },
     {
       "channel": "web",
       "source": "ADNSUR",
       "sourceHandle": "adnsur",
-      "sourceUrl": "https://www.adnsur.com.ar/politica/ate-informara-este-miercoles-que-vuelos-quedaran-afectados-por-el-paro-en-24-aeropuertos-del-pais_a6b22aeada4b795588cba79ad",
-      "publishedAt": "2026-12-16T12:39:00-03:00",
+      "sourceUrl": "https://www.adnsur.com.ar/sociedad/paro-del-lunes--sin-vuelos-de-10-a-14--bancos-con-atencion-reducida-y-marcha-de-ate-a-aeroparque_a6b23d584542144267a3d67f1",
+      "publishedAt": "2026-12-17T10:45:00-03:00",
       "airline": "Varias",
       "segment": "operaciones",
       "fuelTag": "ninguno",
       "relevance": "alta",
-      "title": "ATE ratificó el paro en 24 aeropuertos desde hoy jueves 17 hasta el 31 de diciembre",
-      "summary": "Tras contestar la intimación de la Secretaría de Trabajo y la ANAC, ATE-ANAC confirmó que las medidas arrancan el jueves 17 y siguen hasta el 31/12, con ceses parciales en control terrestre, Follow Me, salvamento e incendio y fiscalización. Alcanza a Aeroparque, Ezeiza, Córdoba, Comodoro Rivadavia y Esquel, entre otros; el gremio dice garantizar el 75% de los vuelos y el plan se cruza con el paro general de ATE del lunes 21. El coordinador Marcelo Belelli anticipó que notificarían los vuelos alcanzados."
-    },
-    {
-      "channel": "web",
-      "source": "Aviacionline",
-      "sourceHandle": "aviacionline",
-      "sourceUrl": "https://www.aviacionline.com/espanol/carga-aerea/dhl-express-abre-en-el-aeropuerto-de-ezeiza-una-bodega-exclusiva-para-importaciones_a6b22f6c7d642ae6fefded838",
-      "publishedAt": "2026-12-16T17:45:49-03:00",
-      "airline": "DHL",
-      "segment": "carga",
-      "fuelTag": "ninguno",
-      "relevance": "media",
-      "title": "DHL Express abre en Ezeiza una bodega exclusiva para importaciones con inversión de USD 3,7 millones",
-      "summary": "La instalación, en la Terminal Única de Courier, tiene 2.300 m² (más del doble que antes) y procesa hasta 700.000 kg por mes; es la mayor inversión de DHL en el país en 25 años. Llega con el courier en récord: USD 1.064 millones en compras al exterior entre enero y octubre, +53,2% interanual. Complementa el carguero de DHL Aero Expreso Miami-Buenos Aires-Santiago-Miami."
+      "title": "Lunes 21: sin vuelos de 10 a 14 por el paro de la CGT y marcha de ATE a Aeroparque",
+      "summary": "El lunes 21 coinciden el paro parcial de cuatro horas de la CGT y la huelga nacional de 24 horas de ATE, con impacto directo en el transporte aerocomercial y la conectividad con la Patagonia. ATE se concentrará a las 11 en Costanera y Salguero, frente a Aeroparque, y Rodolfo Aguiar no descartó protestas o bloqueos en aeropuertos internacionales."
     },
     {
       "channel": "web",
@@ -161,30 +239,17 @@
       "summary": "United inaugura el 17/12 vuelos directos a Cartagena desde Houston y Washington; American suma ese día un tercer vuelo diario a Miami y Delta pasa a operar todos los días desde Atlanta el 19/12. El aeropuerto Rafael Núñez activó un plan para 22.000 pasajeros diarios en la temporada alta; el nocturno de Avianca a Nueva York termina el 19 de enero."
     },
     {
-      "channel": "x",
-      "source": "SpottersArg (X)",
-      "sourceHandle": "SpottersArg",
-      "sourceUrl": "https://x.com/SpottersArg/status/2133309529219534906",
-      "publishedAt": "2026-12-16T18:13:21-03:00",
-      "airline": "JetSMART",
-      "segment": "internacional",
+      "channel": "web",
+      "source": "Económicas Bariloche",
+      "sourceHandle": "economicasbariloche",
+      "sourceUrl": "https://www.economicasbariloche.com.ar/noticias/2026/12/17/31939-el-gobierno-intimo-a-ate-y-las-afectaciones-en-aeropuertos-pasan-al-martes-22",
+      "publishedAt": "2026-12-17",
+      "airline": "Varias",
+      "segment": "operaciones",
       "fuelTag": "ninguno",
       "relevance": "alta",
-      "title": "JetSMART inauguró Córdoba-Florianópolis con 98,75% de ocupación",
-      "summary": "JetSMART Argentina estrenó el 16/12 la ruta Córdoba-Florianópolis, que operará cuatro veces por semana con A320 y A321neo durante el verano. El vuelo inaugural llevó 237 pasajeros (98,75%)."
-    },
-    {
-      "channel": "x",
-      "source": "SpottersArg (X)",
-      "sourceHandle": "SpottersArg",
-      "sourceUrl": "https://x.com/SpottersArg/status/2133283551705460761",
-      "publishedAt": "2026-12-16T16:30:07-03:00",
-      "airline": "JOY Airline",
-      "segment": "flota",
-      "fuelTag": "ninguno",
-      "relevance": "media",
-      "title": "JOY Airline suma su segundo avión al cumplir un mes de operaciones",
-      "summary": "El 16/12 a las 00:14 aterrizó en Ezeiza un CRJ-200LR (matrícula actual N8903E), proveniente de Calgary vía Laredo, Roatán y Lima en vuelo de entrega. Tiene 50 asientos en clase única, 23 años, y su último operador fue Endeavor Air (Delta Connection)."
+      "title": "El Gobierno intimó a ATE y las afectaciones en aeropuertos pasan al martes 22",
+      "summary": "La ANAC rechazó el preaviso porque no detallaba medidas, horarios ni cómo garantizar el 75% de un servicio esencial. ATE, que ya había corrido el inicio al jueves 17, informó ahora que afectará el 25% de los servicios desde el martes 22 y que definirá por su cuenta los vuelos alcanzados según el cronograma de Aeropuertos Argentina 2000. El conflicto abarca al menos 24 terminales, entre ellas Ezeiza, Aeroparque, Córdoba, Salta, Rosario y Comodoro Rivadavia."
     },
     {
       "channel": "x",
@@ -213,6 +278,58 @@
       "summary": "Según SpottersArg, llegaron llenos el UX 041 de Air Europa desde Madrid (333 pasajeros), el LL 2603 de Level desde Barcelona (311), el AA 933 de American desde Miami (304), el KL 701 de KLM desde Amsterdam (286) y el DL 101 de Delta desde Atlanta (282), entre otros: alta demanda internacional en el arranque de la temporada."
     },
     {
+      "channel": "x",
+      "source": "SpottersArg (X)",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2133309529219534906",
+      "publishedAt": "2026-12-16T18:13:21-03:00",
+      "airline": "JetSMART",
+      "segment": "internacional",
+      "fuelTag": "ninguno",
+      "relevance": "alta",
+      "title": "JetSMART inauguró Córdoba-Florianópolis con 98,75% de ocupación",
+      "summary": "JetSMART Argentina estrenó el 16/12 la ruta Córdoba-Florianópolis, que operará cuatro veces por semana con A320 y A321neo durante el verano. El vuelo inaugural llevó 237 pasajeros (98,75%)."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/carga-aerea/dhl-express-abre-en-el-aeropuerto-de-ezeiza-una-bodega-exclusiva-para-importaciones_a6b22f6c7d642ae6fefded838",
+      "publishedAt": "2026-12-16T17:45:49-03:00",
+      "airline": "DHL",
+      "segment": "carga",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "DHL Express abre en Ezeiza una bodega exclusiva para importaciones con inversión de USD 3,7 millones",
+      "summary": "La instalación, en la Terminal Única de Courier, tiene 2.300 m² (más del doble que antes) y procesa hasta 700.000 kg por mes; es la mayor inversión de DHL en el país en 25 años. Llega con el courier en récord: USD 1.064 millones en compras al exterior entre enero y octubre, +53,2% interanual. Complementa el carguero de DHL Aero Expreso Miami-Buenos Aires-Santiago-Miami."
+    },
+    {
+      "channel": "x",
+      "source": "SpottersArg (X)",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2133283551705460761",
+      "publishedAt": "2026-12-16T16:30:07-03:00",
+      "airline": "JOY Airline",
+      "segment": "flota",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "JOY Airline suma su segundo avión al cumplir un mes de operaciones",
+      "summary": "El 16/12 a las 00:14 aterrizó en Ezeiza un CRJ-200LR (matrícula actual N8903E), proveniente de Calgary vía Laredo, Roatán y Lima en vuelo de entrega. Tiene 50 asientos en clase única, 23 años, y su último operador fue Endeavor Air (Delta Connection)."
+    },
+    {
+      "channel": "web",
+      "source": "ADNSUR",
+      "sourceHandle": "adnsur",
+      "sourceUrl": "https://www.adnsur.com.ar/politica/ate-informara-este-miercoles-que-vuelos-quedaran-afectados-por-el-paro-en-24-aeropuertos-del-pais_a6b22aeada4b795588cba79ad",
+      "publishedAt": "2026-12-16T12:39:00-03:00",
+      "airline": "Varias",
+      "segment": "operaciones",
+      "fuelTag": "ninguno",
+      "relevance": "alta",
+      "title": "ATE ratificó el paro en 24 aeropuertos desde hoy jueves 17 hasta el 31 de diciembre",
+      "summary": "Tras contestar la intimación de la Secretaría de Trabajo y la ANAC, ATE-ANAC confirmó que las medidas arrancan el jueves 17 y siguen hasta el 31/12, con ceses parciales en control terrestre, Follow Me, salvamento e incendio y fiscalización. Alcanza a Aeroparque, Ezeiza, Córdoba, Comodoro Rivadavia y Esquel, entre otros; el gremio dice garantizar el 75% de los vuelos y el plan se cruza con el paro general de ATE del lunes 21. El coordinador Marcelo Belelli anticipó que notificarían los vuelos alcanzados."
+    },
+    {
       "channel": "web",
       "source": "Aviacionline",
       "sourceHandle": "aviacionline",
@@ -224,32 +341,6 @@
       "relevance": "alta",
       "title": "La TUA de cabotaje en Argentina llegará a USD 15 en 2029 y se indexará por inflación de EE.UU. desde 2030",
       "summary": "El ORSNA publicó en el Boletín Oficial la Resolución 90/2026, que reemplaza desde el jueves 17 la revisión anual de la ecuación económica de Aeropuertos Argentina, vigente desde 2008, por una revisión trienal, en el marco del Acta Acuerdo que extiende la concesión del Grupo A (35 aeropuertos) hasta 2056. Ratifica el sendero de la TUA de cabotaje, dolarizada este mes en USD 9: pasará a USD 12 en 2028 y a USD 15 en 2029, y desde 2030 se ajustará por el CPI de EE.UU. Las TUA internacional y regional se indexarán desde 2029. Fija una TIR de equilibrio de 14,30% y deja sin efecto los regímenes de inversión atados a tarifas, incluidos los de cargas y aviación general."
-    },
-    {
-      "channel": "web",
-      "source": "Aviacionline",
-      "sourceHandle": "aviacionline",
-      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/argentina/jetsmart-ingresara-a-una-de-las-rutas-internacionales-mas-competitivas-desde-argentina_a6b216128d642ae6fefbda7da",
-      "publishedAt": "2026-12-15T13:39:00-03:00",
-      "airline": "JetSMART",
-      "segment": "internacional",
-      "fuelTag": "ninguno",
-      "relevance": "alta",
-      "title": "JetSMART volará todos los días Aeroparque-San Pablo desde el 22 de abril de 2027",
-      "summary": "JetSMART Chile operará un vuelo diario Santiago-Aeroparque-Guarulhos (JA791/JA790) desde el 22/4/2027, con tarifa promocional desde ARS 307.700 (unos USD 187) por tramo. Lo habilita la Disposición 27/2026 de la Secretaría de Transporte, con derechos de hasta novena libertad; es la tercera ruta de la filial chilena con escala en Aeroparque (tras Río y Florianópolis) y recupera la oferta low cost BUE-SAO, ausente desde que Flybondi dejó de volarla en noviembre de 2025. En Aeroparque ya operan Aerolíneas, GOL y LATAM."
-    },
-    {
-      "channel": "web",
-      "source": "Aviacionline",
-      "sourceHandle": "aviacionline",
-      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/chile/los-vuelos-de-latam-continuan-operando-con-normalidad-pese-a-las-intermitencias-en-sus-sistemas_a6b21657ad642ae6fefbe2aba",
-      "publishedAt": "2026-12-15T13:10:00-03:00",
-      "airline": "LATAM",
-      "segment": "operaciones",
-      "fuelTag": "ninguno",
-      "relevance": "media",
-      "title": "Falla en los sistemas de LATAM: web y app caídas, pero los vuelos operan con normalidad",
-      "summary": "Desde la tarde del lunes 14, latam.com y la app de LATAM tuvieron intermitencias en Brasil, Chile, Perú y Colombia que afectaron la compra de pasajes, el canje de millas LATAM Pass, la consulta de reservas y el check-in. La compañía aseguró que los vuelos siguen operando con normalidad, recomendó llegar con más anticipación al aeropuerto y habilitó atención por WhatsApp priorizando a pasajeros con vuelos en las próximas 24 horas."
     },
     {
       "channel": "web",
@@ -291,6 +382,32 @@
       "summary": "Desde el 15/12 JetSMART opera 12 vuelos semanales entre Buenos Aires y Recife, la primera vez que una aerolínea tiene más de una frecuencia diaria en la ruta. Según SpottersArg, la segunda frecuencia debutó con 235 pasajeros (98% de ocupación)."
     },
     {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/argentina/jetsmart-ingresara-a-una-de-las-rutas-internacionales-mas-competitivas-desde-argentina_a6b216128d642ae6fefbda7da",
+      "publishedAt": "2026-12-15T13:39:00-03:00",
+      "airline": "JetSMART",
+      "segment": "internacional",
+      "fuelTag": "ninguno",
+      "relevance": "alta",
+      "title": "JetSMART volará todos los días Aeroparque-San Pablo desde el 22 de abril de 2027",
+      "summary": "JetSMART Chile operará un vuelo diario Santiago-Aeroparque-Guarulhos (JA791/JA790) desde el 22/4/2027, con tarifa promocional desde ARS 307.700 (unos USD 187) por tramo. Lo habilita la Disposición 27/2026 de la Secretaría de Transporte, con derechos de hasta novena libertad; es la tercera ruta de la filial chilena con escala en Aeroparque (tras Río y Florianópolis) y recupera la oferta low cost BUE-SAO, ausente desde que Flybondi dejó de volarla en noviembre de 2025. En Aeroparque ya operan Aerolíneas, GOL y LATAM."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/chile/los-vuelos-de-latam-continuan-operando-con-normalidad-pese-a-las-intermitencias-en-sus-sistemas_a6b21657ad642ae6fefbe2aba",
+      "publishedAt": "2026-12-15T13:10:00-03:00",
+      "airline": "LATAM",
+      "segment": "operaciones",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "Falla en los sistemas de LATAM: web y app caídas, pero los vuelos operan con normalidad",
+      "summary": "Desde la tarde del lunes 14, latam.com y la app de LATAM tuvieron intermitencias en Brasil, Chile, Perú y Colombia que afectaron la compra de pasajes, el canje de millas LATAM Pass, la consulta de reservas y el check-in. La compañía aseguró que los vuelos siguen operando con normalidad, recomendó llegar con más anticipación al aeropuerto y habilitó atención por WhatsApp priorizando a pasajeros con vuelos en las próximas 24 horas."
+    },
+    {
       "channel": "x",
       "source": "SpottersArg",
       "sourceHandle": "SpottersArg",
@@ -302,32 +419,6 @@
       "relevance": "media",
       "title": "LATAM inauguró Buenos Aires-Maceió con tres vuelos semanales",
       "summary": "El primer vuelo de LATAM entre Ezeiza y Maceió partió el 15/12 a las 03:02 con el A320neo PR-XBG. La aerolínea operará la ruta por primera vez, con tres frecuencias semanales durante la temporada de verano 2026/2027, y compite con JetSMART, que la inauguró días atrás."
-    },
-    {
-      "channel": "web",
-      "source": "Infobae",
-      "sourceHandle": "infobae",
-      "sourceUrl": "https://www.infobae.com/economia/2026/12/15/el-gobierno-intimo-a-ate-por-el-paro-de-aeropuertos-que-pasara-con-la-medida-de-fuerza/",
-      "publishedAt": "2026-12-14T23:46:00-03:00",
-      "airline": "ANAC / ATE",
-      "segment": "regulación",
-      "fuelTag": "ninguno",
-      "relevance": "alta",
-      "title": "La ANAC rechazó el preaviso de ATE y el paro en 24 aeropuertos se posterga 48 horas, al jueves 17",
-      "summary": "La ANAC rechazó formalmente el preaviso de ATE para las medidas de fuerza en 24 aeropuertos (15 al 31/12) por considerar que no garantiza los servicios mínimos: el anexo no consigna las franjas horarias, no individualiza al personal afectado y no explica cómo inciden la fiscalización y las asambleas en el porcentaje comprometido. ATE ratificó el paro, lo postergó 48 horas (arrancaría el jueves 17/12) y dijo que definirá por su cuenta el 25% de vuelos afectados sobre el cronograma de Aeropuertos Argentina 2000."
-    },
-    {
-      "channel": "web",
-      "source": "Aviacionline",
-      "sourceHandle": "aviacionline",
-      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/colombia/avianca-empieza-a-vender-pasajes-a-pekin-con-air-china-via-madrid-barcelona-y-londres_a6b20718b431223b0c6a2afbc",
-      "publishedAt": "2026-12-14T21:59:00-03:00",
-      "airline": "Avianca / Air China",
-      "segment": "internacional",
-      "fuelTag": "ninguno",
-      "relevance": "media",
-      "title": "Avianca empieza a vender pasajes a Pekín con Air China vía Madrid, Barcelona y Londres",
-      "summary": "Avianca amplió su código compartido con Air China y por primera vez vende vuelos a China con billete único: opera con 787 los tramos Colombia-Madrid, Barcelona y Londres, y Air China cubre el tramo final a Pekín con cerca de 60 frecuencias semanales. Ambas, de Star Alliance, habilitaron acumulación y canje de millas entre LifeMiles y PhoenixMiles."
     },
     {
       "channel": "web",
@@ -356,6 +447,19 @@
       "summary": "La Aerocivil presentó ante el secretario general de la OACI una propuesta a Panamá: mesa técnica binacional, unificación temporal de las AIP en el TMA de San Andrés, actualización de la variación magnética y coordinación con las FIR vecinas para el envío de planes de vuelo. Colombia también revisará los derechos de tráfico del Cielo Único Andino antes de aplicarlo."
     },
     {
+      "channel": "web",
+      "source": "Infobae",
+      "sourceHandle": "infobae",
+      "sourceUrl": "https://www.infobae.com/economia/2026/12/15/el-gobierno-intimo-a-ate-por-el-paro-de-aeropuertos-que-pasara-con-la-medida-de-fuerza/",
+      "publishedAt": "2026-12-14T23:46:00-03:00",
+      "airline": "ANAC / ATE",
+      "segment": "regulación",
+      "fuelTag": "ninguno",
+      "relevance": "alta",
+      "title": "La ANAC rechazó el preaviso de ATE y el paro en 24 aeropuertos se posterga 48 horas, al jueves 17",
+      "summary": "La ANAC rechazó formalmente el preaviso de ATE para las medidas de fuerza en 24 aeropuertos (15 al 31/12) por considerar que no garantiza los servicios mínimos: el anexo no consigna las franjas horarias, no individualiza al personal afectado y no explica cómo inciden la fiscalización y las asambleas en el porcentaje comprometido. ATE ratificó el paro, lo postergó 48 horas (arrancaría el jueves 17/12) y dijo que definirá por su cuenta el 25% de vuelos afectados sobre el cronograma de Aeropuertos Argentina 2000."
+    },
+    {
       "channel": "x",
       "source": "SpottersArg",
       "sourceHandle": "SpottersArg",
@@ -367,6 +471,19 @@
       "relevance": "media",
       "title": "Arribos del lunes a Buenos Aires: Level llegó llena y la mayoría de los vuelos largos superó el 95%",
       "summary": "Según SpottersArg, el LL 2601 de Level desde Barcelona llegó con 311 pasajeros (100%), el LH 510 de Lufthansa con 98,35%, Iberia IB 103 con 98,27% y Air Europa UX 041 con 97,9%. Aerolíneas trajo 96,6% desde Madrid y 95,08% desde Miami; China Eastern MU 745 llegó con 94,62% y El Al LY 41 con 94,83%."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/colombia/avianca-empieza-a-vender-pasajes-a-pekin-con-air-china-via-madrid-barcelona-y-londres_a6b20718b431223b0c6a2afbc",
+      "publishedAt": "2026-12-14T21:59:00-03:00",
+      "airline": "Avianca / Air China",
+      "segment": "internacional",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "Avianca empieza a vender pasajes a Pekín con Air China vía Madrid, Barcelona y Londres",
+      "summary": "Avianca amplió su código compartido con Air China y por primera vez vende vuelos a China con billete único: opera con 787 los tramos Colombia-Madrid, Barcelona y Londres, y Air China cubre el tramo final a Pekín con cerca de 60 frecuencias semanales. Ambas, de Star Alliance, habilitaron acumulación y canje de millas entre LifeMiles y PhoenixMiles."
     },
     {
       "channel": "x",
@@ -395,19 +512,6 @@
       "summary": "A partir del 14/12, LATAM cuadruplica sus vuelos entre Buenos Aires y Recife. Tendrá cuatro frecuencias semanales con Airbus A320 y A321 durante la temporada de verano."
     },
     {
-      "channel": "x",
-      "source": "SpottersArg",
-      "sourceHandle": "SpottersArg",
-      "sourceUrl": "https://x.com/SpottersArg/status/2132458852012462412",
-      "publishedAt": "2026-12-14T09:53:04-03:00",
-      "airline": "JetSMART",
-      "segment": "internacional",
-      "fuelTag": "ninguno",
-      "relevance": "alta",
-      "title": "JetSMART aumenta de 7 a 12 los vuelos semanales entre Buenos Aires y Lima",
-      "summary": "A partir del 14/12, JetSMART aumenta de 7 a 12 los vuelos semanales entre Buenos Aires y Lima. La nueva frecuencia será operada por JetSMART Argentina; la otra sigue siendo de JetSMART Perú."
-    },
-    {
       "channel": "web",
       "source": "Aviacionline",
       "sourceHandle": "aviacionline",
@@ -421,17 +525,17 @@
       "summary": "En su Investor Day en la Bolsa de Nueva York, LATAM anticipó para 2026 ingresos por cerca de USD 17.600 millones, EBITDA ajustado de unos USD 4.050 millones y utilidad neta de alrededor de USD 1.500 millones, con margen operacional ajustado de ~11,5% (16,2% en 2025). Solo en el tercer trimestre el combustible promedio fue 52,1% más caro que un año antes, con un impacto cercano a USD 520 millones, y el margen de ese período bajó de 18,1% a 12,5%."
     },
     {
-      "channel": "web",
-      "source": "Gestión Sindical",
-      "sourceHandle": "gestionsindical",
-      "sourceUrl": "https://gestionsindical.com/sindicato-trabajadores-flybondi-ahora-se-despega-empresa-presento-denuncia-vaciamiento/",
-      "publishedAt": "2026-12-14",
-      "airline": "Flybondi",
-      "segment": "aerolíneas",
+      "channel": "x",
+      "source": "SpottersArg",
+      "sourceHandle": "SpottersArg",
+      "sourceUrl": "https://x.com/SpottersArg/status/2132458852012462412",
+      "publishedAt": "2026-12-14T09:53:04-03:00",
+      "airline": "JetSMART",
+      "segment": "internacional",
       "fuelTag": "ninguno",
-      "relevance": "media",
-      "title": "El sindicato de Flybondi (ASTRA) denuncia un presunto vaciamiento y pide rechazar el concurso preventivo",
-      "summary": "La ASTRA (ex ATAF) denunció ante el Juzgado Nacional en lo Comercial N° 24 un presunto vaciamiento patrimonial de Flybondi, paralizada hace más de cuatro meses, y pidió rechazar el concurso preventivo solicitado el 2/10. Cuestiona el traspaso de la rampa a OC Support, dos giros de USD 300.000 a la controlante COC Global Enterprise y una línea de crédito de OCP Tech por hasta $20.000 millones."
+      "relevance": "alta",
+      "title": "JetSMART aumenta de 7 a 12 los vuelos semanales entre Buenos Aires y Lima",
+      "summary": "A partir del 14/12, JetSMART aumenta de 7 a 12 los vuelos semanales entre Buenos Aires y Lima. La nueva frecuencia será operada por JetSMART Argentina; la otra sigue siendo de JetSMART Perú."
     },
     {
       "channel": "web",
@@ -461,6 +565,19 @@
     },
     {
       "channel": "web",
+      "source": "Gestión Sindical",
+      "sourceHandle": "gestionsindical",
+      "sourceUrl": "https://gestionsindical.com/sindicato-trabajadores-flybondi-ahora-se-despega-empresa-presento-denuncia-vaciamiento/",
+      "publishedAt": "2026-12-14",
+      "airline": "Flybondi",
+      "segment": "aerolíneas",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "El sindicato de Flybondi (ASTRA) denuncia un presunto vaciamiento y pide rechazar el concurso preventivo",
+      "summary": "La ASTRA (ex ATAF) denunció ante el Juzgado Nacional en lo Comercial N° 24 un presunto vaciamiento patrimonial de Flybondi, paralizada hace más de cuatro meses, y pidió rechazar el concurso preventivo solicitado el 2/10. Cuestiona el traspaso de la rampa a OC Support, dos giros de USD 300.000 a la controlante COC Global Enterprise y una línea de crédito de OCP Tech por hasta $20.000 millones."
+    },
+    {
+      "channel": "web",
       "source": "Reportur",
       "sourceHandle": "reportur",
       "sourceUrl": "https://www.reportur.com/aerolineas/2026/12/14/argentina-jetsmart-cancela-menos-vuelos-y-es-mas-puntual-que-ar/",
@@ -484,19 +601,6 @@
       "relevance": "media",
       "title": "JetSMART: fallas en su sistema informático, cancelaciones y demoras en Aeroparque",
       "summary": "El domingo 13/12 JetSMART tuvo intermitencias en su web que impidieron hacer el check-in y descargar tarjetas de embarque; derivó a los pasajeros a los mostradores de Aeroparque. Se canceló el vuelo JA3150 a Puerto Iguazú y otros servicios tuvieron demoras. La aerolínea no explicó las causas."
-    },
-    {
-      "channel": "web",
-      "source": "Aviacionline",
-      "sourceHandle": "aviacionline",
-      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/chile/ya-esta-definida-la-matricula-del-primer-a321xlr-de-latam-airlines_a6b1eb5a51d4d3b00936376f4",
-      "publishedAt": "2026-12-13T12:16:00-03:00",
-      "airline": "LATAM",
-      "segment": "flota",
-      "fuelTag": "ninguno",
-      "relevance": "media",
-      "title": "Ya está definida la matrícula del primer A321XLR de LATAM Airlines",
-      "summary": "El primer A321XLR de LATAM (MSN 13336) llevará la matrícula chilena CC-BOA y llegará en marzo de 2027, con 174 asientos y 12 suites Premium Business. Su destino inicial sería Lima, para vuelos sin escala a Atlanta, Miami, Los Ángeles y Nueva York; en una segunda etapa iría a LATAM Brasil con base en Fortaleza."
     },
     {
       "channel": "x",
@@ -523,6 +627,19 @@
       "relevance": "baja",
       "title": "Terminó la visita del 747 de Dubai Royal Air Wing a Buenos Aires",
       "summary": "Partió de Buenos Aires el Boeing 747-422 A6-HRM de Dubai Royal Air Wing rumbo a Dubai vía Kilimanjaro. Según SpottersArg, la próxima visita sería recién en septiembre del año que viene."
+    },
+    {
+      "channel": "web",
+      "source": "Aviacionline",
+      "sourceHandle": "aviacionline",
+      "sourceUrl": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/chile/ya-esta-definida-la-matricula-del-primer-a321xlr-de-latam-airlines_a6b1eb5a51d4d3b00936376f4",
+      "publishedAt": "2026-12-13T12:16:00-03:00",
+      "airline": "LATAM",
+      "segment": "flota",
+      "fuelTag": "ninguno",
+      "relevance": "media",
+      "title": "Ya está definida la matrícula del primer A321XLR de LATAM Airlines",
+      "summary": "El primer A321XLR de LATAM (MSN 13336) llevará la matrícula chilena CC-BOA y llegará en marzo de 2027, con 174 asientos y 12 suites Premium Business. Su destino inicial sería Lima, para vuelos sin escala a Atlanta, Miami, Los Ángeles y Nueva York; en una segunda etapa iría a LATAM Brasil con base en Fortaleza."
     },
     {
       "channel": "x",
